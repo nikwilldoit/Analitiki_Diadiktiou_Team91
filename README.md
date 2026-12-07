@@ -50,7 +50,7 @@ The world map uses Natural Earth geographical data. Destination photographs are 
 
 ## Project information
 
-**Course:** Web Analytics — Athens University of Economics and Business (AUEB)  
+**Course:** Analitiki Diadiktiou - Athens University of Economics and Business (AUEB)  
 **Team:** 91  
 **Technologies:** Flutter, Dart  
 **Current version:** V2 (HW2)
