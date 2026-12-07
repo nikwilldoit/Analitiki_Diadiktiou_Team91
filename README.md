@@ -1,4 +1,4 @@
-# ROAM — Your World, Your Story
+# ROAM - Your World, Your Story
 
 > **Looking for Version 1 (HW1)?** The original source code can be found under [Releases](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/releases) and [Tags](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/tags). The `main` branch contains Version 2 (HW2).
 
