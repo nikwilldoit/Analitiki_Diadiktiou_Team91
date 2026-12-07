@@ -16,6 +16,7 @@ ROAM is an interactive travel app prototype built with Flutter. It combines a pe
 ## What's new in V2?
 
 Version 2 was developed based on reviewer feedback collected during HW2. Key improvements include onboarding, clearer navigation, richer destination information, additional trip customization, travel buddy matching, expanded community filters and improved map navigation.
+
 V2 Report: [`V2 Report`](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/blob/main/version_two_report.pdf)
 
 The original design and core functionalities have been preserved.
