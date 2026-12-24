@@ -15,8 +15,7 @@ Each eligible pair has 80 numerical features and a target, `suitability_score`, 
 | Test | 300 | 15,000 | 5,157 |
 | **Total** | **2,000** | **100,000** | **29,887** |
 
-The split is by traveler profile (70% / 15% / 15%), preventing the same user from appearing in multiple sets. All 50 cities are represented in each split. The remaining 70,113 pairs are ineligible, and 276 profiles have no eligible destinations. You can find the data that we used in this [folder](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/tree/main/machine_learning/data)
-
+The split is by traveler profile (70% / 15% / 15%), preventing the same user from appearing in multiple sets. All 50 cities are represented in each split. The remaining 70,113 pairs are ineligible, and 276 profiles have no eligible destinations. You can find the data that we used in this [folder](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/tree/main/machine_learning/data. For the validation results dlick [here](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/tree/main/machine_learning/validation_results)
 ### Constraint filtering
 
 Candidates must satisfy the following requirements before training or inference:
