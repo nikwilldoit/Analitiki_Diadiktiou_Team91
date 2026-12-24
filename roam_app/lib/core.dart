@@ -73,17 +73,13 @@ class Destination {
 class TripPick {
   final Destination place;
   final int estimate;
-  final int match;
+  final double suitability;
+  int get match => (suitability * 100).round();
+  String get matchLabel => (suitability * 100).toStringAsFixed(1);
   final String why;
   final List<String> reasons;
-  final int preferenceFit;
-  final int affordabilityFit;
-  final int historyFit;
-  const TripPick(this.place, this.estimate, this.match, this.why,
-      {this.reasons = const [],
-      this.preferenceFit = 0,
-      this.affordabilityFit = 0,
-      this.historyFit = 0});
+  const TripPick(this.place, this.estimate, this.suitability, this.why,
+      {this.reasons = const []});
 }
 
 class TravelPost {
@@ -173,23 +169,51 @@ class RoamStore extends ChangeNotifier {
   String buddyDestination = 'Any destination';
   int buddyRevision = 0;
 
-  // --- MLP Recommendation Model ---
+  // One model and training catalogue per store, without rule-based ranking.
   RoamMlpModel? _mlpModel;
-  bool get isMlpReady => _mlpModel != null;
+  RoamModelCatalog? _modelCatalog;
+  bool _disposed = false;
+  bool _loadingModel = false;
+  String? modelLoadError;
+  bool get isMlpReady => _mlpModel != null && _modelCatalog != null;
+  bool get isMlpLoading => _loadingModel;
 
-  RoamStore() {
-    loadMlpModel();
+  RoamStore({RoamMlpModel? model, RoamModelCatalog? catalog}) {
+    if (model != null && catalog != null) {
+      _mlpModel = model;
+      _modelCatalog = catalog;
+    } else {
+      loadMlpModel();
+    }
   }
 
   Future<void> loadMlpModel() async {
-    if (_mlpModel != null) return;
+    if (_loadingModel || isMlpReady || _disposed) return;
+    _loadingModel = true;
+    modelLoadError = null;
     try {
-      _mlpModel = await RoamMlpModel.loadFromAssets();
-      notifyListeners();
+      final model = await RoamMlpModel.loadFromAssets();
+      final catalog = await RoamModelCatalog.loadFromAssets();
+      if (_disposed) return;
+      _mlpModel = model;
+      _modelCatalog = catalog;
     } catch (e) {
-      debugPrint('ROAM MLP load failed, using rule-based fallback: $e');
+      modelLoadError = 'Could not load recommendation model. Please retry.';
+      debugPrint('ROAM MLP loading error: $e');
+    } finally {
+      _loadingModel = false;
+      if (!_disposed) notifyListeners();
     }
   }
+
+  @override
+  void dispose() {
+    _disposed = true;
+    super.dispose();
+  }
+
+  String get effectiveSeason => tripDates == null ? season :
+      RoamFeatureBuilder.seasonForMonth(tripDates!.start.month);
 
   void setOption(String key, String value) {
     switch (key) {
@@ -210,7 +234,7 @@ class RoamStore extends ChangeNotifier {
   void clearTarget() { targetId = null; notifyListeners(); }
   void saveTrip(TripPick pick) {
     if (savedTrips.containsKey(pick.place.id)) { savedTrips.remove(pick.place.id); }
-    else { savedTrips[pick.place.id] = SavedTrip(pick.place, pick.estimate, days, companions, accommodation, hotel, transport, localTransport, activities.toList(), season, tripDates); if(status(pick.place.id)!=Stamp.visited)setStamp(pick.place.id, Stamp.planned); }
+    else { savedTrips[pick.place.id] = SavedTrip(pick.place, pick.estimate, days, companions, accommodation, hotel, transport, localTransport, activities.toList(), effectiveSeason, tripDates); if(status(pick.place.id)!=Stamp.visited)setStamp(pick.place.id, Stamp.planned); }
     notifyListeners();
   }
   void removeSavedTrip(String id) { savedTrips.remove(id); notifyListeners(); }
@@ -233,8 +257,8 @@ class RoamStore extends ChangeNotifier {
     notifyListeners();
   }
   void setBudget(double value) { budget = value.round(); notifyListeners(); }
-  void setDays(double value) { days = value.round(); if(tripDates!=null)tripDates=DateTimeRange(start:tripDates!.start,end:tripDates!.start.add(Duration(days:days-1))); notifyListeners(); }
-  void setTripDates(DateTimeRange? range){tripDates=range;if(range!=null)days=range.duration.inDays+1;notifyListeners();}
+  void setDays(double value) { days = value.round(); if(tripDates!=null){final start=tripDates!.start;tripDates=DateTimeRange(start:start,end:DateTime(start.year,start.month,start.day+days-1));} notifyListeners(); }
+  void setTripDates(DateTimeRange? range){tripDates=range;if(range!=null){final a=range.start,b=range.end;days=DateTime.utc(b.year,b.month,b.day).difference(DateTime.utc(a.year,a.month,a.day)).inDays+1;}notifyListeners();}
   void setCompanions(String value) { companions = value; notifyListeners(); }
   void setRegion(String value) { region = value; targetId = null; notifyListeners(); }
   void setSeason(String value) { season = value; notifyListeners(); }
@@ -286,131 +310,43 @@ class RoamStore extends ChangeNotifier {
     return sorted.first;
   }
 
-  List<double> _buildMlpFeatures(Destination place, int estCost) {
+  List<TripPick> get rankedRecommendations {
+    if (!isMlpReady) return [];
     final model = _mlpModel!;
-    final budgetRatio = budget > 0 ? estCost / budget : 1.0;
-    final regionLower = place.region.toLowerCase();
-    final vibeName = place.vibe.name.toLowerCase();
-    final userVibe = vibe.name.toLowerCase();
-    final seasonLower = season.toLowerCase();
-    final companionsLower = companions.toLowerCase();
-    final hotelLower = hotel.toLowerCase();
-    final accLower = accommodation.toLowerCase();
-    final transportLower = transport.toLowerCase();
-
-    final raw = <String, double>{
-      'budget': budget.toDouble(),
-      'user_budget': budget.toDouble(),
-      'days': days.toDouble(),
-      'trip_days': days.toDouble(),
-      'duration': days.toDouble(),
-      'flight_estimate': place.flightEstimate.toDouble(),
-      'daily_estimate': place.dailyEstimate.toDouble(),
-      'estimated_cost': estCost.toDouble(),
-      'budget_ratio': budgetRatio.clamp(0.0, 3.0),
-      'within_budget': estCost <= budget ? 1.0 : 0.0,
-      'lon': place.lon,
-      'lat': place.lat,
-      'visited_count': visitedCount.toDouble(),
-      'wished_count': wishedCount.toDouble(),
-      'vibe_match': place.vibe == vibe ? 1.0 : 0.0,
-      'region_match': (region == 'Anywhere' || region == place.region) ? 1.0 : 0.0,
-      'is_wishlisted': status(place.id) == Stamp.wishlist ? 1.0 : 0.0,
-      'is_visited': status(place.id) == Stamp.visited ? 1.0 : 0.0,
-      'user_feedback': (tripFeedback[place.id] ?? 0).toDouble(),
-      'vibe_$userVibe': 1.0,
-      'dest_vibe_$vibeName': 1.0,
-      'region_$regionLower': 1.0,
-      'season_$seasonLower': 1.0,
-      'companions_$companionsLower': 1.0,
-      'hotel_$hotelLower': 1.0,
-      'accommodation_$accLower': 1.0,
-      'transport_$transportLower': 1.0,
-    };
-
-    for (final act in activityOptions) {
-      final key = act.toLowerCase().replaceAll(' ', '_');
-      raw['activity_$key'] = activities.contains(act) ? 1.0 : 0.0;
-    }
-
-    return model.features.map((name) => raw[name] ?? 0.0).toList();
-  }
-
-  List<TripPick> get recommendations {
-    final options = DemoData.places.where(
-      (p) => (region == 'Anywhere' || p.region == region || (region == 'Americas' && p.region.endsWith('America')) || (region == 'North America' && p.region == 'Americas')) && (targetId == null || p.id == targetId) && tripFeedback[p.id] != -1 && (transport == 'Flight' || p.region == 'Europe'),
-    ).toList();
-    final seasonal = switch (season) {
-      'Spring' => <String>{'jp','it','pt','es'},
-      'Summer' => <String>{'gr','es','pt','id'},
-      'Autumn' => <String>{'jp','fr','it','us'},
-      'Winter' => <String>{'is','no','ch','th'},
-      _ => <String>{},
-    };
-    final groupFit = switch (companions) {
-      'Couple' => <String>{'fr','it','pt','id'},
-      'Friends' => <String>{'es','us','th','gr'},
-      'Family' => <String>{'ca','ch','gr','it'},
-      _ => <String>{'jp','pt','vn','th'},
-    };
-    final history = inferredInterests;
-    final maxHistory = history.values.fold<double>(1, (a, b) => math.max(a, b));
-    final results = options.map((p) {
-      final estimated = tripCost(p);
-      final priceDifference = estimated - budget;
-      final affordable = priceDifference <= 0;
-      final vibeMatch = p.vibe == vibe;
-      final wished = status(p.id) == Stamp.wishlist;
-      final planned = status(p.id) == Stamp.planned;
-      final visited = status(p.id) == Stamp.visited;
-      final liked = tripFeedback[p.id] == 1;
-      final historyScore = ((history[p.vibe]! / maxHistory) * 15).round().clamp(0, 15).toInt();
-      final preferenceScore = vibeMatch ? 23 : 0;
-      final affordabilityScore = affordable ? 16 : (10 - (priceDifference / 75).round()).clamp(0, 10).toInt();
-      final savedScore = wished ? 15 : planned ? 7 : 0;
-      final seasonalScore = seasonal.contains(p.countryId) ? 5 : 0;
-      final companyScore = groupFit.contains(p.countryId) ? 5 : 0;
-      final feedbackScore = liked ? 13 : 0;
-      final repeatPenalty = visited ? 13 : 0;
-      final activityFit = activities.where((a) => activityVibe(a) == p.vibe).length * 3;
-      final ruleBasedScore = (34 + activityFit + preferenceScore + affordabilityScore + historyScore +
-          savedScore + seasonalScore + companyScore + feedbackScore - repeatPenalty)
-          .clamp(35, 98).toInt();
-
-      int score;
-      if (_mlpModel != null) {
-        final features = _buildMlpFeatures(p, estimated);
-        final mlpProb = _mlpModel!.predict(features).clamp(0.0, 1.0);
-        final feedbackBonus = liked ? 0.08 : (visited ? -0.10 : 0.0);
-        score = (((mlpProb + feedbackBonus).clamp(0.0, 1.0)) * 100).round().clamp(35, 98);
-      } else {
-        score = ruleBasedScore;
+    final catalog = _modelCatalog!;
+    final history = RoamFeatureBuilder.normalizedHistory(this);
+    final results = <TripPick>[];
+    for (final p in DemoData.places) {
+      if (!RoamFeatureBuilder.constraints(this, p, catalog).values.every((v) => v)) {
+        continue;
       }
-
-      final reasons = <String>[];
-      if (wished) reasons.add('On your dream list');
-      if (planned) reasons.add('Already in your plans');
-      if (liked) reasons.add('You asked for more like this');
-      if (activityFit > 0) reasons.add('Fits selected activities');
-      if (vibeMatch) reasons.add('Matches ${vibe.label.toLowerCase()}');
-      if (historyScore >= 8) reasons.add('Inspired by your passport');
-      if (affordable) reasons.add('Within your budget'); else reasons.add('Above your budget');
-      if (seasonalScore > 0) reasons.add('Season fit');
-      if (companyScore > 0) reasons.add('Good for ${companions.toLowerCase()}');
-      if (reasons.isEmpty) reasons.add(p.highlight);
-      final why = reasons.take(2).join(' · ');
-      return TripPick(p, estimated, score, why,
-        reasons: reasons,
-        preferenceFit: preferenceScore,
-        affordabilityFit: affordabilityScore,
-        historyFit: historyScore);
-    }).toList()
-      ..sort((a, b) {
-        final scoreOrder = b.match.compareTo(a.match);
-        return scoreOrder != 0 ? scoreOrder : a.place.city.compareTo(b.place.city);
-      });
-    return results.take(5).toList();
+      final raw = RoamFeatureBuilder.raw(store: this, place: p,
+          catalog: catalog, history: history);
+      final score = model.predict(RoamFeatureBuilder.vector(model, raw));
+      final reasons = <String>[
+        if (status(p.id) == Stamp.wishlist) 'On your dream list',
+        if (status(p.id) == Stamp.planned) 'Already in your plans',
+        if (tripFeedback[p.id] == 1) 'You asked for more like this',
+        if (raw['vibe_match'] == 1) 'Matches ${vibe.label.toLowerCase()}',
+        if (activities.isNotEmpty && raw['activity_fit']! >= .8) 'Fits selected activities',
+        if (raw['history_fit']! >= .5) 'Inspired by your passport',
+        if (effectiveSeason != 'Anytime' && raw['season_fit']! >= .8) 'Season fit',
+        'Within your budget',
+      ];
+      results.add(TripPick(p, tripCost(p), score, reasons.take(2).join(' · '),
+          reasons: reasons));
+    }
+    results.sort((a,b) {
+      final byScore = b.suitability.compareTo(a.suitability);
+      if (byScore != 0) return byScore;
+      final byCity = a.place.city.compareTo(b.place.city);
+      return byCity != 0 ? byCity : a.place.id.compareTo(b.place.id);
+    });
+    return results;
   }
+
+  List<TripPick> get recommendations => rankedRecommendations.take(5).toList();
+
 }
 
 class RoamScope extends InheritedNotifier<RoamStore> {

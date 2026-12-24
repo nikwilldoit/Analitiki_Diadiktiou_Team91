@@ -55,17 +55,32 @@ class RoamMlpModel {
       );
     }).toList();
 
-    return RoamMlpModel._(
-      featureCount: data['feature_count'] as int,
-      features: (data['features'] as List<dynamic>).cast<String>(),
-      scalerMean: (data['scaler_mean'] as List<dynamic>)
-          .map((v) => (v as num).toDouble())
-          .toList(),
-      scalerScale: (data['scaler_scale'] as List<dynamic>)
-          .map((v) => (v as num).toDouble())
-          .toList(),
-      layers: layers,
-    );
+    final count = data['feature_count'] as int;
+    final features = (data['features'] as List<dynamic>).cast<String>();
+    final means = (data['scaler_mean'] as List<dynamic>)
+        .map((v) => (v as num).toDouble()).toList();
+    final scales = (data['scaler_scale'] as List<dynamic>)
+        .map((v) => (v as num).toDouble()).toList();
+    if (data['version'] != 'roam-v3-data-1' || count != 80 ||
+        features.length != count || features.toSet().length != count ||
+        means.length != count || scales.length != count ||
+        means.any((x) => !x.isFinite) ||
+        scales.any((x) => !x.isFinite || x <= 0)) {
+      throw const FormatException('Invalid model or scaler metadata');
+    }
+    const widths = [80,128,64,32,1];
+    if (layers.length != 4) throw const FormatException('Invalid MLP layer count');
+    for (var i = 0; i < layers.length; i++) {
+      final l = layers[i];
+      if (l.activation != (i == 3 ? 'sigmoid' : 'relu') ||
+          l.bias.length != widths[i+1] || l.weights.length != widths[i+1] ||
+          l.bias.any((x) => !x.isFinite) ||
+          l.weights.any((row) => row.length != widths[i] || row.any((x) => !x.isFinite))) {
+        throw FormatException('Invalid layer $i');
+      }
+    }
+    return RoamMlpModel._(featureCount: count, features: List.unmodifiable(features),
+        scalerMean: means, scalerScale: scales, layers: layers);
   }
 
   /// Υπολογίζει το suitability_score (0..1) από ένα vector 80 features
@@ -79,7 +94,8 @@ class RoamMlpModel {
 
     // 1. StandardScaler transform
     List<double> x = List<double>.generate(featureCount, (i) {
-      final s = _scalerScale[i] == 0 ? 1.0 : _scalerScale[i];
+      if (!rawFeatures[i].isFinite) throw ArgumentError("Non-finite model input");
+      final s = _scalerScale[i];
       return (rawFeatures[i] - _scalerMean[i]) / s;
     });
 
@@ -103,6 +119,10 @@ class RoamMlpModel {
       x = out;
     }
 
-    return x.first;
+    final score = x.first;
+    if (!score.isFinite || score < 0 || score > 1) {
+      throw StateError("Invalid MLP output");
+    }
+    return score;
   }
 }

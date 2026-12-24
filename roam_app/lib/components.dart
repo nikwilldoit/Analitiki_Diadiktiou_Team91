@@ -462,7 +462,7 @@ class _RoamCopilotSheetState extends State<RoamCopilotSheet> {
                             const SizedBox(height: 3),
                             Text(p.why, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Palette.muted, fontSize: 10)),
                           ])),
-                          Column(children: [Text('${p.match}%', style: const TextStyle(color: Palette.mint, fontSize: 18, fontWeight: FontWeight.w800)), const Text('mock match', style: TextStyle(color: Palette.muted, fontSize: 9))]),
+                          Column(children: [Text('${p.matchLabel}%', style: const TextStyle(color: Palette.mint, fontSize: 18, fontWeight: FontWeight.w800)), const Text('ML match', style: TextStyle(color: Palette.muted, fontSize: 9))]),
                         ]),
                       ),
                     ),

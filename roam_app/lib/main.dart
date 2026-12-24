@@ -4,8 +4,10 @@ import 'photo_stub.dart' if (dart.library.html) 'photo_web.dart' if (dart.librar
 import 'package:flutter/material.dart';
 import 'package:flutter/cupertino.dart';
 import 'roam_mlp.dart';
+import 'package:flutter/services.dart' show rootBundle;
 
 part 'core.dart';
+part 'roam_features.dart';
 part 'components.dart';
 part 'passport.dart';
 part 'discover.dart';
@@ -16,11 +18,8 @@ part 'account.dart';
 part 'buddies.dart';
 part 'photos.dart';
 
-late final RoamMlpModel roamMlpModel;
-
-Future<void> main() async {
+void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  roamMlpModel = await RoamMlpModel.loadFromAssets();
   runApp(const RoamApp());
 }
 
