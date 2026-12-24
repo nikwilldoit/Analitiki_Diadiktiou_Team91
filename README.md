@@ -89,7 +89,7 @@ The following issues were addressed during integration:
 - The effective season is now derived from selected travel dates.
 - Loading, retry and empty-result states were added so that the app does not silently bypass its constraints.
 
-An automated Flutter parity test is included at `test/roam_mlp_parity_test.dart`. It compares feature vectors, estimated costs, eligibility, model predictions and rankings against Python reference data. The Python validation passed; a Flutter test execution result is not recorded here.
+An automated Flutter parity test is included at `test/roam_mlp_parity_test.dart`. It compares feature vectors, estimated costs, eligibility, model predictions and rankings against Python reference data. Both Python validation and the automated Flutter parity test passed successfully. All 83 hard constraint checks and 5 soft expectation checks were satisfied, confirming consistency between the trained PyTorch model and its on-device Dart implementation. Detailed evaluation results are available in validation_results.
 
 ### Known limitations
 
