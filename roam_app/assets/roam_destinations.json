@@ -1,0 +1,2640 @@
+[
+  {
+    "id": "gr",
+    "city": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "description": "Ancient streets, sunlit terraces and island escapes.",
+    "highlight": "Sunsets & history",
+    "tip": "Explore Anafiotika early in the morning.",
+    "flight_estimate": 40,
+    "daily_estimate": 68,
+    "lon": 23.72,
+    "lat": 37.98,
+    "vibe": "culture",
+    "activities": [
+      "Acropolis at sunrise",
+      "Walk around Plaka",
+      "Rooftop dinner in Monastiraki"
+    ],
+    "country_id": "gr",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.4,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 0,
+    "min_days": {
+      "Flight": 1,
+      "Train / bus": 1,
+      "Road trip": 1
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.73,
+      "Friends": 0.87,
+      "Family": 0.8
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.71
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "fr",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "description": "Art, hidden cafés and timeless neighbourhoods.",
+    "highlight": "Art & atmosphere",
+    "tip": "Book small museums in advance and walk the Marais.",
+    "flight_estimate": 150,
+    "daily_estimate": 123,
+    "lon": 2.35,
+    "lat": 48.85,
+    "vibe": "culture",
+    "activities": [
+      "Explore Le Marais",
+      "Picnic by the Seine",
+      "Visit Musée d’Orsay"
+    ],
+    "country_id": "fr",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.4,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 2095,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 7,
+      "Road trip": 9
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.69,
+      "Friends": 0.91,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.59
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "it",
+    "city": "Rome",
+    "country": "Italy",
+    "region": "Europe",
+    "description": "A living museum with unforgettable food.",
+    "highlight": "History & pasta",
+    "tip": "Visit Trastevere for an evening food walk.",
+    "flight_estimate": 115,
+    "daily_estimate": 92,
+    "lon": 12.5,
+    "lat": 41.9,
+    "vibe": "food",
+    "activities": [
+      "Roman Forum walk",
+      "Taste pasta in Trastevere",
+      "Watch sunset at Pincio"
+    ],
+    "country_id": "it",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.8,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 1050,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 5,
+      "Road trip": 5
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.69,
+      "Friends": 0.84,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "es",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "description": "Creative architecture meets Mediterranean days.",
+    "highlight": "Culture & coast",
+    "tip": "Reserve the Sagrada Família ahead of time.",
+    "flight_estimate": 160,
+    "daily_estimate": 93,
+    "lon": 2.17,
+    "lat": 41.39,
+    "vibe": "culture",
+    "activities": [
+      "Explore Park Güell",
+      "Beach afternoon",
+      "Discover the Gothic Quarter"
+    ],
+    "country_id": "es",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 1.0,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 1877,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 7,
+      "Road trip": 9
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.85,
+      "Friends": 0.94,
+      "Family": 0.92
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.71
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "pt",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "description": "Golden-hour viewpoints, tiled streets and ocean air.",
+    "highlight": "Colorful city days",
+    "tip": "Ride a tram early before crowds arrive.",
+    "flight_estimate": 190,
+    "daily_estimate": 77,
+    "lon": -9.14,
+    "lat": 38.72,
+    "vibe": "food",
+    "activities": [
+      "Alfama walking route",
+      "Try pastel de nata",
+      "Sunset at Miradouro da Graça"
+    ],
+    "country_id": "pt",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.8,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 2851,
+    "min_days": {
+      "Flight": 3,
+      "Train / bus": 11,
+      "Road trip": 11
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.81,
+      "Friends": 0.87,
+      "Family": 0.88
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.78
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "is",
+    "city": "Reykjavík",
+    "country": "Iceland",
+    "region": "Europe",
+    "description": "Dramatic waterfalls, geothermal pools and wild landscapes.",
+    "highlight": "Wild nature",
+    "tip": "Weather changes fast—keep a flexible road-trip plan.",
+    "flight_estimate": 330,
+    "daily_estimate": 186,
+    "lon": -21.94,
+    "lat": 64.15,
+    "vibe": "adventure",
+    "activities": [
+      "Golden Circle road trip",
+      "Soak in a hot spring",
+      "Look for northern lights"
+    ],
+    "country_id": "is",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.4,
+      "Local food": 0.6,
+      "Beach": 0.2,
+      "Nightlife": 0.2,
+      "Shopping": 0.6,
+      "Nature": 1.0,
+      "Wellness": 1.0
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 4163,
+    "min_days": {
+      "Flight": 3
+    },
+    "companion_scores": {
+      "Solo": 0.67,
+      "Couple": 0.76,
+      "Friends": 0.64,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.67,
+      "Walking": 0.64,
+      "Rental car": 0.95
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "jp",
+    "city": "Kyoto",
+    "country": "Japan",
+    "region": "Asia",
+    "description": "Tranquil temples and lantern-lit alleys.",
+    "highlight": "Calm & culture",
+    "tip": "Take the first train to Fushimi Inari.",
+    "flight_estimate": 740,
+    "daily_estimate": 105,
+    "lon": 135.77,
+    "lat": 35.01,
+    "vibe": "culture",
+    "activities": [
+      "Fushimi Inari hike",
+      "Tea ceremony",
+      "Wander Gion after sunset"
+    ],
+    "country_id": "jp",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.4,
+      "Nightlife": 0.6,
+      "Shopping": 0.8,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.6,
+      "Autumn": 1.0,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 9301,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.78,
+      "Friends": 0.83,
+      "Family": 0.84
+    },
+    "local_transport_scores": {
+      "Public transit": 0.93,
+      "Walking": 0.9,
+      "Rental car": 0.83
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "th",
+    "city": "Chiang Mai",
+    "country": "Thailand",
+    "region": "Asia",
+    "description": "Mountain adventures, markets and warm hospitality.",
+    "highlight": "Nature & food",
+    "tip": "Plan hikes around the seasonal air-quality conditions.",
+    "flight_estimate": 670,
+    "daily_estimate": 48,
+    "lon": 98.98,
+    "lat": 18.79,
+    "vibe": "adventure",
+    "activities": [
+      "Walk the old city",
+      "Visit a cooking class",
+      "Explore forest trails"
+    ],
+    "country_id": "th",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.6,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.6,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 1.0
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 0.4,
+      "Autumn": 0.4,
+      "Winter": 1.0
+    },
+    "distance_from_athens_km": 7468,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.8,
+      "Couple": 0.84,
+      "Friends": 0.86,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.79,
+      "Walking": 0.78,
+      "Rental car": 0.95
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "vn",
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "region": "Asia",
+    "description": "Street food and vivid city energy.",
+    "highlight": "Street-food heaven",
+    "tip": "Try a guided local street-food walk.",
+    "flight_estimate": 680,
+    "daily_estimate": 43,
+    "lon": 105.83,
+    "lat": 21.03,
+    "vibe": "food",
+    "activities": [
+      "Old Quarter food crawl",
+      "Explore Hoan Kiem Lake",
+      "Day trip to Ninh Binh"
+    ],
+    "country_id": "vn",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.6,
+      "Shopping": 0.8,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.8,
+      "Autumn": 0.6,
+      "Winter": 1.0
+    },
+    "distance_from_athens_km": 7920,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.74,
+      "Friends": 0.8,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.85,
+      "Walking": 0.84,
+      "Rental car": 0.78
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "ca",
+    "city": "Vancouver",
+    "country": "Canada",
+    "region": "Americas",
+    "description": "Ocean-front city backed by vast mountains.",
+    "highlight": "Mountains & sea",
+    "tip": "Try the seawall by bicycle.",
+    "flight_estimate": 820,
+    "daily_estimate": 155,
+    "lon": -123.12,
+    "lat": 49.28,
+    "vibe": "adventure",
+    "activities": [
+      "Cycle Stanley Park",
+      "Explore Granville Island",
+      "Hike in North Vancouver"
+    ],
+    "country_id": "ca",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.6,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 1.0,
+      "Winter": 0.4
+    },
+    "distance_from_athens_km": 9779,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.87,
+      "Friends": 0.93,
+      "Family": 0.88
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.95
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "us",
+    "city": "New York",
+    "country": "USA",
+    "region": "Americas",
+    "description": "Iconic skyline, culture and neighbourhood discoveries.",
+    "highlight": "Big-city energy",
+    "tip": "Explore one neighbourhood at a time.",
+    "flight_estimate": 640,
+    "daily_estimate": 205,
+    "lon": -74.0,
+    "lat": 40.71,
+    "vibe": "culture",
+    "activities": [
+      "Walk the High Line",
+      "Explore Brooklyn",
+      "Catch a sunset skyline view"
+    ],
+    "country_id": "us",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 7925,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.69,
+      "Friends": 0.91,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "ma",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "region": "Africa",
+    "description": "Vibrant markets, garden courtyards and nearby desert.",
+    "highlight": "Markets & desert",
+    "tip": "Explore the medina with a local guide.",
+    "flight_estimate": 210,
+    "daily_estimate": 68,
+    "lon": -8.0,
+    "lat": 31.63,
+    "vibe": "adventure",
+    "activities": [
+      "Explore Jemaa el-Fnaa",
+      "Atlas Mountains day trip",
+      "Visit Majorelle Garden"
+    ],
+    "country_id": "ma",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.6,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.4,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 2965,
+    "min_days": {
+      "Flight": 3
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.74,
+      "Friends": 0.83,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.83
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "no",
+    "city": "Bergen",
+    "country": "Norway",
+    "region": "Europe",
+    "description": "Wooden harbour lanes surrounded by misty fjords.",
+    "highlight": "Fjords & hiking",
+    "tip": "Bring a light rain jacket even in summer.",
+    "flight_estimate": 260,
+    "daily_estimate": 160,
+    "lon": 5.32,
+    "lat": 60.39,
+    "vibe": "adventure",
+    "activities": [
+      "See Bryggen",
+      "Take a fjord cruise",
+      "Hike Mount Fløyen"
+    ],
+    "country_id": "no",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.6,
+      "Local food": 0.8,
+      "Beach": 0.2,
+      "Nightlife": 0.2,
+      "Shopping": 0.4,
+      "Nature": 1.0,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.4
+    },
+    "distance_from_athens_km": 2806,
+    "min_days": {
+      "Flight": 3,
+      "Train / bus": 11,
+      "Road trip": 11
+    },
+    "companion_scores": {
+      "Solo": 0.76,
+      "Couple": 0.75,
+      "Friends": 0.68,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.73,
+      "Walking": 0.74,
+      "Rental car": 0.95
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "id",
+    "city": "Denpasar",
+    "country": "Indonesia",
+    "region": "Asia",
+    "description": "Rice terraces, surf spots and peaceful retreats.",
+    "highlight": "Island reset",
+    "tip": "Pick one region instead of crossing the island daily.",
+    "flight_estimate": 690,
+    "daily_estimate": 75,
+    "lon": 115.2167,
+    "lat": -8.65,
+    "vibe": "relaxing",
+    "activities": [
+      "Ubud rice terraces",
+      "Watch the ocean sunset",
+      "Visit a waterfall"
+    ],
+    "country_id": "id",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.6,
+      "Local food": 1.0,
+      "Beach": 1.0,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 1.0
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 10728,
+    "min_days": {
+      "Flight": 6
+    },
+    "companion_scores": {
+      "Solo": 0.8,
+      "Couple": 1.0,
+      "Friends": 0.93,
+      "Family": 0.92
+    },
+    "local_transport_scores": {
+      "Public transit": 0.79,
+      "Walking": 0.78,
+      "Rental car": 0.95
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "ch",
+    "city": "Lucerne",
+    "country": "Switzerland",
+    "region": "Europe",
+    "description": "Lake views, alpine trains and snow-capped peaks.",
+    "highlight": "Alpine postcard",
+    "tip": "Rail passes can be worthwhile for multi-day trips.",
+    "flight_estimate": 185,
+    "daily_estimate": 186,
+    "lon": 8.31,
+    "lat": 47.05,
+    "vibe": "relaxing",
+    "activities": [
+      "Walk Chapel Bridge",
+      "Cruise Lake Lucerne",
+      "Explore Mount Pilatus"
+    ],
+    "country_id": "ch",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.6,
+      "Local food": 0.8,
+      "Beach": 0.4,
+      "Nightlife": 0.4,
+      "Shopping": 0.8,
+      "Nature": 1.0,
+      "Wellness": 1.0
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 1.0
+    },
+    "distance_from_athens_km": 1611,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 7,
+      "Road trip": 7
+    },
+    "companion_scores": {
+      "Solo": 0.76,
+      "Couple": 0.84,
+      "Friends": 0.75,
+      "Family": 0.8
+    },
+    "local_transport_scores": {
+      "Public transit": 0.77,
+      "Walking": 0.74,
+      "Rental car": 0.95
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "gr-thessaloniki",
+    "country_id": "gr",
+    "city": "Thessaloniki",
+    "country": "Greece",
+    "region": "Europe",
+    "lon": 22.94,
+    "lat": 40.64,
+    "vibe": "food",
+    "flight_estimate": 40,
+    "daily_estimate": 65,
+    "description": "Waterfront walks, Byzantine monuments and a lively food scene.",
+    "highlight": "Food & waterfront",
+    "activities": [
+      "White Tower",
+      "Ano Poli",
+      "Modiano Market"
+    ],
+    "tip": "Try bougatsa for breakfast.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.6,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 303,
+    "min_days": {
+      "Flight": 1,
+      "Train / bus": 3,
+      "Road trip": 3
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.77,
+      "Friends": 0.87,
+      "Family": 0.8
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.71
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "gr-chania",
+    "country_id": "gr",
+    "city": "Chania",
+    "country": "Greece",
+    "region": "Europe",
+    "lon": 24.02,
+    "lat": 35.51,
+    "vibe": "relaxing",
+    "flight_estimate": 95,
+    "daily_estimate": 85,
+    "description": "A Venetian harbour and Cretan beaches.",
+    "highlight": "Coastal escape",
+    "activities": [
+      "Old Venetian Harbour",
+      "Balos lagoon",
+      "Local Cretan tavernas"
+    ],
+    "tip": "Rent a car only if exploring outside the city.",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 1.0,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.4
+    },
+    "distance_from_athens_km": 276,
+    "min_days": {
+      "Flight": 1
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.95,
+      "Friends": 0.9,
+      "Family": 0.96
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.9
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "fr-lyon",
+    "country_id": "fr",
+    "city": "Lyon",
+    "country": "France",
+    "region": "Europe",
+    "lon": 4.84,
+    "lat": 45.76,
+    "vibe": "food",
+    "flight_estimate": 180,
+    "daily_estimate": 102,
+    "description": "Riverside neighbourhoods and a remarkable culinary heritage.",
+    "highlight": "French gastronomy",
+    "activities": [
+      "Vieux Lyon",
+      "Fourvière",
+      "Les Halles Paul Bocuse"
+    ],
+    "tip": "Try a traditional bouchon.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 0.8,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 1780,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 7,
+      "Road trip": 7
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.69,
+      "Friends": 0.87,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.85,
+      "Walking": 0.84,
+      "Rental car": 0.71
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "fr-nice",
+    "country_id": "fr",
+    "city": "Nice",
+    "country": "France",
+    "region": "Europe",
+    "lon": 7.26,
+    "lat": 43.7,
+    "vibe": "relaxing",
+    "flight_estimate": 185,
+    "daily_estimate": 120,
+    "description": "Mediterranean seafront and colourful old streets.",
+    "highlight": "Riviera days",
+    "activities": [
+      "Promenade des Anglais",
+      "Castle Hill",
+      "Cours Saleya market"
+    ],
+    "tip": "Explore coastal villages by train.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.8,
+      "Nightlife": 0.8,
+      "Shopping": 0.8,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 1520,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 7,
+      "Road trip": 7
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.86,
+      "Friends": 0.87,
+      "Family": 0.88
+    },
+    "local_transport_scores": {
+      "Public transit": 0.85,
+      "Walking": 0.84,
+      "Rental car": 0.78
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "it-florence",
+    "country_id": "it",
+    "city": "Florence",
+    "country": "Italy",
+    "region": "Europe",
+    "lon": 11.26,
+    "lat": 43.77,
+    "vibe": "culture",
+    "flight_estimate": 145,
+    "daily_estimate": 100,
+    "description": "Renaissance art and Tuscan streets.",
+    "highlight": "Art & architecture",
+    "activities": [
+      "Uffizi Gallery",
+      "Duomo",
+      "Piazzale Michelangelo"
+    ],
+    "tip": "Book the Uffizi before visiting.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.6,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.8,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 1228,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 5,
+      "Road trip": 7
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.69,
+      "Friends": 0.77,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "it-naples",
+    "country_id": "it",
+    "city": "Naples",
+    "country": "Italy",
+    "region": "Europe",
+    "lon": 14.27,
+    "lat": 40.85,
+    "vibe": "food",
+    "flight_estimate": 120,
+    "daily_estimate": 78,
+    "description": "Historic streets, pizza and views of Vesuvius.",
+    "highlight": "Pizza & history",
+    "activities": [
+      "Spaccanapoli",
+      "National Archaeological Museum",
+      "Pompeii day trip"
+    ],
+    "tip": "Try a local pizzeria in the historic centre.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.8,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 872,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 5,
+      "Road trip": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.81,
+      "Friends": 0.87,
+      "Family": 0.88
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.78
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "es-madrid",
+    "country_id": "es",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "lon": -3.7,
+    "lat": 40.42,
+    "vibe": "culture",
+    "flight_estimate": 170,
+    "daily_estimate": 95,
+    "description": "World-class galleries and energetic neighbourhoods.",
+    "highlight": "Museums & tapas",
+    "activities": [
+      "Prado Museum",
+      "Retiro Park",
+      "Mercado de San Miguel"
+    ],
+    "tip": "Enjoy tapas away from the busiest squares.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.6,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 2369,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 9,
+      "Road trip": 9
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.69,
+      "Friends": 0.91,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "es-seville",
+    "country_id": "es",
+    "city": "Seville",
+    "country": "Spain",
+    "region": "Europe",
+    "lon": -5.98,
+    "lat": 37.39,
+    "vibe": "culture",
+    "flight_estimate": 205,
+    "daily_estimate": 83,
+    "description": "Andalusian courtyards, flamenco and orange trees.",
+    "highlight": "Andalusian culture",
+    "activities": [
+      "Royal Alcázar",
+      "Plaza de España",
+      "Triana"
+    ],
+    "tip": "Reserve monuments and avoid midday heat in summer.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 0.8,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.4,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 2603,
+    "min_days": {
+      "Flight": 3,
+      "Train / bus": 9,
+      "Road trip": 11
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.69,
+      "Friends": 0.87,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.85,
+      "Walking": 0.84,
+      "Rental car": 0.71
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "pt-porto",
+    "country_id": "pt",
+    "city": "Porto",
+    "country": "Portugal",
+    "region": "Europe",
+    "lon": -8.61,
+    "lat": 41.15,
+    "vibe": "food",
+    "flight_estimate": 200,
+    "daily_estimate": 76,
+    "description": "A hilly riverside city with blue tiles and cafés.",
+    "highlight": "Riverside flavours",
+    "activities": [
+      "Ribeira",
+      "Dom Luís I Bridge",
+      "Bolhão Market"
+    ],
+    "tip": "Cross to Gaia for the sunset.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.6,
+      "Nightlife": 0.8,
+      "Shopping": 0.8,
+      "Nature": 0.8,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 2778,
+    "min_days": {
+      "Flight": 3,
+      "Train / bus": 9,
+      "Road trip": 11
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.77,
+      "Friends": 0.87,
+      "Family": 0.84
+    },
+    "local_transport_scores": {
+      "Public transit": 0.85,
+      "Walking": 0.84,
+      "Rental car": 0.78
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "is-akureyri",
+    "country_id": "is",
+    "city": "Akureyri",
+    "country": "Iceland",
+    "region": "Europe",
+    "lon": -18.09,
+    "lat": 65.68,
+    "vibe": "adventure",
+    "flight_estimate": 420,
+    "daily_estimate": 145,
+    "description": "A northern gateway to Icelandic landscapes.",
+    "highlight": "Northern nature",
+    "activities": [
+      "Botanical Garden",
+      "Goðafoss",
+      "Whale watching nearby"
+    ],
+    "tip": "Check road conditions before excursions.",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.4,
+      "Local food": 0.6,
+      "Beach": 0.2,
+      "Nightlife": 0.2,
+      "Shopping": 0.4,
+      "Nature": 1.0,
+      "Wellness": 1.0
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 4071,
+    "min_days": {
+      "Flight": 3
+    },
+    "companion_scores": {
+      "Solo": 0.67,
+      "Couple": 0.76,
+      "Friends": 0.64,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.65,
+      "Walking": 0.64,
+      "Rental car": 0.95
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "jp-tokyo",
+    "country_id": "jp",
+    "city": "Tokyo",
+    "country": "Japan",
+    "region": "Asia",
+    "lon": 139.69,
+    "lat": 35.68,
+    "vibe": "culture",
+    "flight_estimate": 800,
+    "daily_estimate": 115,
+    "description": "Modern districts, quiet shrines and excellent food.",
+    "highlight": "Urban culture",
+    "activities": [
+      "Sensō-ji",
+      "Shibuya",
+      "Meiji Shrine"
+    ],
+    "tip": "Use the rail network and explore one district at a time.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.6,
+      "Autumn": 1.0,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 9507,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.74,
+      "Friends": 0.91,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "jp-osaka",
+    "country_id": "jp",
+    "city": "Osaka",
+    "country": "Japan",
+    "region": "Asia",
+    "lon": 135.5,
+    "lat": 34.69,
+    "vibe": "food",
+    "flight_estimate": 780,
+    "daily_estimate": 95,
+    "description": "A relaxed metropolis celebrated for street food.",
+    "highlight": "Street food",
+    "activities": [
+      "Dōtonbori",
+      "Osaka Castle",
+      "Kuromon Market"
+    ],
+    "tip": "Try takoyaki and okonomiyaki.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.6,
+      "Autumn": 1.0,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 9307,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.69,
+      "Friends": 0.91,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "th-bangkok",
+    "country_id": "th",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "region": "Asia",
+    "lon": 100.5,
+    "lat": 13.75,
+    "vibe": "food",
+    "flight_estimate": 640,
+    "daily_estimate": 56,
+    "description": "Grand temples, river boats and bustling markets.",
+    "highlight": "Temples & markets",
+    "activities": [
+      "Grand Palace",
+      "Wat Arun",
+      "Chatuchak Market"
+    ],
+    "tip": "Use public transport or river boats.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 0.4,
+      "Autumn": 0.4,
+      "Winter": 1.0
+    },
+    "distance_from_athens_km": 7923,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.79,
+      "Friends": 0.91,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "th-phuket",
+    "country_id": "th",
+    "city": "Phuket",
+    "country": "Thailand",
+    "region": "Asia",
+    "lon": 98.39,
+    "lat": 7.88,
+    "vibe": "relaxing",
+    "flight_estimate": 700,
+    "daily_estimate": 82,
+    "description": "Tropical beaches and colourful old-town streets.",
+    "highlight": "Beach escape",
+    "activities": [
+      "Old Phuket Town",
+      "Kata Beach",
+      "Boat excursion"
+    ],
+    "tip": "Choose your beach base before booking.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.6,
+      "Local food": 1.0,
+      "Beach": 1.0,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 1.0
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 0.4,
+      "Autumn": 0.4,
+      "Winter": 1.0
+    },
+    "distance_from_athens_km": 8128,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.8,
+      "Couple": 1.0,
+      "Friends": 0.87,
+      "Family": 0.92
+    },
+    "local_transport_scores": {
+      "Public transit": 0.79,
+      "Walking": 0.78,
+      "Rental car": 0.85
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "vn-hochiminh",
+    "country_id": "vn",
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "region": "Asia",
+    "lon": 106.63,
+    "lat": 10.82,
+    "vibe": "food",
+    "flight_estimate": 690,
+    "daily_estimate": 46,
+    "description": "Bustling markets and a rich coffee culture.",
+    "highlight": "Markets & food",
+    "activities": [
+      "Ben Thanh Market",
+      "War Remnants Museum",
+      "Street-food walk"
+    ],
+    "tip": "Explore local cafés in District 3.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 0.6,
+      "Autumn": 0.8,
+      "Winter": 1.0
+    },
+    "distance_from_athens_km": 8653,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.69,
+      "Friends": 0.84,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "vn-danang",
+    "country_id": "vn",
+    "city": "Da Nang",
+    "country": "Vietnam",
+    "region": "Asia",
+    "lon": 108.2,
+    "lat": 16.05,
+    "vibe": "relaxing",
+    "flight_estimate": 720,
+    "daily_estimate": 52,
+    "description": "A coastal city near mountains and heritage towns.",
+    "highlight": "Coastal adventures",
+    "activities": [
+      "My Khe Beach",
+      "Marble Mountains",
+      "Hội An day trip"
+    ],
+    "tip": "Choose a base near the beach or river.",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 1.0,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.6,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 8444,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.95,
+      "Friends": 0.9,
+      "Family": 0.96
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.9
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "ca-montreal",
+    "country_id": "ca",
+    "city": "Montréal",
+    "country": "Canada",
+    "region": "Americas",
+    "lon": -73.57,
+    "lat": 45.5,
+    "vibe": "culture",
+    "flight_estimate": 650,
+    "daily_estimate": 126,
+    "description": "European-inspired streets and vibrant neighbourhoods.",
+    "highlight": "Culture & cafés",
+    "activities": [
+      "Old Montréal",
+      "Mount Royal",
+      "Jean-Talon Market"
+    ],
+    "tip": "Explore on foot or by metro.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 1.0,
+      "Winter": 0.4
+    },
+    "distance_from_athens_km": 7601,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.74,
+      "Friends": 0.87,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.78
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "ca-toronto",
+    "country_id": "ca",
+    "city": "Toronto",
+    "country": "Canada",
+    "region": "Americas",
+    "lon": -79.38,
+    "lat": 43.65,
+    "vibe": "culture",
+    "flight_estimate": 680,
+    "daily_estimate": 145,
+    "description": "A multicultural city on Lake Ontario.",
+    "highlight": "City exploration",
+    "activities": [
+      "CN Tower",
+      "Kensington Market",
+      "Toronto Islands"
+    ],
+    "tip": "Take a ferry on a clear day.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.6,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 1.0,
+      "Winter": 0.4
+    },
+    "distance_from_athens_km": 8096,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.77,
+      "Friends": 0.84,
+      "Family": 0.8
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "us-chicago",
+    "country_id": "us",
+    "city": "Chicago",
+    "country": "USA",
+    "region": "Americas",
+    "lon": -87.63,
+    "lat": 41.88,
+    "vibe": "culture",
+    "flight_estimate": 700,
+    "daily_estimate": 158,
+    "description": "Architecture, museums and lakefront parks.",
+    "highlight": "Architecture & art",
+    "activities": [
+      "Millennium Park",
+      "Art Institute",
+      "Architecture river tour"
+    ],
+    "tip": "Walk the lakefront in good weather.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.6,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 1.0,
+      "Winter": 0.4
+    },
+    "distance_from_athens_km": 8743,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.77,
+      "Friends": 0.84,
+      "Family": 0.84
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "us-sanfrancisco",
+    "country_id": "us",
+    "city": "San Francisco",
+    "country": "USA",
+    "region": "Americas",
+    "lon": -122.42,
+    "lat": 37.77,
+    "vibe": "adventure",
+    "flight_estimate": 880,
+    "daily_estimate": 190,
+    "description": "Hilly streets, bayside walks and coastal scenery.",
+    "highlight": "Coast & city",
+    "activities": [
+      "Golden Gate Bridge",
+      "Presidio",
+      "Ferry Building"
+    ],
+    "tip": "Bring layers for changing temperatures.",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.4,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 10906,
+    "min_days": {
+      "Flight": 6
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.78,
+      "Friends": 0.9,
+      "Family": 0.8
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.83
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "ma-fes",
+    "country_id": "ma",
+    "city": "Fes",
+    "country": "Morocco",
+    "region": "Africa",
+    "lon": -5.0,
+    "lat": 34.04,
+    "vibe": "culture",
+    "flight_estimate": 205,
+    "daily_estimate": 53,
+    "description": "Historic medina lanes and traditional crafts.",
+    "highlight": "Heritage",
+    "activities": [
+      "Fes el Bali",
+      "Bou Inania Madrasa",
+      "Craft workshops"
+    ],
+    "tip": "Arrange a reputable local guide.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.6,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.4,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 2610,
+    "min_days": {
+      "Flight": 3
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.69,
+      "Friends": 0.8,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.71
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "ma-essaouira",
+    "country_id": "ma",
+    "city": "Essaouira",
+    "country": "Morocco",
+    "region": "Africa",
+    "lon": -9.77,
+    "lat": 31.51,
+    "vibe": "relaxing",
+    "flight_estimate": 245,
+    "daily_estimate": 65,
+    "description": "Atlantic winds and a peaceful walled medina.",
+    "highlight": "Ocean escape",
+    "activities": [
+      "Medina",
+      "Fishing harbour",
+      "Beach walk"
+    ],
+    "tip": "Enjoy the fresh seafood near the harbour.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.6,
+      "Local food": 1.0,
+      "Beach": 0.8,
+      "Nightlife": 0.6,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 3125,
+    "min_days": {
+      "Flight": 3
+    },
+    "companion_scores": {
+      "Solo": 0.8,
+      "Couple": 0.91,
+      "Friends": 0.8,
+      "Family": 0.88
+    },
+    "local_transport_scores": {
+      "Public transit": 0.79,
+      "Walking": 0.78,
+      "Rental car": 0.85
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "no-oslo",
+    "country_id": "no",
+    "city": "Oslo",
+    "country": "Norway",
+    "region": "Europe",
+    "lon": 10.75,
+    "lat": 59.91,
+    "vibe": "culture",
+    "flight_estimate": 240,
+    "daily_estimate": 165,
+    "description": "Waterfront architecture, museums and forest paths.",
+    "highlight": "Nordic culture",
+    "activities": [
+      "Opera House",
+      "MUNCH",
+      "Vigeland Park"
+    ],
+    "tip": "Use transit to reach nearby forests.",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.4,
+      "Nightlife": 0.6,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 1.0,
+      "Autumn": 1.0,
+      "Winter": 0.4
+    },
+    "distance_from_athens_km": 2605,
+    "min_days": {
+      "Flight": 3,
+      "Train / bus": 9,
+      "Road trip": 11
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.78,
+      "Friends": 0.83,
+      "Family": 0.84
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.83
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "id-jakarta",
+    "country_id": "id",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "region": "Asia",
+    "lon": 106.85,
+    "lat": -6.21,
+    "vibe": "food",
+    "flight_estimate": 690,
+    "daily_estimate": 54,
+    "description": "A lively metropolis with diverse food and history.",
+    "highlight": "Markets & history",
+    "activities": [
+      "Kota Tua",
+      "National Monument",
+      "Local food markets"
+    ],
+    "tip": "Plan extra time for local traffic.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.6,
+      "Summer": 0.8,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 9834,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.69,
+      "Friends": 0.84,
+      "Family": 0.72
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "ch-zurich",
+    "country_id": "ch",
+    "city": "Zürich",
+    "country": "Switzerland",
+    "region": "Europe",
+    "lon": 8.54,
+    "lat": 47.37,
+    "vibe": "culture",
+    "flight_estimate": 180,
+    "daily_estimate": 195,
+    "description": "Lakefront promenades and a historic old town.",
+    "highlight": "Lakes & culture",
+    "activities": [
+      "Altstadt",
+      "Lake Zürich",
+      "Kunsthaus"
+    ],
+    "tip": "Use trains for day trips.",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 1.0
+    },
+    "distance_from_athens_km": 1617,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 7,
+      "Road trip": 7
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.74,
+      "Friends": 0.9,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.83
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "deu-berlin",
+    "country_id": "deu",
+    "city": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "lon": 13.4,
+    "lat": 52.52,
+    "vibe": "culture",
+    "flight_estimate": 150,
+    "daily_estimate": 95,
+    "description": "Layered history, galleries and independent neighbourhoods.",
+    "highlight": "Art & history",
+    "activities": [
+      "Museum Island",
+      "Brandenburg Gate",
+      "East Side Gallery"
+    ],
+    "tip": "Explore neighbourhoods by transit.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 1803,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 7,
+      "Road trip": 9
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.69,
+      "Friends": 0.91,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "deu-munich",
+    "country_id": "deu",
+    "city": "Munich",
+    "country": "Germany",
+    "region": "Europe",
+    "lon": 11.58,
+    "lat": 48.14,
+    "vibe": "culture",
+    "flight_estimate": 160,
+    "daily_estimate": 120,
+    "description": "Bavarian history and nearby Alpine landscapes.",
+    "highlight": "Culture & parks",
+    "activities": [
+      "Marienplatz",
+      "English Garden",
+      "Deutsches Museum"
+    ],
+    "tip": "Try a regional food market.",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 0.8,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 1496,
+    "min_days": {
+      "Flight": 2,
+      "Train / bus": 7,
+      "Road trip": 7
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.74,
+      "Friends": 0.9,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.85,
+      "Walking": 0.84,
+      "Rental car": 0.83
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "gbr-london",
+    "country_id": "gbr",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lon": -0.13,
+    "lat": 51.51,
+    "vibe": "culture",
+    "flight_estimate": 210,
+    "daily_estimate": 170,
+    "description": "Historic landmarks and diverse creative districts.",
+    "highlight": "Museums & theatre",
+    "activities": [
+      "British Museum",
+      "South Bank",
+      "Borough Market"
+    ],
+    "tip": "Many major museums offer free general admission.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 2392,
+    "min_days": {
+      "Flight": 2
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.69,
+      "Friends": 0.91,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 3
+  },
+  {
+    "id": "gbr-edinburgh",
+    "country_id": "gbr",
+    "city": "Edinburgh",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lon": -3.19,
+    "lat": 55.95,
+    "vibe": "adventure",
+    "flight_estimate": 245,
+    "daily_estimate": 125,
+    "description": "A dramatic old town surrounded by hills.",
+    "highlight": "Castle & hills",
+    "activities": [
+      "Edinburgh Castle",
+      "Arthur’s Seat",
+      "Royal Mile"
+    ],
+    "tip": "Wear shoes suitable for steep streets.",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.6,
+      "Shopping": 0.8,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 0.8,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.6
+    },
+    "distance_from_athens_km": 2823,
+    "min_days": {
+      "Flight": 3
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.74,
+      "Friends": 0.83,
+      "Family": 0.8
+    },
+    "local_transport_scores": {
+      "Public transit": 0.93,
+      "Walking": 0.9,
+      "Rental car": 0.83
+    },
+    "ideal_days": 5
+  },
+  {
+    "id": "aus-sydney",
+    "country_id": "aus",
+    "city": "Sydney",
+    "country": "Australia",
+    "region": "Oceania",
+    "lon": 151.21,
+    "lat": -33.87,
+    "vibe": "relaxing",
+    "flight_estimate": 1100,
+    "daily_estimate": 155,
+    "description": "Harbour scenery and ocean beaches.",
+    "highlight": "Coastal city",
+    "activities": [
+      "Opera House",
+      "Bondi Beach",
+      "Harbour ferry"
+    ],
+    "tip": "Walk the coastal path in good weather.",
+    "activity_scores": {
+      "Hiking": 0.8,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 1.0,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.8,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 15327,
+    "min_days": {
+      "Flight": 6
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.95,
+      "Friends": 0.9,
+      "Family": 0.96
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.9
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "aus-melbourne",
+    "country_id": "aus",
+    "city": "Melbourne",
+    "country": "Australia",
+    "region": "Oceania",
+    "lon": 144.96,
+    "lat": -37.81,
+    "vibe": "food",
+    "flight_estimate": 1120,
+    "daily_estimate": 145,
+    "description": "Laneway cafés and a strong arts scene.",
+    "highlight": "Coffee & culture",
+    "activities": [
+      "Queen Victoria Market",
+      "NGV",
+      "Royal Botanic Gardens"
+    ],
+    "tip": "Explore the laneways on foot.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.6,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.8,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 14950,
+    "min_days": {
+      "Flight": 6
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.82,
+      "Friends": 0.87,
+      "Family": 0.84
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.78
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "bra-rio",
+    "country_id": "bra",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "region": "South America",
+    "lon": -43.17,
+    "lat": -22.91,
+    "vibe": "adventure",
+    "flight_estimate": 850,
+    "daily_estimate": 92,
+    "description": "Mountains and beaches frame a vibrant city.",
+    "highlight": "Nature & coast",
+    "activities": [
+      "Sugarloaf Mountain",
+      "Christ the Redeemer",
+      "Copacabana"
+    ],
+    "tip": "Use reputable transport and local guidance.",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.6,
+      "Local food": 1.0,
+      "Beach": 1.0,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.8,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 9718,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.8,
+      "Couple": 0.95,
+      "Friends": 1.0,
+      "Family": 0.92
+    },
+    "local_transport_scores": {
+      "Public transit": 0.79,
+      "Walking": 0.78,
+      "Rental car": 0.95
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "bra-saopaulo",
+    "country_id": "bra",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "region": "South America",
+    "lon": -46.63,
+    "lat": -23.55,
+    "vibe": "food",
+    "flight_estimate": 820,
+    "daily_estimate": 85,
+    "description": "A vast multicultural city with excellent gastronomy.",
+    "highlight": "Food & art",
+    "activities": [
+      "MASP",
+      "Ibirapuera Park",
+      "Municipal Market"
+    ],
+    "tip": "Explore a few neighbourhoods per day.",
+    "activity_scores": {
+      "Hiking": 0.4,
+      "Museums": 1.0,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 1.0,
+      "Shopping": 1.0,
+      "Nature": 0.6,
+      "Wellness": 0.4
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.8,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 10026,
+    "min_days": {
+      "Flight": 6
+    },
+    "companion_scores": {
+      "Solo": 0.9,
+      "Couple": 0.69,
+      "Friends": 0.91,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.95,
+      "Walking": 0.9,
+      "Rental car": 0.66
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "zaf-capetown",
+    "country_id": "zaf",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "region": "Africa",
+    "lon": 18.42,
+    "lat": -33.92,
+    "vibe": "adventure",
+    "flight_estimate": 750,
+    "daily_estimate": 95,
+    "description": "A dramatic mountain backdrop and Atlantic coastline.",
+    "highlight": "Mountain & ocean",
+    "activities": [
+      "Table Mountain",
+      "V&A Waterfront",
+      "Kirstenbosch"
+    ],
+    "tip": "Check weather and use reputable local transport.",
+    "activity_scores": {
+      "Hiking": 1.0,
+      "Museums": 0.6,
+      "Local food": 1.0,
+      "Beach": 0.8,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 1.0,
+      "Wellness": 0.8
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 0.8,
+      "Autumn": 1.0,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 8014,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.8,
+      "Couple": 0.91,
+      "Friends": 0.93,
+      "Family": 0.88
+    },
+    "local_transport_scores": {
+      "Public transit": 0.79,
+      "Walking": 0.78,
+      "Rental car": 0.95
+    },
+    "ideal_days": 8
+  },
+  {
+    "id": "zaf-johannesburg",
+    "country_id": "zaf",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "region": "Africa",
+    "lon": 28.04,
+    "lat": -26.2,
+    "vibe": "culture",
+    "flight_estimate": 720,
+    "daily_estimate": 85,
+    "description": "A major cultural and historical centre.",
+    "highlight": "History & art",
+    "activities": [
+      "Apartheid Museum",
+      "Constitution Hill",
+      "Maboneng"
+    ],
+    "tip": "Plan routes and use reputable transport.",
+    "activity_scores": {
+      "Hiking": 0.6,
+      "Museums": 0.8,
+      "Local food": 1.0,
+      "Beach": 0.2,
+      "Nightlife": 0.8,
+      "Shopping": 1.0,
+      "Nature": 0.8,
+      "Wellness": 0.6
+    },
+    "season_scores": {
+      "Spring": 1.0,
+      "Summer": 1.0,
+      "Autumn": 0.8,
+      "Winter": 0.8
+    },
+    "distance_from_athens_km": 7151,
+    "min_days": {
+      "Flight": 5
+    },
+    "companion_scores": {
+      "Solo": 0.85,
+      "Couple": 0.74,
+      "Friends": 0.87,
+      "Family": 0.76
+    },
+    "local_transport_scores": {
+      "Public transit": 0.87,
+      "Walking": 0.84,
+      "Rental car": 0.78
+    },
+    "ideal_days": 8
+  }
+]

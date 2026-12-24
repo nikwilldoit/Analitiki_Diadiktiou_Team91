@@ -1,15 +1,13 @@
 part of 'main.dart';
 
-
-
-/// V2: a clickable preview of a content-based recommendation experience.
-/// All destinations, match scores and price estimates are deterministic mock data.
+/// V3: constraint-filtered, on-device MLP destination ranking.
 class PlannerScreen extends StatelessWidget {
   const PlannerScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final store = RoamScope.of(context);
+    final recommendations = store.generated ? store.recommendations : <TripPick>[];
     return PageFrame(children: [
       Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Expanded(child: SectionHeading(
@@ -83,7 +81,10 @@ class PlannerScreen extends StatelessWidget {
           const MiniDivider(),
           const _FieldLabel('PREFERRED SEASON', Icons.calendar_month_rounded),
           const SizedBox(height: 11),
-          Wrap(spacing: 8, runSpacing: 8, children:
+          if (store.tripDates != null)
+            Text('Based on your dates: ${store.effectiveSeason}',
+              style: const TextStyle(color: Palette.mint))
+          else Wrap(spacing: 8, runSpacing: 8, children:
             ['Anytime', 'Spring', 'Summer', 'Autumn', 'Winter'].map((v) => Pill(
               text: v, color: Palette.purple,
               selected: store.season == v, onTap: () => store.setSeason(v),
@@ -101,10 +102,10 @@ class PlannerScreen extends StatelessWidget {
           Slider(value: store.days.toDouble(), min: 1, max: 30, divisions: 29,
             label: '${store.days} days', activeColor: Palette.mint,
             inactiveColor: Palette.outline, onChanged: store.setDays),
-          OutlinedButton.icon(onPressed:()async{final dates=await pickTravelDates(context,store.tripDates);if(dates!=null&&context.mounted){if(dates.duration.inDays>=30){ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Choose up to 30 days.')));return;}store.setTripDates(dates);}},icon:const Icon(Icons.date_range),label:Text(store.tripDates==null?'Choose dates (optional)':'${shortDate(store.tripDates!.start)} – ${shortDate(store.tripDates!.end)}')),
+          OutlinedButton.icon(onPressed:()async{final dates=await pickTravelDates(context,store.tripDates);if(dates!=null&&context.mounted){if(DateTime.utc(dates.end.year,dates.end.month,dates.end.day).difference(DateTime.utc(dates.start.year,dates.start.month,dates.start.day)).inDays>=30){ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Choose up to 30 days.')));return;}store.setTripDates(dates);}},icon:const Icon(Icons.date_range),label:Text(store.tripDates==null?'Choose dates (optional)':'${shortDate(store.tripDates!.start)} – ${shortDate(store.tripDates!.end)}')),
           if(store.tripDates!=null)TextButton(onPressed:()=>store.setTripDates(null),child:const Text('Clear dates')),
         ])),
-        const SizedBox(height:12),
+        const SizedBox(height: 12),
         GlassCard(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
           const _FieldLabel('STAY & TRANSPORT',Icons.hotel_outlined),const SizedBox(height:12),
           choiceField('Accommodation',store.accommodation,['Hotel','Hostel','Apartment','Resort'],(v)=>store.setOption('accommodation',v)),const SizedBox(height:10),
@@ -118,9 +119,15 @@ class PlannerScreen extends StatelessWidget {
         ActionButton(text: 'Reveal my travel matches' , icon: Icons.auto_awesome_rounded,
           onTap: store.generate),
         const SizedBox(height: 12),
-        const Center(child: Text('INTERACTIVE AI RECOMMENDER CONCEPT · DEMO DATA',
-          textAlign: TextAlign.center,
-          style: TextStyle(color: Palette.muted, fontSize: 9, letterSpacing: .45))),
+        Center(
+          child: Text(
+            store.isMlpReady
+                ? 'POWERED BY ROAM MLP MODEL (80 FEATURES)'
+                : store.isMlpLoading ? 'LOADING RECOMMENDATION MODEL' : 'MODEL UNAVAILABLE',
+            textAlign: TextAlign.center,
+            style: const TextStyle(color: Palette.muted, fontSize: 9, letterSpacing: .45),
+          ),
+        ),
       ] else ...[
         _ResultsSummary(store: store),
         const SizedBox(height: 15),
@@ -132,21 +139,33 @@ class PlannerScreen extends StatelessWidget {
           Expanded(child: Text('Recommended for you', style: Theme.of(context).textTheme.titleLarge)),
         ]),
         const SizedBox(height: 5),
-        const Text('Ordered by your simulated personal match score.',
-          style: TextStyle(color: Palette.muted, fontSize: 11.5)),
+        Text(
+          store.isMlpReady
+              ? 'Ordered by your ROAM MLP suitability score.'
+              : 'Recommendations require the trained model.',
+          style: const TextStyle(color: Palette.muted, fontSize: 11.5),
+        ),
         const SizedBox(height: 12),
-        if (store.recommendations.isEmpty)
+        if (!store.isMlpReady)
+          GlassCard(child: Column(children: [
+            if (store.isMlpLoading) const CircularProgressIndicator()
+            else ...[
+              Text(store.modelLoadError ?? 'Recommendation model unavailable.'),
+              TextButton(onPressed: store.loadMlpModel, child: const Text('Retry')),
+            ],
+          ]))
+        else if (recommendations.isEmpty)
           GlassCard(child: Column(children: [
             const Icon(Icons.travel_explore_rounded, color: Palette.muted, size: 32),
             const SizedBox(height: 8),
             const Text('No matches for these choices', style: TextStyle(color: Palette.white, fontWeight: FontWeight.w700)),
             const SizedBox(height: 5),
-            const Text('Try another region or transport option, clear your target or reset feedback.', style: TextStyle(color: Palette.muted, fontSize: 11)),
+            const Text('Adjust budget, duration, region or transport, clear your target or reset feedback.', style: TextStyle(color: Palette.muted, fontSize: 11)),
             const SizedBox(height: 12),
             TextButton.icon(onPressed: store.clearTripFeedback,
               icon: const Icon(Icons.refresh_rounded), label: const Text('Reset feedback')),
           ])),
-        ...store.recommendations.asMap().entries.map((entry) => Padding(
+        ...recommendations.asMap().entries.map((entry) => Padding(
           padding: const EdgeInsets.only(bottom: 13),
           child: _PersonalizedTripCard(
             key: ValueKey(entry.value.place.id),
@@ -178,9 +197,13 @@ class PlannerScreen extends StatelessWidget {
           ],
         )),
         const SizedBox(height: 15),
-        const Text('V2 MOCKUP · Rule-based scores, fictional costs, no trained AI or live booking data.',
+        Text(
+          store.isMlpReady
+              ? 'ROAM MLP active · Suitability scores predicted on-device from 80 features. Fictional costs, no live booking data.'
+              : 'No scores are shown until the trained model is ready.',
           textAlign: TextAlign.center,
-          style: TextStyle(color: Palette.muted, fontSize: 10, height: 1.5)),
+          style: const TextStyle(color: Palette.muted, fontSize: 10, height: 1.5),
+        ),
         const SizedBox(height: 13),
         ActionButton(text: 'Adjust my trip', icon: Icons.tune_rounded,
           onTap: store.editTrip, filled: false),
@@ -375,7 +398,7 @@ class _ResultsSummary extends StatelessWidget {
       Wrap(spacing: 7, runSpacing: 7, children: [
         Pill(text: store.region, selected: true),
         Pill(text: store.vibe.label, color: Palette.orange, selected: true),
-        Pill(text: store.season, color: Palette.purple, selected: true),
+        Pill(text: store.effectiveSeason, color: Palette.purple, selected: true),
         if(store.tripDates!=null) Pill(text:'${shortDate(store.tripDates!.start)} – ${shortDate(store.tripDates!.end)}',selected:true),
         Pill(text: store.accommodation, selected:true),Pill(text:store.hotel,selected:true),Pill(text:store.transport,selected:true),Pill(text:store.localTransport,selected:true),
         ...store.activities.map((a)=>Pill(text:a,color:Palette.orange,selected:true)),
@@ -421,7 +444,7 @@ class _PersonalizedTripCard extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 7),
             decoration: BoxDecoration(color: Palette.mint.withOpacity(.13),
               borderRadius: BorderRadius.circular(11)),
-            child: Text('${result.match}% match', style: const TextStyle(
+            child: Text('${result.matchLabel}% match', style: const TextStyle(
               color: Palette.mint, fontSize: 11, fontWeight: FontWeight.w700)),
           ),
         ]),
@@ -480,14 +503,9 @@ class _PersonalizedTripCard extends StatelessWidget {
                 )).toList(),
               )),
               const SizedBox(height: 12),
-              _MatchingFactor('Chosen travel vibe', result.preferenceFit, 23, Palette.orange),
-              const SizedBox(height: 9),
-              _MatchingFactor('Travel passport signals', result.historyFit, 15, Palette.purple),
-              const SizedBox(height: 9),
-              _MatchingFactor('Budget fit', result.affordabilityFit, 16, Palette.mint),
-              const SizedBox(height: 9),
-              const Text('Illustrative content-based scoring, not a trained model.',
+              const Text('These are matched trip characteristics, not neural-network feature attributions. Suitability is predicted by the trained MLP.',
                 style: TextStyle(color: Palette.muted, fontSize: 10.5)),
+
             ],
           ),
         ),
