@@ -1,0 +1,5 @@
+# Standard-library only for Step 1; these are for the planned MLP training and evaluation.
+# CPU-only PyTorch is installed separately by setup_env.py using its CPU wheel index.
+numpy
+pandas
+scikit-learn

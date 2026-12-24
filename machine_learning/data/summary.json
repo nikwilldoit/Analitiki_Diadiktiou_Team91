@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "profiles": 2000,
+  "cities": 50,
+  "countries": 20,
+  "pairs": 100000,
+  "profiles_with_matches": 1724,
+  "profiles_with_5_or_more_matches": 1314,
+  "profiles_without_matches": 276,
+  "feasible": 29887,
+  "infeasible": 70113,
+  "mean_synthetic_score": 0.7304,
+  "split": {
+    "train": {
+      "profile_count": 1400,
+      "pairs": 70000,
+      "profiles_with_matches": 1209,
+      "feasible": 20546,
+      "cities_with_feasible_rows": 50
+    },
+    "validation": {
+      "profile_count": 300,
+      "pairs": 15000,
+      "feasible": 4184,
+      "profiles_with_matches": 256,
+      "cities_with_feasible_rows": 50
+    },
+    "test": {
+      "profile_count": 300,
+      "pairs": 15000,
+      "feasible": 5157,
+      "profiles_with_matches": 259,
+      "cities_with_feasible_rows": 50
+    }
+  },
+  "constraint_failures_overlapping": {
+    "budget_ok": 30251,
+    "region_ok": 42044,
+    "feedback_ok": 3575,
+    "duration_ok": 25380,
+    "target_ok": 5586,
+    "transport_ok": 11966
+  }
+}
