@@ -1,4 +1,4 @@
-# ROAM — Your World, Your Story
+# ROAM - Your World, Your Story
 
 > **Previous versions:** The original V1 (HW1) source code is available under [Releases](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/releases) and [Tags](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/tags). The [V2 report](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/blob/main/version_two_report.pdf) describes the improvements made based on user feedback (HW2).
 
@@ -43,9 +43,9 @@ The recommender is a supervised Multi-Layer Perceptron (MLP) trained in PyTorch 
 |---|---:|---:|
 | RMSE | 0.16919 | **0.06514** |
 | MAE | 0.13947 | **0.04851** |
-| R² | — | **0.85082** |
-| NDCG@5 | — | **0.99329** |
-| Top-1 agreement | — | **61.13%** |
+| R² | - | **0.85082** |
+| NDCG@5 | - | **0.99329** |
+| Top-1 agreement | - | **61.13%** |
 
 The model reduces RMSE by 61.5% and MAE by 65.2% compared with the training-mean baseline. Ranking metrics are calculated over 247 test profiles with at least two eligible destinations. These results measure performance against synthetic suitability labels.
 
@@ -112,12 +112,12 @@ The trained model is already bundled with the application. No retraining, Python
 
 ## Project structure
 
-- `roam_app/` — Flutter application, trained model assets and automated tests.
-- `machine_learning/` — Synthetic datasets, data generation, training, export and evaluation scripts, and validation results. See the [ML documentation](machine_learning/README.md) for reproduction instructions.
+- `roam_app/` - Flutter application, trained model assets and automated tests.
+- `machine_learning/` - Synthetic datasets, data generation, training, export and evaluation scripts, and validation results. See the [ML documentation](machine_learning/README.md) for reproduction instructions.
 
 ## Project information
 
-**Course:** Analitiki Diadiktiou — Athens University of Economics and Business (AUEB)  
+**Course:** Analitiki Diadiktiou - Athens University of Economics and Business (AUEB)  
 **Team:** 91  
 **Technologies:** Flutter, Dart, Python, PyTorch, scikit-learn  
 **Version:** V3 (Final Homework)
