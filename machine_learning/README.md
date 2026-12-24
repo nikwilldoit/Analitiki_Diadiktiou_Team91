@@ -1,4 +1,4 @@
-# ROAM V3 — Machine Learning Recommender
+# ROAM V3 - Machine Learning Recommender
 
 ROAM uses a trained Multi-Layer Perceptron (MLP) to rank travel destinations according to a user's preferences, budget and travel history. This directory contains the synthetic dataset, model training, validation and export pipeline. The evaluated model is integrated into the Flutter application and does not require retraining to run.
 
@@ -58,9 +58,9 @@ The MLP predicts one suitability score for each eligible city.
 |---|---:|---:|
 | RMSE | 0.16919 | **0.06514** |
 | MAE | 0.13947 | **0.04851** |
-| R² | — | **0.85082** |
-| NDCG@5 | — | **0.99329** |
-| Top-1 agreement | — | **61.13%** |
+| R² | - | **0.85082** |
+| NDCG@5 | - | **0.99329** |
+| Top-1 agreement | - | **61.13%** |
 
 The test set contains 5,157 eligible pairs, with ranking metrics evaluated over 247 profiles having at least two eligible destinations. The data integrity check passed for all 100,000 pairs. The bundled JSON model also reproduced the original PyTorch predictions for 205 eligible candidates across 18 travel scenarios, with identical rankings and a maximum numerical difference below 0.000001.
 
