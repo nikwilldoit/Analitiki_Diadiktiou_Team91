@@ -1,4 +1,4 @@
-# ROAM V3 - Machine Learning Recommender
+# ROAM V3 — Machine Learning Recommender
 
 ROAM uses a trained Multi-Layer Perceptron (MLP) to rank travel destinations according to a user's preferences, budget and travel history. This directory contains the synthetic dataset, model training, validation and export pipeline. The evaluated model is integrated into the Flutter application and does not require retraining to run.
 
@@ -58,13 +58,13 @@ The MLP predicts one suitability score for each eligible city.
 |---|---:|---:|
 | RMSE | 0.16919 | **0.06514** |
 | MAE | 0.13947 | **0.04851** |
-| R² | - | **0.85082** |
-| NDCG@5 | - | **0.99329** |
-| Top-1 agreement | - | **61.13%** |
+| R² | — | **0.85082** |
+| NDCG@5 | — | **0.99329** |
+| Top-1 agreement | — | **61.13%** |
 
 The test set contains 5,157 eligible pairs, with ranking metrics evaluated over 247 profiles having at least two eligible destinations. The data integrity check passed for all 100,000 pairs. The bundled JSON model also reproduced the original PyTorch predictions for 205 eligible candidates across 18 travel scenarios, with identical rankings and a maximum numerical difference below 0.000001.
 
-Results are stored in `validation_report.json` and `validation_results/`.
+The dataset integrity report is included as `validation_report.json`. Running `validate_model.py` evaluates the saved checkpoint and generates the ranking reports in `validation_results/`.
 
 ## Files
 
@@ -72,18 +72,21 @@ Results are stored in `validation_report.json` and `validation_results/`.
 |---|---|
 | `data/profiles.jsonl` | Synthetic traveler profiles. |
 | `data/candidate_pairs.csv` | All candidate pairs, including eligibility flags. |
+| `data/summary.json` | Dataset generation statistics and split sizes. |
 | `data/train.csv`, `validation.csv`, `test.csv` | Eligible samples for model training and evaluation. |
 | `destinations.json` | Destination catalogue and synthetic attributes. |
 | `build_catalog.py` | Rebuilds the catalogue from the original V2 source. |
 | `feature_manifest.json` | Input feature order and target specification. |
 | `generate_data.py` | Synthetic data generation and feature encoding. |
 | `validate_data.py` | Data integrity and constraint checks. |
-| `train_model.py` | MLP training, scaling and checkpoint saving. |
+| `train_mlp.py` | MLP training, scaling and checkpoint saving. |
 | `validate_model.py` | PyTorch held-out evaluation and scenario testing. |
-| `export_model.py` | Exports a trained checkpoint and scaler to Flutter-compatible JSON. |
-| `verify_export.py` | Validates the original JSON asset directly against test data and recorded predictions. |
+| `export_mlp_to_json.py` | Exports a trained checkpoint and scaler to Flutter-compatible JSON. |
 | `inference_fixtures.json` | Reference feature, cost and constraint examples. |
-| `validation_results/` | Recorded model evaluation and JSON verification results. |
+| `validation_report.json` | Recorded dataset integrity check results. |
+| `best_roam_mlp.pt` | Original trained PyTorch model checkpoint. |
+| `scaler.pkl` | Fitted StandardScaler from the original training run. |
+| `roam_mlp_weights.json` | Exported model weights, biases and scaler parameters. |
 | `setup_env.py`, `requirements.txt` | Environment and dependency setup. |
 
 ## Reproducing the ML pipeline
@@ -107,35 +110,43 @@ This creates a local virtual environment and installs NumPy, pandas, scikit-lear
 
 The generated data are already included. The commands above reproduce the dataset and its integrity checks.
 
-To evaluate the exact model used by the app without retraining:
+### Model evaluation
+
+Evaluate the supplied trained checkpoint and scaler without retraining:
 
 ```powershell
-.\.venv\Scripts\python.exe verify_export.py
+.\.venv\Scripts\python.exe validate_model.py
 ```
 
-This checks the existing Flutter JSON against the held-out synthetic dataset and the original scenario predictions.
+This evaluates the held-out synthetic test set and realistic travel scenarios using the original checkpoint. It creates `validation_results/` with evaluation and ranking reports.
 
 ### Training and export
 
-A new CPU training run can be performed with:
+The trained checkpoint, scaler and exported JSON are already included. To reproduce training and export, run:
 
 ```powershell
-.\.venv\Scripts\python.exe train_model.py --device cpu
-.\.venv\Scripts\python.exe validate_model.py --model retrained/best_roam_mlp.pt --scaler retrained/scaler.pkl --output retrained/validation_results
-.\.venv\Scripts\python.exe export_model.py --model retrained/best_roam_mlp.pt --scaler retrained/scaler.pkl --output retrained/exported_model.json
+.\.venv\Scripts\python.exe train_mlp.py
+.\.venv\Scripts\python.exe validate_model.py
+.\.venv\Scripts\python.exe export_mlp_to_json.py
 ```
 
-The new checkpoint (`best_roam_mlp.pt`), fitted scaler (`scaler.pkl`) and exported JSON are saved in `retrained/`. Fresh training may produce slightly different parameters. It does not overwrite the original Flutter model.
+The training script automatically selects CUDA when available, otherwise CPU. It writes `best_roam_mlp.pt` and `scaler.pkl` to the current directory. The export script loads those files and writes `roam_mlp_weights.json`.
 
-On macOS/Linux replace `.\.venv\Scripts\python.exe` with `./.venv/bin/python`. CUDA training is optional and requires a compatible CUDA-enabled PyTorch installation.
+A fresh training run may produce slightly different parameters and overwrite these files. Back them up before retraining if the original evaluated model must be preserved. The export does not automatically overwrite the Flutter asset; both model copies must be kept synchronized if a new model is adopted.
 
-The original trained checkpoint and scaler, if retained from the original training run, can also be used directly for export and validation. They are not required for Flutter inference.
+On macOS/Linux replace `.\.venv\Scripts\python.exe` with `./.venv/bin/python`. CUDA training requires a compatible CUDA-enabled PyTorch installation; the provided environment setup installs CPU-only PyTorch.
 
 ## Flutter integration
 
 The evaluated model is stored at `../roam_app/assets/roam_mlp_weights.json`, with the matching catalogue in `roam_destinations.json` in the same asset directory. The JSON contains the learned weights, biases and scaler parameters, with batch normalization folded into the corresponding dense layers.
 
 The Dart application applies the same feature encoding and constraints, evaluates the network locally, and displays up to five eligible destinations ranked by predicted suitability. Positive feedback contributes to future feature vectors; negative feedback excludes the selected destination. Feedback does not retrain the MLP on-device.
+
+The Flutter parity test verifies feature vectors, estimated costs, eligibility, neural network scores and rankings against Python reference fixtures. It passed successfully. Run it from the `roam_app/` directory:
+
+```bash
+flutter test test/roam_mlp_parity_test.dart
+```
 
 ## Limitations
 
