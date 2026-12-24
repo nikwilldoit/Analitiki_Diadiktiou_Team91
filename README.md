@@ -1,16 +1,25 @@
-# ROAM — Your World, Your Story (V3)
+# ROAM — Your World, Your Story
 
-> **Previous versions:** Find the V1 (HW1) source code under [Releases](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/releases) and [Tags](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/tags). The [V2 report](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/blob/main/version_two_report.pdf) describes the changes based on user feedback (HW2).
+> **Previous versions:** The original V1 (HW1) source code is available under [Releases](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/releases) and [Tags](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/tags). The [V2 report](https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91/blob/main/version_two_report.pdf) describes the improvements made based on user feedback (HW2).
 
-ROAM is a Flutter travel app that combines an interactive travel passport, destination discovery, personalized trip planning, an AI copilot and a travel community. V3 replaces the mock destination ranking with a trained machine learning recommender.
+ROAM is a Flutter travel application that combines a personal travel passport, destination discovery, personalized trip planning and a travel community. The final version (V3) integrates a trained machine learning recommender, replacing the previous rule-based destination ranking.
 
-## Final Homework
+## Features
 
-### Step 1 — Generate synthetic data
+- **Travel Passport:** Interactive world map with visited, wishlist and planned countries.
+- **Discover:** Explore 50 cities across 20 countries, with photos, attractions and travel tips.
+- **Plan Trip:** Personalized destination recommendations based on budget, travel dates, preferences and travel history.
+- **AI Copilot:** Interactive assistance with destination discovery and trip planning.
+- **Community:** Share travel experiences, review destinations and find potential travel companions.
+- **Profile:** Manage travel preferences, personal information and saved trips.
 
-We generated 2,000 synthetic traveler profiles and 100,000 profile–destination pairs across 50 cities (20 countries). Each eligible pair has 80 features and a suitability score from 0 to 1. Features represent budget, duration, preferences, activities, accommodation, transport, season and travel history.
+## Synthetic dataset
 
-After constraint filtering, 29,887 pairs remained. Splitting by traveler profile prevents data leakage:
+We generated 2,000 synthetic traveler profiles and combined them with the 50 destinations, producing 100,000 profile–destination pairs. Each eligible pair contains 80 input features and a synthetic suitability score between 0 and 1.
+
+The features represent budget, trip duration, season, travel interests, companions, accommodation, transport, destination characteristics, travel history and feedback. Suitability labels are generated using simulated preference weights, interactions and noise.
+
+After constraint filtering, 29,887 eligible pairs remained. The data were split by traveler profile to prevent data leakage between sets.
 
 | Dataset | Profiles | Eligible pairs |
 |---|---:|---:|
@@ -18,89 +27,79 @@ After constraint filtering, 29,887 pairs remained. Splitting by traveler profile
 | Validation (15%) | 300 | 4,184 |
 | Test (15%) | 300 | 5,157 |
 
-The data, generation script and feature specification are in `machine_learning/`.
+## Recommendation model
 
-### Step 2 — Train the model
+The recommender is a supervised Multi-Layer Perceptron (MLP) trained in PyTorch to predict the suitability of each eligible destination.
 
-We trained a supervised MLP in PyTorch to estimate how suitable each eligible city is for a particular traveler.
+- **Architecture:** 80 → 128 → 64 → 32 → 1
+- **Activations:** ReLU hidden layers and sigmoid output
+- **Regularization:** Batch normalization and dropout (0.2)
+- **Training:** MSE loss, AdamW, learning rate 0.001, batch size 256, up to 60 epochs with early stopping (patience 10)
+- **Preprocessing:** StandardScaler fitted only on the training set
 
-- Architecture: 80 → 128 → 64 → 32 → 1
-- ReLU hidden layers, sigmoid output, batch normalization and dropout (0.2).
-- StandardScaler fitted only on the training set.
-- MSE loss, AdamW, learning rate 0.001, batch size 256, up to 60 epochs, early stopping (patience 10).
-
-**Held-out test results:**
+### Evaluation results
 
 | Metric | Mean baseline | MLP |
 |---|---:|---:|
-| RMSE | 0.16919 | 0.06514 |
-| MAE | 0.13947 | 0.04851 |
-| R² | — | 0.85082 |
-| NDCG@5 | — | 0.99329 |
-| Top-1 agreement | — | 61.13% |
+| RMSE | 0.16919 | **0.06514** |
+| MAE | 0.13947 | **0.04851** |
+| R² | — | **0.85082** |
+| NDCG@5 | — | **0.99329** |
+| Top-1 agreement | — | **61.13%** |
 
-Ranking metrics are evaluated over 247 test profiles with at least two eligible destinations. These results measure performance against synthetic labels, not actual user satisfaction.
+The model reduces RMSE by 61.5% and MAE by 65.2% compared with the training-mean baseline. Ranking metrics are calculated over 247 test profiles with at least two eligible destinations. These results measure performance against synthetic suitability labels.
 
-Training: `machine_learning/train_model.py`. Retain the original checkpoint (`best_roam_mlp.pt`) and scaler (`scaler.pkl`) in the same folder for reproducibility.
+## Model integration
 
-### Step 3 — Connect the model to the application
+ROAM uses a hybrid approach combining hard constraint filtering and learned destination ranking.
 
-The user enters their travel preferences in **Plan Trip**. ROAM then:
+```text
+Travel preferences and history
+    → Constraint filtering
+    → Feature encoding and scaling
+    → Trained MLP
+    → Top 5 recommended destinations
+```
 
-1. Filters out destinations that violate the budget, region, selected city, transport, minimum duration or negative feedback constraints.
-2. Builds the same 80 input features used during training and applies the fitted scaler.
-3. Runs the trained MLP and ranks eligible cities by predicted suitability.
-4. Displays up to five recommended destinations with estimated costs and match reasons.
+The system excludes cities that violate the user's budget, selected region or target city, transport compatibility, minimum trip duration or negative feedback. The remaining cities are ranked by the MLP's predicted suitability score.
 
-The trained weights, biases and scaler parameters are exported to `roam_app/assets/roam_mlp_weights.json`. Inference runs directly in Dart, without a Python server or external API.
+The trained weights, biases and scaler parameters are stored in `roam_app/assets/roam_mlp_weights.json`. Batch normalization is folded into the exported dense layers, allowing the model to run directly in Dart without a server or Python installation. The app uses the same destination catalogue and feature definitions as the training pipeline.
 
-**Main changes to the existing code:**
+## Changes in V3
 
 | File | Changes |
 |---|---|
-| `roam_mlp.dart` | Added model loading, scaling and neural network inference. |
-| `roam_features.dart` | Added the exact training feature encoding and constraint checks. |
-| `core.dart` | Replaced rule-based ranking with the trained MLP; added model loading, trip feedback and date-based season handling. |
-| `planner.dart` | Updated recommendations, loading/error states, empty results and match explanations. |
-| `pubspec.yaml` | Registered the trained model and destination catalogue as Flutter assets. |
+| `roam_mlp.dart` | Model loading, input scaling and neural network inference. |
+| `roam_features.dart` | Shared feature definitions, destination metadata and hard constraint checks. |
+| `core.dart` | Replaced the previous ranking with MLP inference; integrated travel history, feedback and date-based season handling. |
+| `planner.dart` | Updated recommendation cards, match explanations, loading and error states, and no-result handling. |
+| `pubspec.yaml` | Registered the trained model and destination catalogue as assets. |
 
-All V2 features are retained.
+The passport, Discover, Community, Profile and Copilot features remain available.
 
-### Step 4 — Testing and bug fixes
+## Testing and fixes
 
-We validated 100,000 candidate pairs, evaluated 5,157 held-out samples and tested 18 realistic scenarios (budget, season, feedback and no eligible cities). The JSON reproduced all 205 eligible PyTorch predictions with identical rankings and maximum error below 0.000001.
+The dataset was validated across all 100,000 candidate pairs. The trained JSON model was evaluated on 5,157 held-out samples and 18 travel scenarios covering budget, region, preferences, seasonal travel, feedback and empty results. All 205 eligible reference predictions from PyTorch were reproduced with identical rankings and a maximum numerical difference below 0.000001.
 
-| Problem found | Fix |
-|---|---|
-| Features did not fully match the training inputs. | Unified the feature encoding with the 80-feature specification. |
-| Invalid or over-budget recommendations could appear. | Applied all hard constraints before ranking. |
-| Manual score adjustments changed the model output. | Removed artificial score adjustments and rule-based fallback ranking. |
-| Selected dates could conflict with the preferred season. | Derive the effective season from the trip start date. |
-| Model loading and empty results needed clearer handling. | Added loading, retry and no-match states without bypassing constraints. |
+The following issues were addressed during integration:
 
-An automated Dart test compares the application's features, costs, filters and predictions against Python reference data:
+- Inconsistent feature encoding was replaced with the exact training specification.
+- Invalid or over-budget recommendations were eliminated by applying hard constraints before ranking.
+- Manual score adjustments and rule-based fallback ranking were removed.
+- The effective season is now derived from selected travel dates.
+- Loading, retry and empty-result states were added so that the app does not silently bypass its constraints.
 
-```bash
-flutter test test/roam_mlp_parity_test.dart
-```
+An automated Flutter parity test is included at `test/roam_mlp_parity_test.dart`. It compares feature vectors, estimated costs, eligibility, model predictions and rankings against Python reference data. The Python validation passed; a Flutter test execution result is not recorded here.
 
-Python checks passed. Flutter test and final UI results must be verified locally.
+### Known limitations
 
-**Known limitations:**
+- Travel costs and transport availability are estimates, not live booking data. A consistent catalogue and constraint checks are used to prevent recommendations that violate the estimated budget or travel requirements.
+- External destination photos can fail to load. Offline illustrations are provided as a fallback.
+- Authentication and community interactions remain session-based prototypes. The recommender is trained on synthetic preferences rather than real traveler interactions.
 
-- Travel costs and transport availability are estimates. We use a consistent mock catalogue and constraint filtering instead of live travel services.
-- Remote destination photos may fail to load. Offline illustrations are provided as a fallback.
-- Authentication and community features remain session-based prototypes, and the model is trained on synthetic preferences rather than real traveler interactions.
+## Getting started
 
-Any additional unresolved bugs identified during final device testing should be documented here together with attempted fixes.
-
-### Step 5 — GitHub submission
-
-Submit V3 on the private repository's `main` branch, including the code, data, model and validation results. Preserve V1 tags and the V2 report.
-
-## Run the application
-
-Requirements: Flutter SDK and Google Chrome.
+**Requirements:** Flutter SDK and Google Chrome.
 
 ```bash
 git clone https://github.com/nikwilldoit/Analitiki_Diadiktiou_Team91.git
@@ -109,17 +108,18 @@ flutter pub get
 flutter run -d chrome
 ```
 
-No model retraining, Python server or API keys are required to run the application.
+The trained model is already bundled with the application. No retraining, Python server or API keys are required.
 
-## Reproduce the ML pipeline
+## Project structure
 
-See the [ML instructions](machine_learning/README.md) for environment setup, data generation, training, model export and evaluation. The original model is already bundled with the app.
+- `roam_app/` — Flutter application, trained model assets and automated tests.
+- `machine_learning/` — Synthetic datasets, data generation, training, export and evaluation scripts, and validation results. See the [ML documentation](machine_learning/README.md) for reproduction instructions.
 
 ## Project information
 
 **Course:** Analitiki Diadiktiou — Athens University of Economics and Business (AUEB)  
 **Team:** 91  
 **Technologies:** Flutter, Dart, Python, PyTorch, scikit-learn  
-**Version:** V3 — Final Homework
+**Version:** V3 (Final Homework)
 
 Map data: Natural Earth. Destination photos: Wikimedia where available.
