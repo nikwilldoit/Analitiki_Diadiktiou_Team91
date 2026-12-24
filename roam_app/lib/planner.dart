@@ -1,9 +1,7 @@
 part of 'main.dart';
 
-
-
-/// V2: a clickable preview of a content-based recommendation experience.
-/// All destinations, match scores and price estimates are deterministic mock data.
+/// V2: a personalized recommendation experience powered by RoamMlpModel
+/// with an automatic rule-based fallback while the model loads.
 class PlannerScreen extends StatelessWidget {
   const PlannerScreen({super.key});
 
@@ -104,7 +102,7 @@ class PlannerScreen extends StatelessWidget {
           OutlinedButton.icon(onPressed:()async{final dates=await pickTravelDates(context,store.tripDates);if(dates!=null&&context.mounted){if(dates.duration.inDays>=30){ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content:Text('Choose up to 30 days.')));return;}store.setTripDates(dates);}},icon:const Icon(Icons.date_range),label:Text(store.tripDates==null?'Choose dates (optional)':'${shortDate(store.tripDates!.start)} – ${shortDate(store.tripDates!.end)}')),
           if(store.tripDates!=null)TextButton(onPressed:()=>store.setTripDates(null),child:const Text('Clear dates')),
         ])),
-        const SizedBox(height:12),
+        const SizedBox(height: 12),
         GlassCard(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
           const _FieldLabel('STAY & TRANSPORT',Icons.hotel_outlined),const SizedBox(height:12),
           choiceField('Accommodation',store.accommodation,['Hotel','Hostel','Apartment','Resort'],(v)=>store.setOption('accommodation',v)),const SizedBox(height:10),
@@ -118,9 +116,15 @@ class PlannerScreen extends StatelessWidget {
         ActionButton(text: 'Reveal my travel matches' , icon: Icons.auto_awesome_rounded,
           onTap: store.generate),
         const SizedBox(height: 12),
-        const Center(child: Text('INTERACTIVE AI RECOMMENDER CONCEPT · DEMO DATA',
-          textAlign: TextAlign.center,
-          style: TextStyle(color: Palette.muted, fontSize: 9, letterSpacing: .45))),
+        Center(
+          child: Text(
+            store.isMlpReady
+                ? 'POWERED BY ROAM MLP MODEL (80 FEATURES)'
+                : 'INTERACTIVE AI RECOMMENDER CONCEPT · FALLBACK SCORING',
+            textAlign: TextAlign.center,
+            style: const TextStyle(color: Palette.muted, fontSize: 9, letterSpacing: .45),
+          ),
+        ),
       ] else ...[
         _ResultsSummary(store: store),
         const SizedBox(height: 15),
@@ -132,8 +136,12 @@ class PlannerScreen extends StatelessWidget {
           Expanded(child: Text('Recommended for you', style: Theme.of(context).textTheme.titleLarge)),
         ]),
         const SizedBox(height: 5),
-        const Text('Ordered by your simulated personal match score.',
-          style: TextStyle(color: Palette.muted, fontSize: 11.5)),
+        Text(
+          store.isMlpReady
+              ? 'Ordered by your ROAM MLP suitability score.'
+              : 'Ordered by your simulated personal match score.',
+          style: const TextStyle(color: Palette.muted, fontSize: 11.5),
+        ),
         const SizedBox(height: 12),
         if (store.recommendations.isEmpty)
           GlassCard(child: Column(children: [
@@ -178,9 +186,13 @@ class PlannerScreen extends StatelessWidget {
           ],
         )),
         const SizedBox(height: 15),
-        const Text('V2 MOCKUP · Rule-based scores, fictional costs, no trained AI or live booking data.',
+        Text(
+          store.isMlpReady
+              ? 'ROAM MLP active · Suitability scores predicted on-device from 80 features. Fictional costs, no live booking data.'
+              : 'V2 MOCKUP · Rule-based fallback scoring while MLP model loads. Fictional costs, no live booking data.',
           textAlign: TextAlign.center,
-          style: TextStyle(color: Palette.muted, fontSize: 10, height: 1.5)),
+          style: const TextStyle(color: Palette.muted, fontSize: 10, height: 1.5),
+        ),
         const SizedBox(height: 13),
         ActionButton(text: 'Adjust my trip', icon: Icons.tune_rounded,
           onTap: store.editTrip, filled: false),
@@ -486,8 +498,12 @@ class _PersonalizedTripCard extends StatelessWidget {
               const SizedBox(height: 9),
               _MatchingFactor('Budget fit', result.affordabilityFit, 16, Palette.mint),
               const SizedBox(height: 9),
-              const Text('Illustrative content-based scoring, not a trained model.',
-                style: TextStyle(color: Palette.muted, fontSize: 10.5)),
+              Text(
+                store.isMlpReady
+                    ? 'Powered by ROAM MLP recommendation model (80 features).'
+                    : 'Fallback rule-based scoring while model loads.',
+                style: const TextStyle(color: Palette.muted, fontSize: 10.5),
+              ),
             ],
           ),
         ),

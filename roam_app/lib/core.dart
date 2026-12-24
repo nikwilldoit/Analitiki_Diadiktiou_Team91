@@ -171,7 +171,26 @@ class RoamStore extends ChangeNotifier {
   final Set<String> buddyRequests = {};
   void Function(int)? openTab;
   String buddyDestination = 'Any destination';
-  int buddyRevision=0;
+  int buddyRevision = 0;
+
+  // --- MLP Recommendation Model ---
+  RoamMlpModel? _mlpModel;
+  bool get isMlpReady => _mlpModel != null;
+
+  RoamStore() {
+    loadMlpModel();
+  }
+
+  Future<void> loadMlpModel() async {
+    if (_mlpModel != null) return;
+    try {
+      _mlpModel = await RoamMlpModel.loadFromAssets();
+      notifyListeners();
+    } catch (e) {
+      debugPrint('ROAM MLP load failed, using rule-based fallback: $e');
+    }
+  }
+
   void setOption(String key, String value) {
     switch (key) {
       case 'hotel': hotel = value; break;
@@ -201,7 +220,6 @@ class RoamStore extends ChangeNotifier {
   int stayCost(Destination p) => (p.dailyEstimate * .55 * days * (accommodation == 'Hostel' ? .50 : accommodation == 'Apartment' ? .85 : accommodation == 'Resort' ? 1.5 : 1.0) * (hotel == 'Budget' ? .75 : hotel == 'Luxury' ? 1.65 : 1.0)).round();
   int otherCost(Destination p) => (p.dailyEstimate * .45 * days * (localTransport == 'Rental car' ? 1.45 : localTransport == 'Walking' ? .80 : 1.0)).round() + activities.length * 12 * days;
   int tripCost(Destination p) => travelCost(p) + stayCost(p) + otherCost(p);
-
 
   Stamp status(String id) => stamps[id.split('-').first] ?? Stamp.none;
   int get visitedCount => stamps.values.where((s) => s == Stamp.visited).length;
@@ -245,12 +263,12 @@ class RoamStore extends ChangeNotifier {
   int get positiveTripSignals => tripFeedback.values.where((v) => v == 1).length;
 
   // Content-based profile derived from previous travels, saved places and
-  // explicit thumbs-up actions. This is deterministic mock recommendation logic.
+  // explicit thumbs-up actions.
   Map<TravelVibe, double> get inferredInterests {
     final scores = {for (final v in TravelVibe.values) v: 0.0};
-    final countedCountries=<String>{};
+    final countedCountries = <String>{};
     for (final place in DemoData.places) {
-      final firstCity=countedCountries.add(place.countryId);
+      final firstCity = countedCountries.add(place.countryId);
       if (firstCity && status(place.id) == Stamp.visited) scores[place.vibe] = scores[place.vibe]! + 1.0;
       if (firstCity && status(place.id) == Stamp.wishlist) scores[place.vibe] = scores[place.vibe]! + 1.5;
       if (firstCity && status(place.id) == Stamp.planned) scores[place.vibe] = scores[place.vibe]! + .8;
@@ -268,9 +286,59 @@ class RoamStore extends ChangeNotifier {
     return sorted.first;
   }
 
+  List<double> _buildMlpFeatures(Destination place, int estCost) {
+    final model = _mlpModel!;
+    final budgetRatio = budget > 0 ? estCost / budget : 1.0;
+    final regionLower = place.region.toLowerCase();
+    final vibeName = place.vibe.name.toLowerCase();
+    final userVibe = vibe.name.toLowerCase();
+    final seasonLower = season.toLowerCase();
+    final companionsLower = companions.toLowerCase();
+    final hotelLower = hotel.toLowerCase();
+    final accLower = accommodation.toLowerCase();
+    final transportLower = transport.toLowerCase();
+
+    final raw = <String, double>{
+      'budget': budget.toDouble(),
+      'user_budget': budget.toDouble(),
+      'days': days.toDouble(),
+      'trip_days': days.toDouble(),
+      'duration': days.toDouble(),
+      'flight_estimate': place.flightEstimate.toDouble(),
+      'daily_estimate': place.dailyEstimate.toDouble(),
+      'estimated_cost': estCost.toDouble(),
+      'budget_ratio': budgetRatio.clamp(0.0, 3.0),
+      'within_budget': estCost <= budget ? 1.0 : 0.0,
+      'lon': place.lon,
+      'lat': place.lat,
+      'visited_count': visitedCount.toDouble(),
+      'wished_count': wishedCount.toDouble(),
+      'vibe_match': place.vibe == vibe ? 1.0 : 0.0,
+      'region_match': (region == 'Anywhere' || region == place.region) ? 1.0 : 0.0,
+      'is_wishlisted': status(place.id) == Stamp.wishlist ? 1.0 : 0.0,
+      'is_visited': status(place.id) == Stamp.visited ? 1.0 : 0.0,
+      'user_feedback': (tripFeedback[place.id] ?? 0).toDouble(),
+      'vibe_$userVibe': 1.0,
+      'dest_vibe_$vibeName': 1.0,
+      'region_$regionLower': 1.0,
+      'season_$seasonLower': 1.0,
+      'companions_$companionsLower': 1.0,
+      'hotel_$hotelLower': 1.0,
+      'accommodation_$accLower': 1.0,
+      'transport_$transportLower': 1.0,
+    };
+
+    for (final act in activityOptions) {
+      final key = act.toLowerCase().replaceAll(' ', '_');
+      raw['activity_$key'] = activities.contains(act) ? 1.0 : 0.0;
+    }
+
+    return model.features.map((name) => raw[name] ?? 0.0).toList();
+  }
+
   List<TripPick> get recommendations {
     final options = DemoData.places.where(
-      (p) => (region == 'Anywhere' || p.region == region || (region == 'Americas' && p.region.endsWith('America')) || (region == 'North America' && p.region=='Americas')) && (targetId == null || p.id == targetId) && tripFeedback[p.id] != -1 && (transport=='Flight'||p.region=='Europe'),
+      (p) => (region == 'Anywhere' || p.region == region || (region == 'Americas' && p.region.endsWith('America')) || (region == 'North America' && p.region == 'Americas')) && (targetId == null || p.id == targetId) && tripFeedback[p.id] != -1 && (transport == 'Flight' || p.region == 'Europe'),
     ).toList();
     final seasonal = switch (season) {
       'Spring' => <String>{'jp','it','pt','es'},
@@ -305,9 +373,20 @@ class RoamStore extends ChangeNotifier {
       final feedbackScore = liked ? 13 : 0;
       final repeatPenalty = visited ? 13 : 0;
       final activityFit = activities.where((a) => activityVibe(a) == p.vibe).length * 3;
-      final score = (34 + activityFit + preferenceScore + affordabilityScore + historyScore +
+      final ruleBasedScore = (34 + activityFit + preferenceScore + affordabilityScore + historyScore +
           savedScore + seasonalScore + companyScore + feedbackScore - repeatPenalty)
           .clamp(35, 98).toInt();
+
+      int score;
+      if (_mlpModel != null) {
+        final features = _buildMlpFeatures(p, estimated);
+        final mlpProb = _mlpModel!.predict(features).clamp(0.0, 1.0);
+        final feedbackBonus = liked ? 0.08 : (visited ? -0.10 : 0.0);
+        score = (((mlpProb + feedbackBonus).clamp(0.0, 1.0)) * 100).round().clamp(35, 98);
+      } else {
+        score = ruleBasedScore;
+      }
+
       final reasons = <String>[];
       if (wished) reasons.add('On your dream list');
       if (planned) reasons.add('Already in your plans');
@@ -332,7 +411,6 @@ class RoamStore extends ChangeNotifier {
       });
     return results.take(5).toList();
   }
-
 }
 
 class RoamScope extends InheritedNotifier<RoamStore> {

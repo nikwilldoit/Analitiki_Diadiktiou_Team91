@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'photo_stub.dart' if (dart.library.html) 'photo_web.dart' if (dart.library.io) 'photo_io.dart' as photoNet;
 import 'package:flutter/material.dart';
 import 'package:flutter/cupertino.dart';
+import 'roam_mlp.dart';
 
 part 'core.dart';
 part 'components.dart';
@@ -15,7 +16,13 @@ part 'account.dart';
 part 'buddies.dart';
 part 'photos.dart';
 
-void main() => runApp(const RoamApp());
+late final RoamMlpModel roamMlpModel;
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  roamMlpModel = await RoamMlpModel.loadFromAssets();
+  runApp(const RoamApp());
+}
 
 class RoamApp extends StatefulWidget {
   const RoamApp({super.key});
