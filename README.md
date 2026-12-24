@@ -84,7 +84,7 @@ An automated Dart test compares the application's features, costs, filters and p
 flutter test test/roam_mlp_parity_test.dart
 ```
 
-Python checks passed. Flutter test and final UI results must be verified locally; see the [submission checklist](SUBMISSION_CHECKLIST.md).
+Python checks passed. Flutter test and final UI results must be verified locally.
 
 **Known limitations:**
 
@@ -96,7 +96,7 @@ Any additional unresolved bugs identified during final device testing should be 
 
 ### Step 5 — GitHub submission
 
-Submit V3 on the private repository's `main` branch, including the code, data, model and validation results. Preserve V1 tags and the V2 report. See the [submission checklist](SUBMISSION_CHECKLIST.md) for push instructions.
+Submit V3 on the private repository's `main` branch, including the code, data, model and validation results. Preserve V1 tags and the V2 report.
 
 ## Run the application
 
