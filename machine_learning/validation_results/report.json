@@ -1,0 +1,6565 @@
+{
+  "model_evaluated": true,
+  "model_path": "C:\\Users\\Nikos\\Desktop\\ROAM_V3_Data\\best_roam_mlp.pt",
+  "scaler_path": "C:\\Users\\Nikos\\Desktop\\ROAM_V3_Data\\scaler.pkl",
+  "hard_checks_passed": 83,
+  "hard_checks_total": 83,
+  "soft_expectations_met": 5,
+  "soft_expectations_total": 5,
+  "checks": [
+    {
+      "kind": "HARD",
+      "name": "student: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "student: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "student: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "student: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "student_more_budget: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "student_more_budget: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "student_more_budget: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "student_more_budget: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie_like_rome: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie_like_rome: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie_like_rome: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie_like_rome: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie_dislike_rome: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie_dislike_rome: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie_dislike_rome: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "foodie_dislike_rome: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "culture_switch: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "culture_switch: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "culture_switch: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "culture_switch: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "friends_summer: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "friends_summer: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "friends_summer: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "friends_summer: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "family: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "family: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "family: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "family: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "northern_adventure: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "northern_adventure: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "northern_adventure: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "northern_adventure: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "japan: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "japan: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "japan: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "japan: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "kyoto_only: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "kyoto_only: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "kyoto_only: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "kyoto_only: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "kyoto_rejected: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "kyoto_rejected: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "kyoto_rejected: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "kyoto_rejected: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "asia_relax: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "asia_relax: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "asia_relax: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "asia_relax: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "roadtrip: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "roadtrip: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "roadtrip: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "roadtrip: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "north_america: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "north_america: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "north_america: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "north_america: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "americas: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "americas: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "americas: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "americas: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "impossible_budget: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "impossible_budget: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "impossible_budget: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "impossible_budget: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "impossible_duration: complete disjoint eligible/rejected catalogue",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "impossible_duration: no over-budget recommendations",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "impossible_duration: all explicit targets and feedback respected",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "impossible_duration: finite scores in range and sorted",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Budget expansion never removes eligible cities",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Student can travel to Athens; cannot afford Paris on this request",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Rome excluded only after Not for me",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "More like this does not change hard eligibility",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Explicit Kyoto target returns Kyoto alone",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Rejected explicit target returns no alternatives",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Road trip excludes islands/UK/long-distance land trips",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "North America excludes Brazil; Americas includes North and South",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Insufficient budget produces no matches",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Insufficient duration produces no matches",
+      "passed": true
+    },
+    {
+      "kind": "HARD",
+      "name": "Actual July dates override the selected Winter season",
+      "passed": true
+    },
+    {
+      "kind": "SOFT",
+      "name": "Positive feedback should generally increase Rome's score",
+      "passed": true
+    },
+    {
+      "kind": "SOFT",
+      "name": "Food-focused couple: at least one food-vibe city in top 3",
+      "passed": true
+    },
+    {
+      "kind": "SOFT",
+      "name": "Adventure traveller: at least one adventure city in top 5",
+      "passed": true
+    },
+    {
+      "kind": "SOFT",
+      "name": "Asia relaxation: at least one relaxing city in top 5",
+      "passed": true
+    },
+    {
+      "kind": "SOFT",
+      "name": "Changed preferences alter the top-5 ranking",
+      "passed": true
+    }
+  ],
+  "heldout_synthetic_metrics": {
+    "samples": 5157,
+    "profiles_with_test_candidates": 259,
+    "ranking_profiles_with_at_least_two_candidates": 247,
+    "rmse": 0.06514337234173624,
+    "mae": 0.04850689385184258,
+    "r2": 0.8508182506043356,
+    "mean_ndcg_at_5": 0.9932916874848718,
+    "top1_agreement": 0.611336032388664,
+    "training_mean_baseline_rmse": 0.16919148290312505,
+    "training_mean_baseline_mae": 0.1394725536963261,
+    "ndcg_note": "Linear synthetic score relevance; average per profile with >=2 feasible cities."
+  },
+  "scenarios": {
+    "student": {
+      "profile": {
+        "profile_id": "student",
+        "split": "scenario",
+        "budget": 500,
+        "days": 4,
+        "companions": "Solo",
+        "region": "Europe",
+        "vibe": "adventure",
+        "season": "Spring",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hostel",
+        "hotel": "Budget",
+        "transport": "Flight",
+        "local_transport": "Walking",
+        "activities": [
+          "Hiking",
+          "Nature"
+        ],
+        "travel_categories": [
+          "Backpackers"
+        ],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Spring",
+      "eligible_count": 12,
+      "ranked": [
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 383,
+          "travel_cost": 95,
+          "stay_cost": 70,
+          "other_cost": 218,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.7900218367576599
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 392,
+          "travel_cost": 120,
+          "stay_cost": 64,
+          "other_cost": 208,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.7181793451309204
+        },
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 290,
+          "travel_cost": 40,
+          "stay_cost": 56,
+          "other_cost": 194,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.7080991268157959
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 284,
+          "travel_cost": 40,
+          "stay_cost": 54,
+          "other_cost": 190,
+          "vibe": "food",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.6971576809883118
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 461,
+          "travel_cost": 190,
+          "stay_cost": 64,
+          "other_cost": 207,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.6917003989219666
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 468,
+          "travel_cost": 200,
+          "stay_cost": 63,
+          "other_cost": 205,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.6865975856781006
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 467,
+          "travel_cost": 160,
+          "stay_cost": 77,
+          "other_cost": 230,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.6252763271331787
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 489,
+          "travel_cost": 205,
+          "stay_cost": 68,
+          "other_cost": 216,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.5933091640472412
+        },
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 419,
+          "travel_cost": 115,
+          "stay_cost": 76,
+          "other_cost": 228,
+          "vibe": "food",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.5821199417114258
+        },
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 468,
+          "travel_cost": 145,
+          "stay_cost": 83,
+          "other_cost": 240,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.5651406645774841
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 481,
+          "travel_cost": 170,
+          "stay_cost": 78,
+          "other_cost": 233,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.5526406764984131
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 461,
+          "travel_cost": 150,
+          "stay_cost": 78,
+          "other_cost": 233,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.8,
+          "score": 0.47913458943367004
+        }
+      ],
+      "rejected": {
+        "fr": [
+          "budget_ok"
+        ],
+        "is": [
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "vn": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "budget_ok"
+        ],
+        "id": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "budget_ok"
+        ],
+        "fr-lyon": [
+          "budget_ok"
+        ],
+        "fr-nice": [
+          "budget_ok"
+        ],
+        "is-akureyri": [
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "budget_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "budget_ok"
+        ],
+        "deu-munich": [
+          "budget_ok"
+        ],
+        "gbr-london": [
+          "budget_ok"
+        ],
+        "gbr-edinburgh": [
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "Student: budget hostel and outdoor weekend"
+    },
+    "student_more_budget": {
+      "profile": {
+        "profile_id": "student_more_budget",
+        "split": "scenario",
+        "budget": 1000,
+        "days": 4,
+        "companions": "Solo",
+        "region": "Europe",
+        "vibe": "adventure",
+        "season": "Spring",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hostel",
+        "hotel": "Budget",
+        "transport": "Flight",
+        "local_transport": "Walking",
+        "activities": [
+          "Hiking",
+          "Nature"
+        ],
+        "travel_categories": [
+          "Backpackers"
+        ],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Spring",
+      "eligible_count": 24,
+      "ranked": [
+        {
+          "id": "gbr-edinburgh",
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 624,
+          "travel_cost": 245,
+          "stay_cost": 103,
+          "other_cost": 276,
+          "vibe": "adventure",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.9457536339759827
+        },
+        {
+          "id": "no",
+          "city": "Bergen",
+          "country": "Norway",
+          "region": "Europe",
+          "cost": 718,
+          "travel_cost": 260,
+          "stay_cost": 132,
+          "other_cost": 326,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.6,
+          "score": 0.9399538636207581
+        },
+        {
+          "id": "is-akureyri",
+          "city": "Akureyri",
+          "country": "Iceland",
+          "region": "Europe",
+          "cost": 845,
+          "travel_cost": 420,
+          "stay_cost": 120,
+          "other_cost": 305,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.6,
+          "score": 0.92791748046875
+        },
+        {
+          "id": "is",
+          "city": "Reykjavík",
+          "country": "Iceland",
+          "region": "Europe",
+          "cost": 847,
+          "travel_cost": 330,
+          "stay_cost": 153,
+          "other_cost": 364,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.6,
+          "score": 0.9226472973823547
+        },
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 383,
+          "travel_cost": 95,
+          "stay_cost": 70,
+          "other_cost": 218,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.8201345801353455
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 392,
+          "travel_cost": 120,
+          "stay_cost": 64,
+          "other_cost": 208,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.7695667147636414
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 461,
+          "travel_cost": 190,
+          "stay_cost": 64,
+          "other_cost": 207,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.7687033414840698
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 468,
+          "travel_cost": 200,
+          "stay_cost": 63,
+          "other_cost": 205,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.7619432806968689
+        },
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 290,
+          "travel_cost": 40,
+          "stay_cost": 56,
+          "other_cost": 194,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.7432699203491211
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 284,
+          "travel_cost": 40,
+          "stay_cost": 54,
+          "other_cost": 190,
+          "vibe": "food",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.7311391234397888
+        },
+        {
+          "id": "ch",
+          "city": "Lucerne",
+          "country": "Switzerland",
+          "region": "Europe",
+          "cost": 702,
+          "travel_cost": 185,
+          "stay_cost": 153,
+          "other_cost": 364,
+          "vibe": "relaxing",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7295698523521423
+        },
+        {
+          "id": "fr-nice",
+          "city": "Nice",
+          "country": "France",
+          "region": "Europe",
+          "cost": 553,
+          "travel_cost": 185,
+          "stay_cost": 99,
+          "other_cost": 269,
+          "vibe": "relaxing",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.7276738882064819
+        },
+        {
+          "id": "deu-munich",
+          "city": "Munich",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 528,
+          "travel_cost": 160,
+          "stay_cost": 99,
+          "other_cost": 269,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.7238866090774536
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 467,
+          "travel_cost": 160,
+          "stay_cost": 77,
+          "other_cost": 230,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.7174608111381531
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 489,
+          "travel_cost": 205,
+          "stay_cost": 68,
+          "other_cost": 216,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.6982529163360596
+        },
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 468,
+          "travel_cost": 145,
+          "stay_cost": 83,
+          "other_cost": 240,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.67987060546875
+        },
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 419,
+          "travel_cost": 115,
+          "stay_cost": 76,
+          "other_cost": 228,
+          "vibe": "food",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.6785222291946411
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 481,
+          "travel_cost": 170,
+          "stay_cost": 78,
+          "other_cost": 233,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.6737147569656372
+        },
+        {
+          "id": "no-oslo",
+          "city": "Oslo",
+          "country": "Norway",
+          "region": "Europe",
+          "cost": 710,
+          "travel_cost": 240,
+          "stay_cost": 136,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.6,
+          "score": 0.6492382884025574
+        },
+        {
+          "id": "ch-zurich",
+          "city": "Zürich",
+          "country": "Switzerland",
+          "region": "Europe",
+          "cost": 718,
+          "travel_cost": 180,
+          "stay_cost": 161,
+          "other_cost": 377,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.6487860679626465
+        },
+        {
+          "id": "fr-lyon",
+          "city": "Lyon",
+          "country": "France",
+          "region": "Europe",
+          "cost": 507,
+          "travel_cost": 180,
+          "stay_cost": 84,
+          "other_cost": 243,
+          "vibe": "food",
+          "activity_fit": 0.6,
+          "season_fit": 0.8,
+          "score": 0.6375545859336853
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 461,
+          "travel_cost": 150,
+          "stay_cost": 78,
+          "other_cost": 233,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.8,
+          "score": 0.6330540180206299
+        },
+        {
+          "id": "fr",
+          "city": "Paris",
+          "country": "France",
+          "region": "Europe",
+          "cost": 524,
+          "travel_cost": 150,
+          "stay_cost": 101,
+          "other_cost": 273,
+          "vibe": "culture",
+          "activity_fit": 0.4,
+          "season_fit": 0.8,
+          "score": 0.528258740901947
+        },
+        {
+          "id": "gbr-london",
+          "city": "London",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 691,
+          "travel_cost": 210,
+          "stay_cost": 140,
+          "other_cost": 341,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.8,
+          "score": 0.5243239998817444
+        }
+      ],
+      "rejected": {
+        "jp": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "vn": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "id": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "Same student, larger budget"
+    },
+    "foodie": {
+      "profile": {
+        "profile_id": "foodie",
+        "split": "scenario",
+        "budget": 1000,
+        "days": 5,
+        "companions": "Couple",
+        "region": "Europe",
+        "vibe": "food",
+        "season": "Autumn",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Local food",
+          "Museums"
+        ],
+        "travel_categories": [
+          "Food Lovers"
+        ],
+        "stamps": {
+          "it": "wishlist"
+        },
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Autumn",
+      "eligible_count": 17,
+      "ranked": [
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 695,
+          "travel_cost": 115,
+          "stay_cost": 253,
+          "other_cost": 327,
+          "vibe": "food",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.9784800410270691
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 631,
+          "travel_cost": 120,
+          "stay_cost": 215,
+          "other_cost": 296,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9689468741416931
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 695,
+          "travel_cost": 190,
+          "stay_cost": 212,
+          "other_cost": 293,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.96518474817276
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 700,
+          "travel_cost": 200,
+          "stay_cost": 209,
+          "other_cost": 291,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9632899165153503
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 485,
+          "travel_cost": 40,
+          "stay_cost": 179,
+          "other_cost": 266,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9581966400146484
+        },
+        {
+          "id": "fr-lyon",
+          "city": "Lyon",
+          "country": "France",
+          "region": "Europe",
+          "cost": 811,
+          "travel_cost": 180,
+          "stay_cost": 281,
+          "other_cost": 350,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9410648941993713
+        },
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 765,
+          "travel_cost": 145,
+          "stay_cost": 275,
+          "other_cost": 345,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.8390423655509949
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 740,
+          "travel_cost": 205,
+          "stay_cost": 228,
+          "other_cost": 307,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.8050956726074219
+        },
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 500,
+          "travel_cost": 40,
+          "stay_cost": 187,
+          "other_cost": 273,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7964264154434204
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 765,
+          "travel_cost": 170,
+          "stay_cost": 261,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.7693203687667847
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 745,
+          "travel_cost": 160,
+          "stay_cost": 256,
+          "other_cost": 329,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7516143321990967
+        },
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 640,
+          "travel_cost": 95,
+          "stay_cost": 234,
+          "other_cost": 311,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.7418837547302246
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 745,
+          "travel_cost": 150,
+          "stay_cost": 261,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7360437512397766
+        },
+        {
+          "id": "gbr-edinburgh",
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 990,
+          "travel_cost": 245,
+          "stay_cost": 344,
+          "other_cost": 401,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7352157831192017
+        },
+        {
+          "id": "fr",
+          "city": "Paris",
+          "country": "France",
+          "region": "Europe",
+          "cost": 885,
+          "travel_cost": 150,
+          "stay_cost": 338,
+          "other_cost": 397,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.6934490203857422
+        },
+        {
+          "id": "fr-nice",
+          "city": "Nice",
+          "country": "France",
+          "region": "Europe",
+          "cost": 905,
+          "travel_cost": 185,
+          "stay_cost": 330,
+          "other_cost": 390,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.6664305925369263
+        },
+        {
+          "id": "deu-munich",
+          "city": "Munich",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 880,
+          "travel_cost": 160,
+          "stay_cost": 330,
+          "other_cost": 390,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.6505632996559143
+        }
+      ],
+      "rejected": {
+        "is": [
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "budget_ok"
+        ],
+        "id": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "budget_ok"
+        ],
+        "is-akureyri": [
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "budget_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "budget_ok"
+        ],
+        "gbr-london": [
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "Couple: autumn food and culture, Italy on wishlist"
+    },
+    "foodie_like_rome": {
+      "profile": {
+        "profile_id": "foodie_like_rome",
+        "split": "scenario",
+        "budget": 1000,
+        "days": 5,
+        "companions": "Couple",
+        "region": "Europe",
+        "vibe": "food",
+        "season": "Autumn",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Local food",
+          "Museums"
+        ],
+        "travel_categories": [
+          "Food Lovers"
+        ],
+        "stamps": {
+          "it": "wishlist"
+        },
+        "feedback": {
+          "it": 1
+        },
+        "target_id": null
+      },
+      "effective_season": "Autumn",
+      "eligible_count": 17,
+      "ranked": [
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 695,
+          "travel_cost": 115,
+          "stay_cost": 253,
+          "other_cost": 327,
+          "vibe": "food",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.984560489654541
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 631,
+          "travel_cost": 120,
+          "stay_cost": 215,
+          "other_cost": 296,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9689468741416931
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 695,
+          "travel_cost": 190,
+          "stay_cost": 212,
+          "other_cost": 293,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.96518474817276
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 700,
+          "travel_cost": 200,
+          "stay_cost": 209,
+          "other_cost": 291,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9632899165153503
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 485,
+          "travel_cost": 40,
+          "stay_cost": 179,
+          "other_cost": 266,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9581966400146484
+        },
+        {
+          "id": "fr-lyon",
+          "city": "Lyon",
+          "country": "France",
+          "region": "Europe",
+          "cost": 811,
+          "travel_cost": 180,
+          "stay_cost": 281,
+          "other_cost": 350,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9410648941993713
+        },
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 765,
+          "travel_cost": 145,
+          "stay_cost": 275,
+          "other_cost": 345,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.8390423655509949
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 740,
+          "travel_cost": 205,
+          "stay_cost": 228,
+          "other_cost": 307,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.8050956726074219
+        },
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 500,
+          "travel_cost": 40,
+          "stay_cost": 187,
+          "other_cost": 273,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7964264154434204
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 765,
+          "travel_cost": 170,
+          "stay_cost": 261,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.7693203687667847
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 745,
+          "travel_cost": 160,
+          "stay_cost": 256,
+          "other_cost": 329,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7516143321990967
+        },
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 640,
+          "travel_cost": 95,
+          "stay_cost": 234,
+          "other_cost": 311,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.7418837547302246
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 745,
+          "travel_cost": 150,
+          "stay_cost": 261,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7360437512397766
+        },
+        {
+          "id": "gbr-edinburgh",
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 990,
+          "travel_cost": 245,
+          "stay_cost": 344,
+          "other_cost": 401,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7352157831192017
+        },
+        {
+          "id": "fr",
+          "city": "Paris",
+          "country": "France",
+          "region": "Europe",
+          "cost": 885,
+          "travel_cost": 150,
+          "stay_cost": 338,
+          "other_cost": 397,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.6934490203857422
+        },
+        {
+          "id": "fr-nice",
+          "city": "Nice",
+          "country": "France",
+          "region": "Europe",
+          "cost": 905,
+          "travel_cost": 185,
+          "stay_cost": 330,
+          "other_cost": 390,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.6664305925369263
+        },
+        {
+          "id": "deu-munich",
+          "city": "Munich",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 880,
+          "travel_cost": 160,
+          "stay_cost": 330,
+          "other_cost": 390,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.6505632996559143
+        }
+      ],
+      "rejected": {
+        "is": [
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "budget_ok"
+        ],
+        "id": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "budget_ok"
+        ],
+        "is-akureyri": [
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "budget_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "budget_ok"
+        ],
+        "gbr-london": [
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "Same couple taps More like this on Rome"
+    },
+    "foodie_dislike_rome": {
+      "profile": {
+        "profile_id": "foodie_dislike_rome",
+        "split": "scenario",
+        "budget": 1000,
+        "days": 5,
+        "companions": "Couple",
+        "region": "Europe",
+        "vibe": "food",
+        "season": "Autumn",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Local food",
+          "Museums"
+        ],
+        "travel_categories": [
+          "Food Lovers"
+        ],
+        "stamps": {
+          "it": "wishlist"
+        },
+        "feedback": {
+          "it": -1
+        },
+        "target_id": null
+      },
+      "effective_season": "Autumn",
+      "eligible_count": 16,
+      "ranked": [
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 631,
+          "travel_cost": 120,
+          "stay_cost": 215,
+          "other_cost": 296,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9689468741416931
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 695,
+          "travel_cost": 190,
+          "stay_cost": 212,
+          "other_cost": 293,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.96518474817276
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 700,
+          "travel_cost": 200,
+          "stay_cost": 209,
+          "other_cost": 291,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9632899165153503
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 485,
+          "travel_cost": 40,
+          "stay_cost": 179,
+          "other_cost": 266,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9581966400146484
+        },
+        {
+          "id": "fr-lyon",
+          "city": "Lyon",
+          "country": "France",
+          "region": "Europe",
+          "cost": 811,
+          "travel_cost": 180,
+          "stay_cost": 281,
+          "other_cost": 350,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.9410648941993713
+        },
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 765,
+          "travel_cost": 145,
+          "stay_cost": 275,
+          "other_cost": 345,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.8390423655509949
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 740,
+          "travel_cost": 205,
+          "stay_cost": 228,
+          "other_cost": 307,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.8050956726074219
+        },
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 500,
+          "travel_cost": 40,
+          "stay_cost": 187,
+          "other_cost": 273,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7964264154434204
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 765,
+          "travel_cost": 170,
+          "stay_cost": 261,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.7693203687667847
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 745,
+          "travel_cost": 160,
+          "stay_cost": 256,
+          "other_cost": 329,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7516143321990967
+        },
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 640,
+          "travel_cost": 95,
+          "stay_cost": 234,
+          "other_cost": 311,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.7418837547302246
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 745,
+          "travel_cost": 150,
+          "stay_cost": 261,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7360437512397766
+        },
+        {
+          "id": "gbr-edinburgh",
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 990,
+          "travel_cost": 245,
+          "stay_cost": 344,
+          "other_cost": 401,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.7352157831192017
+        },
+        {
+          "id": "fr",
+          "city": "Paris",
+          "country": "France",
+          "region": "Europe",
+          "cost": 885,
+          "travel_cost": 150,
+          "stay_cost": 338,
+          "other_cost": 397,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.6934490203857422
+        },
+        {
+          "id": "fr-nice",
+          "city": "Nice",
+          "country": "France",
+          "region": "Europe",
+          "cost": 905,
+          "travel_cost": 185,
+          "stay_cost": 330,
+          "other_cost": 390,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.6664305925369263
+        },
+        {
+          "id": "deu-munich",
+          "city": "Munich",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 880,
+          "travel_cost": 160,
+          "stay_cost": 330,
+          "other_cost": 390,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.6505632996559143
+        }
+      ],
+      "rejected": {
+        "it": [
+          "feedback_ok"
+        ],
+        "is": [
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "budget_ok"
+        ],
+        "id": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "budget_ok"
+        ],
+        "is-akureyri": [
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "budget_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "budget_ok"
+        ],
+        "gbr-london": [
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "Same couple taps Not for me on Rome"
+    },
+    "culture_switch": {
+      "profile": {
+        "profile_id": "culture_switch",
+        "split": "scenario",
+        "budget": 1000,
+        "days": 5,
+        "companions": "Couple",
+        "region": "Europe",
+        "vibe": "culture",
+        "season": "Autumn",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Museums"
+        ],
+        "travel_categories": [
+          "Culture Lovers"
+        ],
+        "stamps": {
+          "it": "wishlist"
+        },
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Autumn",
+      "eligible_count": 17,
+      "ranked": [
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 705,
+          "travel_cost": 145,
+          "stay_cost": 275,
+          "other_cost": 285,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.9806986451148987
+        },
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 440,
+          "travel_cost": 40,
+          "stay_cost": 187,
+          "other_cost": 213,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.9709232449531555
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 705,
+          "travel_cost": 170,
+          "stay_cost": 261,
+          "other_cost": 274,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.9696922898292542
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 685,
+          "travel_cost": 160,
+          "stay_cost": 256,
+          "other_cost": 269,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.966620922088623
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 685,
+          "travel_cost": 150,
+          "stay_cost": 261,
+          "other_cost": 274,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.9628970623016357
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 680,
+          "travel_cost": 205,
+          "stay_cost": 228,
+          "other_cost": 247,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 1.0,
+          "score": 0.9613915085792542
+        },
+        {
+          "id": "fr",
+          "city": "Paris",
+          "country": "France",
+          "region": "Europe",
+          "cost": 825,
+          "travel_cost": 150,
+          "stay_cost": 338,
+          "other_cost": 337,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.9573597311973572
+        },
+        {
+          "id": "deu-munich",
+          "city": "Munich",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 820,
+          "travel_cost": 160,
+          "stay_cost": 330,
+          "other_cost": 330,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.9155014753341675
+        },
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 635,
+          "travel_cost": 115,
+          "stay_cost": 253,
+          "other_cost": 267,
+          "vibe": "food",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.8968870639801025
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 571,
+          "travel_cost": 120,
+          "stay_cost": 215,
+          "other_cost": 236,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.8317070603370667
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 635,
+          "travel_cost": 190,
+          "stay_cost": 212,
+          "other_cost": 233,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.7895818948745728
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 640,
+          "travel_cost": 200,
+          "stay_cost": 209,
+          "other_cost": 231,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.786500871181488
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 425,
+          "travel_cost": 40,
+          "stay_cost": 179,
+          "other_cost": 206,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.7712810039520264
+        },
+        {
+          "id": "gbr-edinburgh",
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 930,
+          "travel_cost": 245,
+          "stay_cost": 344,
+          "other_cost": 341,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.8,
+          "score": 0.753585934638977
+        },
+        {
+          "id": "fr-lyon",
+          "city": "Lyon",
+          "country": "France",
+          "region": "Europe",
+          "cost": 751,
+          "travel_cost": 180,
+          "stay_cost": 281,
+          "other_cost": 290,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.6948053240776062
+        },
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 580,
+          "travel_cost": 95,
+          "stay_cost": 234,
+          "other_cost": 251,
+          "vibe": "relaxing",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.6884404420852661
+        },
+        {
+          "id": "fr-nice",
+          "city": "Nice",
+          "country": "France",
+          "region": "Europe",
+          "cost": 845,
+          "travel_cost": 185,
+          "stay_cost": 330,
+          "other_cost": 330,
+          "vibe": "relaxing",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.6071662902832031
+        }
+      ],
+      "rejected": {
+        "is": [
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok"
+        ],
+        "vn": [
+          "region_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "budget_ok"
+        ],
+        "id": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "budget_ok"
+        ],
+        "is-akureyri": [
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "budget_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "budget_ok"
+        ],
+        "gbr-london": [
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "Same couple switches interest to culture"
+    },
+    "friends_summer": {
+      "profile": {
+        "profile_id": "friends_summer",
+        "split": "scenario",
+        "budget": 1000,
+        "days": 5,
+        "companions": "Friends",
+        "region": "Europe",
+        "vibe": "relaxing",
+        "season": "Winter",
+        "start_date": "2027-07-14",
+        "end_date": "2027-07-18",
+        "accommodation": "Apartment",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Beach",
+          "Nightlife"
+        ],
+        "travel_categories": [
+          "Nature Lovers"
+        ],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Summer",
+      "eligible_count": 17,
+      "ranked": [
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 605,
+          "travel_cost": 95,
+          "stay_cost": 199,
+          "other_cost": 311,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.9561268091201782
+        },
+        {
+          "id": "fr-nice",
+          "city": "Nice",
+          "country": "France",
+          "region": "Europe",
+          "cost": 856,
+          "travel_cost": 185,
+          "stay_cost": 281,
+          "other_cost": 390,
+          "vibe": "relaxing",
+          "activity_fit": 0.8,
+          "season_fit": 1.0,
+          "score": 0.9101186990737915
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 663,
+          "travel_cost": 190,
+          "stay_cost": 180,
+          "other_cost": 293,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 1.0,
+          "score": 0.7807174921035767
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 706,
+          "travel_cost": 160,
+          "stay_cost": 217,
+          "other_cost": 329,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.7354618906974792
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 669,
+          "travel_cost": 200,
+          "stay_cost": 178,
+          "other_cost": 291,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.7300772070884705
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 598,
+          "travel_cost": 120,
+          "stay_cost": 182,
+          "other_cost": 296,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 1.0,
+          "score": 0.7086644172668457
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 458,
+          "travel_cost": 40,
+          "stay_cost": 152,
+          "other_cost": 266,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 1.0,
+          "score": 0.6582081913948059
+        },
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 472,
+          "travel_cost": 40,
+          "stay_cost": 159,
+          "other_cost": 273,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.6289848685264587
+        },
+        {
+          "id": "gbr-edinburgh",
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 938,
+          "travel_cost": 245,
+          "stay_cost": 292,
+          "other_cost": 401,
+          "vibe": "adventure",
+          "activity_fit": 0.4,
+          "season_fit": 1.0,
+          "score": 0.6289312243461609
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 706,
+          "travel_cost": 150,
+          "stay_cost": 222,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.5993185043334961
+        },
+        {
+          "id": "deu-munich",
+          "city": "Munich",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 831,
+          "travel_cost": 160,
+          "stay_cost": 281,
+          "other_cost": 390,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.5462329387664795
+        },
+        {
+          "id": "fr",
+          "city": "Paris",
+          "country": "France",
+          "region": "Europe",
+          "cost": 835,
+          "travel_cost": 150,
+          "stay_cost": 288,
+          "other_cost": 397,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.5239492058753967
+        },
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 657,
+          "travel_cost": 115,
+          "stay_cost": 215,
+          "other_cost": 327,
+          "vibe": "food",
+          "activity_fit": 0.5,
+          "season_fit": 0.8,
+          "score": 0.5229518413543701
+        },
+        {
+          "id": "fr-lyon",
+          "city": "Lyon",
+          "country": "France",
+          "region": "Europe",
+          "cost": 768,
+          "travel_cost": 180,
+          "stay_cost": 238,
+          "other_cost": 350,
+          "vibe": "food",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.5141569375991821
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 726,
+          "travel_cost": 170,
+          "stay_cost": 222,
+          "other_cost": 334,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 0.6,
+          "score": 0.5073725581169128
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 706,
+          "travel_cost": 205,
+          "stay_cost": 194,
+          "other_cost": 307,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.4,
+          "score": 0.4560062885284424
+        },
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 724,
+          "travel_cost": 145,
+          "stay_cost": 234,
+          "other_cost": 345,
+          "vibe": "culture",
+          "activity_fit": 0.4,
+          "season_fit": 0.8,
+          "score": 0.44370707869529724
+        }
+      ],
+      "rejected": {
+        "is": [
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn": [
+          "region_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "budget_ok"
+        ],
+        "id": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "budget_ok"
+        ],
+        "is-akureyri": [
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "budget_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "budget_ok"
+        ],
+        "gbr-london": [
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "Friends: beach, nightlife and summer dates"
+    },
+    "family": {
+      "profile": {
+        "profile_id": "family",
+        "split": "scenario",
+        "budget": 1500,
+        "days": 7,
+        "companions": "Family",
+        "region": "Europe",
+        "vibe": "culture",
+        "season": "Anytime",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Apartment",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Museums",
+          "Nature"
+        ],
+        "travel_categories": [
+          "Culture Lovers"
+        ],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Anytime",
+      "eligible_count": 20,
+      "ranked": [
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 645,
+          "travel_cost": 40,
+          "stay_cost": 223,
+          "other_cost": 382,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.9432136416435242
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 925,
+          "travel_cost": 160,
+          "stay_cost": 304,
+          "other_cost": 461,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.9405242204666138
+        },
+        {
+          "id": "no-oslo",
+          "city": "Oslo",
+          "country": "Norway",
+          "region": "Europe",
+          "cost": 1468,
+          "travel_cost": 240,
+          "stay_cost": 540,
+          "other_cost": 688,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.9386817216873169
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 928,
+          "travel_cost": 150,
+          "stay_cost": 311,
+          "other_cost": 467,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.9343729615211487
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 948,
+          "travel_cost": 170,
+          "stay_cost": 311,
+          "other_cost": 467,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.9334985017776489
+        },
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 955,
+          "travel_cost": 145,
+          "stay_cost": 327,
+          "other_cost": 483,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.9293617606163025
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 906,
+          "travel_cost": 205,
+          "stay_cost": 272,
+          "other_cost": 429,
+          "vibe": "culture",
+          "activity_fit": 0.7,
+          "season_fit": 0.7,
+          "score": 0.920172393321991
+        },
+        {
+          "id": "fr",
+          "city": "Paris",
+          "country": "France",
+          "region": "Europe",
+          "cost": 1108,
+          "travel_cost": 150,
+          "stay_cost": 403,
+          "other_cost": 555,
+          "vibe": "culture",
+          "activity_fit": 0.7,
+          "season_fit": 0.7,
+          "score": 0.9132327437400818
+        },
+        {
+          "id": "gbr-london",
+          "city": "London",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 1470,
+          "travel_cost": 210,
+          "stay_cost": 556,
+          "other_cost": 704,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.9011712074279785
+        },
+        {
+          "id": "deu-munich",
+          "city": "Munich",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 1099,
+          "travel_cost": 160,
+          "stay_cost": 393,
+          "other_cost": 546,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.9005593657493591
+        },
+        {
+          "id": "gbr-edinburgh",
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 1216,
+          "travel_cost": 245,
+          "stay_cost": 409,
+          "other_cost": 562,
+          "vibe": "adventure",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.7239110469818115
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 853,
+          "travel_cost": 190,
+          "stay_cost": 252,
+          "other_cost": 411,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.6888426542282104
+        },
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 809,
+          "travel_cost": 95,
+          "stay_cost": 278,
+          "other_cost": 436,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.6878877282142639
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 856,
+          "travel_cost": 200,
+          "stay_cost": 249,
+          "other_cost": 407,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.6753199696540833
+        },
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 874,
+          "travel_cost": 115,
+          "stay_cost": 301,
+          "other_cost": 458,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.6627154350280762
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 789,
+          "travel_cost": 120,
+          "stay_cost": 255,
+          "other_cost": 414,
+          "vibe": "food",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.64518803358078
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 626,
+          "travel_cost": 40,
+          "stay_cost": 213,
+          "other_cost": 373,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 0.7,
+          "score": 0.61940598487854
+        },
+        {
+          "id": "fr-nice",
+          "city": "Nice",
+          "country": "France",
+          "region": "Europe",
+          "cost": 1124,
+          "travel_cost": 185,
+          "stay_cost": 393,
+          "other_cost": 546,
+          "vibe": "relaxing",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.6004507541656494
+        },
+        {
+          "id": "fr-lyon",
+          "city": "Lyon",
+          "country": "France",
+          "region": "Europe",
+          "cost": 1003,
+          "travel_cost": 180,
+          "stay_cost": 334,
+          "other_cost": 489,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 0.7,
+          "score": 0.5421783924102783
+        },
+        {
+          "id": "no",
+          "city": "Bergen",
+          "country": "Norway",
+          "region": "Europe",
+          "cost": 1456,
+          "travel_cost": 260,
+          "stay_cost": 524,
+          "other_cost": 672,
+          "vibe": "adventure",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.4945133626461029
+        }
+      ],
+      "rejected": {
+        "is": [
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok"
+        ],
+        "vn": [
+          "region_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "id": [
+          "region_ok"
+        ],
+        "ch": [
+          "budget_ok"
+        ],
+        "is-akureyri": [
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok"
+        ],
+        "th-phuket": [
+          "region_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok"
+        ],
+        "vn-danang": [
+          "region_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "id-jakarta": [
+          "region_ok"
+        ],
+        "ch-zurich": [
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok"
+        ]
+      },
+      "description": "Family: European cultural holiday"
+    },
+    "northern_adventure": {
+      "profile": {
+        "profile_id": "northern_adventure",
+        "split": "scenario",
+        "budget": 2200,
+        "days": 6,
+        "companions": "Friends",
+        "region": "Europe",
+        "vibe": "adventure",
+        "season": "Winter",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Rental car",
+        "activities": [
+          "Hiking",
+          "Nature"
+        ],
+        "travel_categories": [
+          "Adventure Travelers"
+        ],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Winter",
+      "eligible_count": 24,
+      "ranked": [
+        {
+          "id": "is-akureyri",
+          "city": "Akureyri",
+          "country": "Iceland",
+          "region": "Europe",
+          "cost": 1611,
+          "travel_cost": 420,
+          "stay_cost": 479,
+          "other_cost": 712,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.6,
+          "score": 0.9608541131019592
+        },
+        {
+          "id": "is",
+          "city": "Reykjavík",
+          "country": "Iceland",
+          "region": "Europe",
+          "cost": 1816,
+          "travel_cost": 330,
+          "stay_cost": 614,
+          "other_cost": 872,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.6,
+          "score": 0.9582414031028748
+        },
+        {
+          "id": "no",
+          "city": "Bergen",
+          "country": "Norway",
+          "region": "Europe",
+          "cost": 1558,
+          "travel_cost": 260,
+          "stay_cost": 528,
+          "other_cost": 770,
+          "vibe": "adventure",
+          "activity_fit": 1.0,
+          "season_fit": 0.4,
+          "score": 0.9526719450950623
+        },
+        {
+          "id": "gbr-edinburgh",
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 1291,
+          "travel_cost": 245,
+          "stay_cost": 413,
+          "other_cost": 633,
+          "vibe": "adventure",
+          "activity_fit": 0.8,
+          "season_fit": 0.6,
+          "score": 0.9438576102256775
+        },
+        {
+          "id": "ch",
+          "city": "Lucerne",
+          "country": "Switzerland",
+          "region": "Europe",
+          "cost": 1671,
+          "travel_cost": 185,
+          "stay_cost": 614,
+          "other_cost": 872,
+          "vibe": "relaxing",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.7894715666770935
+        },
+        {
+          "id": "pt",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 889,
+          "travel_cost": 190,
+          "stay_cost": 254,
+          "other_cost": 445,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 0.8,
+          "score": 0.7334802150726318
+        },
+        {
+          "id": "gr-chania",
+          "city": "Chania",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 853,
+          "travel_cost": 95,
+          "stay_cost": 281,
+          "other_cost": 477,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.4,
+          "score": 0.6901206970214844
+        },
+        {
+          "id": "deu-munich",
+          "city": "Munich",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 1170,
+          "travel_cost": 160,
+          "stay_cost": 396,
+          "other_cost": 614,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.8,
+          "score": 0.6881264448165894
+        },
+        {
+          "id": "pt-porto",
+          "city": "Porto",
+          "country": "Portugal",
+          "region": "Europe",
+          "cost": 893,
+          "travel_cost": 200,
+          "stay_cost": 251,
+          "other_cost": 442,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 0.6,
+          "score": 0.6807473301887512
+        },
+        {
+          "id": "ch-zurich",
+          "city": "Zürich",
+          "country": "Switzerland",
+          "region": "Europe",
+          "cost": 1731,
+          "travel_cost": 180,
+          "stay_cost": 644,
+          "other_cost": 907,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 1.0,
+          "score": 0.6798005104064941
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 826,
+          "travel_cost": 120,
+          "stay_cost": 257,
+          "other_cost": 449,
+          "vibe": "food",
+          "activity_fit": 0.7,
+          "season_fit": 0.8,
+          "score": 0.6768375635147095
+        },
+        {
+          "id": "es-seville",
+          "city": "Seville",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 948,
+          "travel_cost": 205,
+          "stay_cost": 274,
+          "other_cost": 469,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 0.8,
+          "score": 0.6459594964981079
+        },
+        {
+          "id": "es",
+          "city": "Barcelona",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 975,
+          "travel_cost": 160,
+          "stay_cost": 307,
+          "other_cost": 508,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 0.8,
+          "score": 0.6107124090194702
+        },
+        {
+          "id": "no-oslo",
+          "city": "Oslo",
+          "country": "Norway",
+          "region": "Europe",
+          "cost": 1575,
+          "travel_cost": 240,
+          "stay_cost": 545,
+          "other_cost": 790,
+          "vibe": "culture",
+          "activity_fit": 0.8,
+          "season_fit": 0.4,
+          "score": 0.6058669090270996
+        },
+        {
+          "id": "fr-nice",
+          "city": "Nice",
+          "country": "France",
+          "region": "Europe",
+          "cost": 1195,
+          "travel_cost": 185,
+          "stay_cost": 396,
+          "other_cost": 614,
+          "vibe": "relaxing",
+          "activity_fit": 0.7,
+          "season_fit": 0.6,
+          "score": 0.5889868140220642
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 653,
+          "travel_cost": 40,
+          "stay_cost": 215,
+          "other_cost": 398,
+          "vibe": "food",
+          "activity_fit": 0.6,
+          "season_fit": 0.6,
+          "score": 0.5800949335098267
+        },
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 674,
+          "travel_cost": 40,
+          "stay_cost": 224,
+          "other_cost": 410,
+          "vibe": "culture",
+          "activity_fit": 0.6,
+          "season_fit": 0.6,
+          "score": 0.5711463093757629
+        },
+        {
+          "id": "es-madrid",
+          "city": "Madrid",
+          "country": "Spain",
+          "region": "Europe",
+          "cost": 1000,
+          "travel_cost": 170,
+          "stay_cost": 314,
+          "other_cost": 516,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.8,
+          "score": 0.5456567406654358
+        },
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 923,
+          "travel_cost": 115,
+          "stay_cost": 304,
+          "other_cost": 504,
+          "vibe": "food",
+          "activity_fit": 0.5,
+          "season_fit": 0.8,
+          "score": 0.5325936079025269
+        },
+        {
+          "id": "fr-lyon",
+          "city": "Lyon",
+          "country": "France",
+          "region": "Europe",
+          "cost": 1060,
+          "travel_cost": 180,
+          "stay_cost": 337,
+          "other_cost": 543,
+          "vibe": "food",
+          "activity_fit": 0.6,
+          "season_fit": 0.6,
+          "score": 0.5238775610923767
+        },
+        {
+          "id": "it-florence",
+          "city": "Florence",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 1011,
+          "travel_cost": 145,
+          "stay_cost": 330,
+          "other_cost": 536,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.8,
+          "score": 0.5011467933654785
+        },
+        {
+          "id": "deu-berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "region": "Europe",
+          "cost": 980,
+          "travel_cost": 150,
+          "stay_cost": 314,
+          "other_cost": 516,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.6,
+          "score": 0.49871063232421875
+        },
+        {
+          "id": "gbr-london",
+          "city": "London",
+          "country": "United Kingdom",
+          "region": "Europe",
+          "cost": 1581,
+          "travel_cost": 210,
+          "stay_cost": 561,
+          "other_cost": 810,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.6,
+          "score": 0.4360145628452301
+        },
+        {
+          "id": "fr",
+          "city": "Paris",
+          "country": "France",
+          "region": "Europe",
+          "cost": 1182,
+          "travel_cost": 150,
+          "stay_cost": 406,
+          "other_cost": 626,
+          "vibe": "culture",
+          "activity_fit": 0.4,
+          "season_fit": 0.6,
+          "score": 0.42183634638786316
+        }
+      ],
+      "rejected": {
+        "jp": [
+          "region_ok"
+        ],
+        "th": [
+          "region_ok"
+        ],
+        "vn": [
+          "region_ok"
+        ],
+        "ca": [
+          "region_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "id": [
+          "region_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok"
+        ],
+        "jp-osaka": [
+          "region_ok"
+        ],
+        "th-bangkok": [
+          "region_ok"
+        ],
+        "th-phuket": [
+          "region_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok"
+        ],
+        "vn-danang": [
+          "region_ok"
+        ],
+        "ca-montreal": [
+          "region_ok"
+        ],
+        "ca-toronto": [
+          "region_ok"
+        ],
+        "us-chicago": [
+          "region_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "id-jakarta": [
+          "region_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok"
+        ]
+      },
+      "description": "Adventure holiday: winter nature and rental car"
+    },
+    "japan": {
+      "profile": {
+        "profile_id": "japan",
+        "split": "scenario",
+        "budget": 2800,
+        "days": 9,
+        "companions": "Couple",
+        "region": "Asia",
+        "vibe": "culture",
+        "season": "Spring",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Museums",
+          "Local food"
+        ],
+        "travel_categories": [
+          "Culture Lovers"
+        ],
+        "stamps": {
+          "jp": "wishlist"
+        },
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Spring",
+      "eligible_count": 11,
+      "ranked": [
+        {
+          "id": "jp",
+          "city": "Kyoto",
+          "country": "Japan",
+          "region": "Asia",
+          "cost": 1901,
+          "travel_cost": 740,
+          "stay_cost": 520,
+          "other_cost": 641,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.9851230978965759
+        },
+        {
+          "id": "jp-tokyo",
+          "city": "Tokyo",
+          "country": "Japan",
+          "region": "Asia",
+          "cost": 2051,
+          "travel_cost": 800,
+          "stay_cost": 569,
+          "other_cost": 682,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.9848237037658691
+        },
+        {
+          "id": "jp-osaka",
+          "city": "Osaka",
+          "country": "Japan",
+          "region": "Asia",
+          "cost": 1851,
+          "travel_cost": 780,
+          "stay_cost": 470,
+          "other_cost": 601,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.8480722308158875
+        },
+        {
+          "id": "vn-danang",
+          "city": "Da Nang",
+          "country": "Vietnam",
+          "region": "Asia",
+          "cost": 1404,
+          "travel_cost": 720,
+          "stay_cost": 257,
+          "other_cost": 427,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.8316076993942261
+        },
+        {
+          "id": "vn",
+          "city": "Hanoi",
+          "country": "Vietnam",
+          "region": "Asia",
+          "cost": 1283,
+          "travel_cost": 680,
+          "stay_cost": 213,
+          "other_cost": 390,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 1.0,
+          "score": 0.8258039355278015
+        },
+        {
+          "id": "th-bangkok",
+          "city": "Bangkok",
+          "country": "Thailand",
+          "region": "Asia",
+          "cost": 1360,
+          "travel_cost": 640,
+          "stay_cost": 277,
+          "other_cost": 443,
+          "vibe": "food",
+          "activity_fit": 1.0,
+          "season_fit": 0.6,
+          "score": 0.8140793442726135
+        },
+        {
+          "id": "vn-hochiminh",
+          "city": "Ho Chi Minh City",
+          "country": "Vietnam",
+          "region": "Asia",
+          "cost": 1320,
+          "travel_cost": 690,
+          "stay_cost": 228,
+          "other_cost": 402,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.8,
+          "score": 0.7932450771331787
+        },
+        {
+          "id": "id-jakarta",
+          "city": "Jakarta",
+          "country": "Indonesia",
+          "region": "Asia",
+          "cost": 1392,
+          "travel_cost": 690,
+          "stay_cost": 267,
+          "other_cost": 435,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.6,
+          "score": 0.7627213597297668
+        },
+        {
+          "id": "th",
+          "city": "Chiang Mai",
+          "country": "Thailand",
+          "region": "Asia",
+          "cost": 1318,
+          "travel_cost": 670,
+          "stay_cost": 238,
+          "other_cost": 410,
+          "vibe": "adventure",
+          "activity_fit": 0.8,
+          "season_fit": 0.6,
+          "score": 0.6919893622398376
+        },
+        {
+          "id": "id",
+          "city": "Denpasar",
+          "country": "Indonesia",
+          "region": "Asia",
+          "cost": 1581,
+          "travel_cost": 690,
+          "stay_cost": 371,
+          "other_cost": 520,
+          "vibe": "relaxing",
+          "activity_fit": 0.8,
+          "season_fit": 0.6,
+          "score": 0.6861018538475037
+        },
+        {
+          "id": "th-phuket",
+          "city": "Phuket",
+          "country": "Thailand",
+          "region": "Asia",
+          "cost": 1654,
+          "travel_cost": 700,
+          "stay_cost": 406,
+          "other_cost": 548,
+          "vibe": "relaxing",
+          "activity_fit": 0.8,
+          "season_fit": 0.6,
+          "score": 0.6698689460754395
+        }
+      ],
+      "rejected": {
+        "gr": [
+          "region_ok"
+        ],
+        "fr": [
+          "region_ok"
+        ],
+        "it": [
+          "region_ok"
+        ],
+        "es": [
+          "region_ok"
+        ],
+        "pt": [
+          "region_ok"
+        ],
+        "is": [
+          "region_ok"
+        ],
+        "ca": [
+          "region_ok"
+        ],
+        "us": [
+          "region_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "region_ok"
+        ],
+        "ch": [
+          "region_ok"
+        ],
+        "gr-thessaloniki": [
+          "region_ok"
+        ],
+        "gr-chania": [
+          "region_ok"
+        ],
+        "fr-lyon": [
+          "region_ok"
+        ],
+        "fr-nice": [
+          "region_ok"
+        ],
+        "it-florence": [
+          "region_ok"
+        ],
+        "it-naples": [
+          "region_ok"
+        ],
+        "es-madrid": [
+          "region_ok"
+        ],
+        "es-seville": [
+          "region_ok"
+        ],
+        "pt-porto": [
+          "region_ok"
+        ],
+        "is-akureyri": [
+          "region_ok"
+        ],
+        "ca-montreal": [
+          "region_ok"
+        ],
+        "ca-toronto": [
+          "region_ok"
+        ],
+        "us-chicago": [
+          "region_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "region_ok"
+        ],
+        "ch-zurich": [
+          "region_ok"
+        ],
+        "deu-berlin": [
+          "region_ok"
+        ],
+        "deu-munich": [
+          "region_ok"
+        ],
+        "gbr-london": [
+          "region_ok"
+        ],
+        "gbr-edinburgh": [
+          "region_ok"
+        ],
+        "aus-sydney": [
+          "region_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok"
+        ],
+        "bra-rio": [
+          "region_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok"
+        ]
+      },
+      "description": "Asia: cherry-blossom season, Japan on wishlist"
+    },
+    "kyoto_only": {
+      "profile": {
+        "profile_id": "kyoto_only",
+        "split": "scenario",
+        "budget": 2800,
+        "days": 9,
+        "companions": "Couple",
+        "region": "Asia",
+        "vibe": "culture",
+        "season": "Spring",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Museums",
+          "Local food"
+        ],
+        "travel_categories": [
+          "Culture Lovers"
+        ],
+        "stamps": {
+          "jp": "wishlist"
+        },
+        "feedback": {},
+        "target_id": "jp"
+      },
+      "effective_season": "Spring",
+      "eligible_count": 1,
+      "ranked": [
+        {
+          "id": "jp",
+          "city": "Kyoto",
+          "country": "Japan",
+          "region": "Asia",
+          "cost": 1901,
+          "travel_cost": 740,
+          "stay_cost": 520,
+          "other_cost": 641,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.9851230978965759
+        }
+      ],
+      "rejected": {
+        "gr": [
+          "region_ok",
+          "target_ok"
+        ],
+        "fr": [
+          "region_ok",
+          "target_ok"
+        ],
+        "it": [
+          "region_ok",
+          "target_ok"
+        ],
+        "es": [
+          "region_ok",
+          "target_ok"
+        ],
+        "pt": [
+          "region_ok",
+          "target_ok"
+        ],
+        "is": [
+          "region_ok",
+          "target_ok"
+        ],
+        "th": [
+          "target_ok"
+        ],
+        "vn": [
+          "target_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "target_ok"
+        ],
+        "us": [
+          "region_ok",
+          "target_ok"
+        ],
+        "ma": [
+          "region_ok",
+          "target_ok"
+        ],
+        "no": [
+          "region_ok",
+          "target_ok"
+        ],
+        "id": [
+          "target_ok"
+        ],
+        "ch": [
+          "region_ok",
+          "target_ok"
+        ],
+        "gr-thessaloniki": [
+          "region_ok",
+          "target_ok"
+        ],
+        "gr-chania": [
+          "region_ok",
+          "target_ok"
+        ],
+        "fr-lyon": [
+          "region_ok",
+          "target_ok"
+        ],
+        "fr-nice": [
+          "region_ok",
+          "target_ok"
+        ],
+        "it-florence": [
+          "region_ok",
+          "target_ok"
+        ],
+        "it-naples": [
+          "region_ok",
+          "target_ok"
+        ],
+        "es-madrid": [
+          "region_ok",
+          "target_ok"
+        ],
+        "es-seville": [
+          "region_ok",
+          "target_ok"
+        ],
+        "pt-porto": [
+          "region_ok",
+          "target_ok"
+        ],
+        "is-akureyri": [
+          "region_ok",
+          "target_ok"
+        ],
+        "jp-tokyo": [
+          "target_ok"
+        ],
+        "jp-osaka": [
+          "target_ok"
+        ],
+        "th-bangkok": [
+          "target_ok"
+        ],
+        "th-phuket": [
+          "target_ok"
+        ],
+        "vn-hochiminh": [
+          "target_ok"
+        ],
+        "vn-danang": [
+          "target_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "target_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "target_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "target_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "target_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok",
+          "target_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok",
+          "target_ok"
+        ],
+        "no-oslo": [
+          "region_ok",
+          "target_ok"
+        ],
+        "id-jakarta": [
+          "target_ok"
+        ],
+        "ch-zurich": [
+          "region_ok",
+          "target_ok"
+        ],
+        "deu-berlin": [
+          "region_ok",
+          "target_ok"
+        ],
+        "deu-munich": [
+          "region_ok",
+          "target_ok"
+        ],
+        "gbr-london": [
+          "region_ok",
+          "target_ok"
+        ],
+        "gbr-edinburgh": [
+          "region_ok",
+          "target_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "target_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "target_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "target_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "target_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "target_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "target_ok"
+        ]
+      },
+      "description": "Same Asia trip: Kyoto chosen explicitly"
+    },
+    "kyoto_rejected": {
+      "profile": {
+        "profile_id": "kyoto_rejected",
+        "split": "scenario",
+        "budget": 2800,
+        "days": 9,
+        "companions": "Couple",
+        "region": "Asia",
+        "vibe": "culture",
+        "season": "Spring",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Museums",
+          "Local food"
+        ],
+        "travel_categories": [
+          "Culture Lovers"
+        ],
+        "stamps": {
+          "jp": "wishlist"
+        },
+        "feedback": {
+          "jp": -1
+        },
+        "target_id": "jp"
+      },
+      "effective_season": "Spring",
+      "eligible_count": 0,
+      "ranked": [],
+      "rejected": {
+        "gr": [
+          "region_ok",
+          "target_ok"
+        ],
+        "fr": [
+          "region_ok",
+          "target_ok"
+        ],
+        "it": [
+          "region_ok",
+          "target_ok"
+        ],
+        "es": [
+          "region_ok",
+          "target_ok"
+        ],
+        "pt": [
+          "region_ok",
+          "target_ok"
+        ],
+        "is": [
+          "region_ok",
+          "target_ok"
+        ],
+        "jp": [
+          "feedback_ok"
+        ],
+        "th": [
+          "target_ok"
+        ],
+        "vn": [
+          "target_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "target_ok"
+        ],
+        "us": [
+          "region_ok",
+          "target_ok"
+        ],
+        "ma": [
+          "region_ok",
+          "target_ok"
+        ],
+        "no": [
+          "region_ok",
+          "target_ok"
+        ],
+        "id": [
+          "target_ok"
+        ],
+        "ch": [
+          "region_ok",
+          "target_ok"
+        ],
+        "gr-thessaloniki": [
+          "region_ok",
+          "target_ok"
+        ],
+        "gr-chania": [
+          "region_ok",
+          "target_ok"
+        ],
+        "fr-lyon": [
+          "region_ok",
+          "target_ok"
+        ],
+        "fr-nice": [
+          "region_ok",
+          "target_ok"
+        ],
+        "it-florence": [
+          "region_ok",
+          "target_ok"
+        ],
+        "it-naples": [
+          "region_ok",
+          "target_ok"
+        ],
+        "es-madrid": [
+          "region_ok",
+          "target_ok"
+        ],
+        "es-seville": [
+          "region_ok",
+          "target_ok"
+        ],
+        "pt-porto": [
+          "region_ok",
+          "target_ok"
+        ],
+        "is-akureyri": [
+          "region_ok",
+          "target_ok"
+        ],
+        "jp-tokyo": [
+          "target_ok"
+        ],
+        "jp-osaka": [
+          "target_ok"
+        ],
+        "th-bangkok": [
+          "target_ok"
+        ],
+        "th-phuket": [
+          "target_ok"
+        ],
+        "vn-hochiminh": [
+          "target_ok"
+        ],
+        "vn-danang": [
+          "target_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "target_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "target_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "target_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "target_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok",
+          "target_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok",
+          "target_ok"
+        ],
+        "no-oslo": [
+          "region_ok",
+          "target_ok"
+        ],
+        "id-jakarta": [
+          "target_ok"
+        ],
+        "ch-zurich": [
+          "region_ok",
+          "target_ok"
+        ],
+        "deu-berlin": [
+          "region_ok",
+          "target_ok"
+        ],
+        "deu-munich": [
+          "region_ok",
+          "target_ok"
+        ],
+        "gbr-london": [
+          "region_ok",
+          "target_ok"
+        ],
+        "gbr-edinburgh": [
+          "region_ok",
+          "target_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "target_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "target_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "target_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "target_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "target_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "target_ok"
+        ]
+      },
+      "description": "Kyoto chosen but also excluded via negative feedback"
+    },
+    "asia_relax": {
+      "profile": {
+        "profile_id": "asia_relax",
+        "split": "scenario",
+        "budget": 3000,
+        "days": 9,
+        "companions": "Couple",
+        "region": "Asia",
+        "vibe": "relaxing",
+        "season": "Winter",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Resort",
+        "hotel": "Luxury",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Beach",
+          "Wellness"
+        ],
+        "travel_categories": [
+          "Luxury Travelers"
+        ],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Winter",
+      "eligible_count": 11,
+      "ranked": [
+        {
+          "id": "th-phuket",
+          "city": "Phuket",
+          "country": "Thailand",
+          "region": "Asia",
+          "cost": 2253,
+          "travel_cost": 700,
+          "stay_cost": 1005,
+          "other_cost": 548,
+          "vibe": "relaxing",
+          "activity_fit": 1.0,
+          "season_fit": 1.0,
+          "score": 0.9795205593109131
+        },
+        {
+          "id": "id",
+          "city": "Denpasar",
+          "country": "Indonesia",
+          "region": "Asia",
+          "cost": 2129,
+          "travel_cost": 690,
+          "stay_cost": 919,
+          "other_cost": 520,
+          "vibe": "relaxing",
+          "activity_fit": 1.0,
+          "season_fit": 0.6,
+          "score": 0.9685167074203491
+        },
+        {
+          "id": "vn-danang",
+          "city": "Da Nang",
+          "country": "Vietnam",
+          "region": "Asia",
+          "cost": 1784,
+          "travel_cost": 720,
+          "stay_cost": 637,
+          "other_cost": 427,
+          "vibe": "relaxing",
+          "activity_fit": 0.9,
+          "season_fit": 0.6,
+          "score": 0.964260458946228
+        },
+        {
+          "id": "th",
+          "city": "Chiang Mai",
+          "country": "Thailand",
+          "region": "Asia",
+          "cost": 1668,
+          "travel_cost": 670,
+          "stay_cost": 588,
+          "other_cost": 410,
+          "vibe": "adventure",
+          "activity_fit": 0.6,
+          "season_fit": 1.0,
+          "score": 0.7255406379699707
+        },
+        {
+          "id": "th-bangkok",
+          "city": "Bangkok",
+          "country": "Thailand",
+          "region": "Asia",
+          "cost": 1769,
+          "travel_cost": 640,
+          "stay_cost": 686,
+          "other_cost": 443,
+          "vibe": "food",
+          "activity_fit": 0.5,
+          "season_fit": 1.0,
+          "score": 0.6604090929031372
+        },
+        {
+          "id": "vn",
+          "city": "Hanoi",
+          "country": "Vietnam",
+          "region": "Asia",
+          "cost": 1597,
+          "travel_cost": 680,
+          "stay_cost": 527,
+          "other_cost": 390,
+          "vibe": "food",
+          "activity_fit": 0.4,
+          "season_fit": 1.0,
+          "score": 0.5936132073402405
+        },
+        {
+          "id": "vn-hochiminh",
+          "city": "Ho Chi Minh City",
+          "country": "Vietnam",
+          "region": "Asia",
+          "cost": 1656,
+          "travel_cost": 690,
+          "stay_cost": 564,
+          "other_cost": 402,
+          "vibe": "food",
+          "activity_fit": 0.3,
+          "season_fit": 1.0,
+          "score": 0.5285382866859436
+        },
+        {
+          "id": "jp",
+          "city": "Kyoto",
+          "country": "Japan",
+          "region": "Asia",
+          "cost": 2667,
+          "travel_cost": 740,
+          "stay_cost": 1286,
+          "other_cost": 641,
+          "vibe": "culture",
+          "activity_fit": 0.5,
+          "season_fit": 0.6,
+          "score": 0.4702613651752472
+        },
+        {
+          "id": "id-jakarta",
+          "city": "Jakarta",
+          "country": "Indonesia",
+          "region": "Asia",
+          "cost": 1787,
+          "travel_cost": 690,
+          "stay_cost": 662,
+          "other_cost": 435,
+          "vibe": "food",
+          "activity_fit": 0.3,
+          "season_fit": 0.6,
+          "score": 0.43440869450569153
+        },
+        {
+          "id": "jp-tokyo",
+          "city": "Tokyo",
+          "country": "Japan",
+          "region": "Asia",
+          "cost": 2891,
+          "travel_cost": 800,
+          "stay_cost": 1409,
+          "other_cost": 682,
+          "vibe": "culture",
+          "activity_fit": 0.4,
+          "season_fit": 0.6,
+          "score": 0.41492941975593567
+        },
+        {
+          "id": "jp-osaka",
+          "city": "Osaka",
+          "country": "Japan",
+          "region": "Asia",
+          "cost": 2545,
+          "travel_cost": 780,
+          "stay_cost": 1164,
+          "other_cost": 601,
+          "vibe": "food",
+          "activity_fit": 0.3,
+          "season_fit": 0.6,
+          "score": 0.3756699562072754
+        }
+      ],
+      "rejected": {
+        "gr": [
+          "region_ok"
+        ],
+        "fr": [
+          "region_ok"
+        ],
+        "it": [
+          "region_ok"
+        ],
+        "es": [
+          "region_ok"
+        ],
+        "pt": [
+          "region_ok"
+        ],
+        "is": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "gr-thessaloniki": [
+          "region_ok"
+        ],
+        "gr-chania": [
+          "region_ok"
+        ],
+        "fr-lyon": [
+          "region_ok"
+        ],
+        "fr-nice": [
+          "region_ok"
+        ],
+        "it-florence": [
+          "region_ok"
+        ],
+        "it-naples": [
+          "region_ok"
+        ],
+        "es-madrid": [
+          "region_ok"
+        ],
+        "es-seville": [
+          "region_ok"
+        ],
+        "pt-porto": [
+          "region_ok"
+        ],
+        "is-akureyri": [
+          "region_ok"
+        ],
+        "ca-montreal": [
+          "region_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "deu-berlin": [
+          "region_ok"
+        ],
+        "deu-munich": [
+          "region_ok"
+        ],
+        "gbr-london": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "gbr-edinburgh": [
+          "region_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok"
+        ]
+      },
+      "description": "Asia: resort holiday, beach and wellness"
+    },
+    "roadtrip": {
+      "profile": {
+        "profile_id": "roadtrip",
+        "split": "scenario",
+        "budget": 1000,
+        "days": 6,
+        "companions": "Friends",
+        "region": "Europe",
+        "vibe": "culture",
+        "season": "Anytime",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Road trip",
+        "local_transport": "Rental car",
+        "activities": [
+          "Museums",
+          "Local food"
+        ],
+        "travel_categories": [],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Anytime",
+      "eligible_count": 4,
+      "ranked": [
+        {
+          "id": "gr",
+          "city": "Athens",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 664,
+          "travel_cost": 30,
+          "stay_cost": 224,
+          "other_cost": 410,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.7,
+          "score": 0.8760262131690979
+        },
+        {
+          "id": "gr-thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "region": "Europe",
+          "cost": 643,
+          "travel_cost": 30,
+          "stay_cost": 215,
+          "other_cost": 398,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.6105461120605469
+        },
+        {
+          "id": "it-naples",
+          "city": "Naples",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 796,
+          "travel_cost": 90,
+          "stay_cost": 257,
+          "other_cost": 449,
+          "vibe": "food",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.5876618027687073
+        },
+        {
+          "id": "it",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "cost": 894,
+          "travel_cost": 86,
+          "stay_cost": 304,
+          "other_cost": 504,
+          "vibe": "food",
+          "activity_fit": 1.0,
+          "season_fit": 0.7,
+          "score": 0.5750570297241211
+        }
+      ],
+      "rejected": {
+        "fr": [
+          "duration_ok",
+          "budget_ok"
+        ],
+        "es": [
+          "duration_ok"
+        ],
+        "pt": [
+          "duration_ok"
+        ],
+        "is": [
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok"
+        ],
+        "vn": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok"
+        ],
+        "no": [
+          "duration_ok",
+          "budget_ok"
+        ],
+        "id": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "duration_ok",
+          "budget_ok"
+        ],
+        "gr-chania": [
+          "transport_ok",
+          "duration_ok"
+        ],
+        "fr-lyon": [
+          "duration_ok",
+          "budget_ok"
+        ],
+        "fr-nice": [
+          "duration_ok",
+          "budget_ok"
+        ],
+        "it-florence": [
+          "duration_ok"
+        ],
+        "es-madrid": [
+          "duration_ok"
+        ],
+        "es-seville": [
+          "duration_ok"
+        ],
+        "pt-porto": [
+          "duration_ok"
+        ],
+        "is-akureyri": [
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok"
+        ],
+        "no-oslo": [
+          "duration_ok",
+          "budget_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "duration_ok",
+          "budget_ok"
+        ],
+        "deu-berlin": [
+          "duration_ok"
+        ],
+        "deu-munich": [
+          "duration_ok",
+          "budget_ok"
+        ],
+        "gbr-london": [
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "gbr-edinburgh": [
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "transport_ok",
+          "duration_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "European road trip: no flight, six days"
+    },
+    "north_america": {
+      "profile": {
+        "profile_id": "north_america",
+        "split": "scenario",
+        "budget": 3000,
+        "days": 8,
+        "companions": "Solo",
+        "region": "North America",
+        "vibe": "culture",
+        "season": "Anytime",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Museums",
+          "Shopping"
+        ],
+        "travel_categories": [],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Anytime",
+      "eligible_count": 6,
+      "ranked": [
+        {
+          "id": "us-chicago",
+          "city": "Chicago",
+          "country": "USA",
+          "region": "Americas",
+          "cost": 2156,
+          "travel_cost": 700,
+          "stay_cost": 695,
+          "other_cost": 761,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.7,
+          "score": 0.9457584619522095
+        },
+        {
+          "id": "us",
+          "city": "New York",
+          "country": "USA",
+          "region": "Americas",
+          "cost": 2472,
+          "travel_cost": 640,
+          "stay_cost": 902,
+          "other_cost": 930,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.7,
+          "score": 0.9413350820541382
+        },
+        {
+          "id": "ca-montreal",
+          "city": "Montréal",
+          "country": "Canada",
+          "region": "Americas",
+          "cost": 1850,
+          "travel_cost": 650,
+          "stay_cost": 554,
+          "other_cost": 646,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.9346796870231628
+        },
+        {
+          "id": "ca-toronto",
+          "city": "Toronto",
+          "country": "Canada",
+          "region": "Americas",
+          "cost": 2032,
+          "travel_cost": 680,
+          "stay_cost": 638,
+          "other_cost": 714,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.9332109689712524
+        },
+        {
+          "id": "ca",
+          "city": "Vancouver",
+          "country": "Canada",
+          "region": "Americas",
+          "cost": 2252,
+          "travel_cost": 820,
+          "stay_cost": 682,
+          "other_cost": 750,
+          "vibe": "adventure",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.7320456504821777
+        },
+        {
+          "id": "us-sanfrancisco",
+          "city": "San Francisco",
+          "country": "USA",
+          "region": "Americas",
+          "cost": 2592,
+          "travel_cost": 880,
+          "stay_cost": 836,
+          "other_cost": 876,
+          "vibe": "adventure",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.6987773180007935
+        }
+      ],
+      "rejected": {
+        "gr": [
+          "region_ok"
+        ],
+        "fr": [
+          "region_ok"
+        ],
+        "it": [
+          "region_ok"
+        ],
+        "es": [
+          "region_ok"
+        ],
+        "pt": [
+          "region_ok"
+        ],
+        "is": [
+          "region_ok"
+        ],
+        "jp": [
+          "region_ok"
+        ],
+        "th": [
+          "region_ok"
+        ],
+        "vn": [
+          "region_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "region_ok"
+        ],
+        "id": [
+          "region_ok"
+        ],
+        "ch": [
+          "region_ok"
+        ],
+        "gr-thessaloniki": [
+          "region_ok"
+        ],
+        "gr-chania": [
+          "region_ok"
+        ],
+        "fr-lyon": [
+          "region_ok"
+        ],
+        "fr-nice": [
+          "region_ok"
+        ],
+        "it-florence": [
+          "region_ok"
+        ],
+        "it-naples": [
+          "region_ok"
+        ],
+        "es-madrid": [
+          "region_ok"
+        ],
+        "es-seville": [
+          "region_ok"
+        ],
+        "pt-porto": [
+          "region_ok"
+        ],
+        "is-akureyri": [
+          "region_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok"
+        ],
+        "jp-osaka": [
+          "region_ok"
+        ],
+        "th-bangkok": [
+          "region_ok"
+        ],
+        "th-phuket": [
+          "region_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok"
+        ],
+        "vn-danang": [
+          "region_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "region_ok"
+        ],
+        "id-jakarta": [
+          "region_ok"
+        ],
+        "ch-zurich": [
+          "region_ok"
+        ],
+        "deu-berlin": [
+          "region_ok"
+        ],
+        "deu-munich": [
+          "region_ok"
+        ],
+        "gbr-london": [
+          "region_ok"
+        ],
+        "gbr-edinburgh": [
+          "region_ok"
+        ],
+        "aus-sydney": [
+          "region_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok"
+        ],
+        "bra-rio": [
+          "region_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok"
+        ]
+      },
+      "description": "North America only: eight days"
+    },
+    "americas": {
+      "profile": {
+        "profile_id": "americas",
+        "split": "scenario",
+        "budget": 3000,
+        "days": 8,
+        "companions": "Solo",
+        "region": "Americas",
+        "vibe": "culture",
+        "season": "Anytime",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [
+          "Museums",
+          "Shopping"
+        ],
+        "travel_categories": [],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Anytime",
+      "eligible_count": 8,
+      "ranked": [
+        {
+          "id": "us-chicago",
+          "city": "Chicago",
+          "country": "USA",
+          "region": "Americas",
+          "cost": 2156,
+          "travel_cost": 700,
+          "stay_cost": 695,
+          "other_cost": 761,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.7,
+          "score": 0.9457584619522095
+        },
+        {
+          "id": "us",
+          "city": "New York",
+          "country": "USA",
+          "region": "Americas",
+          "cost": 2472,
+          "travel_cost": 640,
+          "stay_cost": 902,
+          "other_cost": 930,
+          "vibe": "culture",
+          "activity_fit": 1.0,
+          "season_fit": 0.7,
+          "score": 0.9413350820541382
+        },
+        {
+          "id": "ca-montreal",
+          "city": "Montréal",
+          "country": "Canada",
+          "region": "Americas",
+          "cost": 1850,
+          "travel_cost": 650,
+          "stay_cost": 554,
+          "other_cost": 646,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.9346796870231628
+        },
+        {
+          "id": "ca-toronto",
+          "city": "Toronto",
+          "country": "Canada",
+          "region": "Americas",
+          "cost": 2032,
+          "travel_cost": 680,
+          "stay_cost": 638,
+          "other_cost": 714,
+          "vibe": "culture",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.9332109689712524
+        },
+        {
+          "id": "bra-saopaulo",
+          "city": "São Paulo",
+          "country": "Brazil",
+          "region": "South America",
+          "cost": 1692,
+          "travel_cost": 820,
+          "stay_cost": 374,
+          "other_cost": 498,
+          "vibe": "food",
+          "activity_fit": 1.0,
+          "season_fit": 0.7,
+          "score": 0.7884324789047241
+        },
+        {
+          "id": "ca",
+          "city": "Vancouver",
+          "country": "Canada",
+          "region": "Americas",
+          "cost": 2252,
+          "travel_cost": 820,
+          "stay_cost": 682,
+          "other_cost": 750,
+          "vibe": "adventure",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.7320456504821777
+        },
+        {
+          "id": "bra-rio",
+          "city": "Rio de Janeiro",
+          "country": "Brazil",
+          "region": "South America",
+          "cost": 1778,
+          "travel_cost": 850,
+          "stay_cost": 405,
+          "other_cost": 523,
+          "vibe": "adventure",
+          "activity_fit": 0.8,
+          "season_fit": 0.7,
+          "score": 0.7026353478431702
+        },
+        {
+          "id": "us-sanfrancisco",
+          "city": "San Francisco",
+          "country": "USA",
+          "region": "Americas",
+          "cost": 2592,
+          "travel_cost": 880,
+          "stay_cost": 836,
+          "other_cost": 876,
+          "vibe": "adventure",
+          "activity_fit": 0.9,
+          "season_fit": 0.7,
+          "score": 0.6987773180007935
+        }
+      ],
+      "rejected": {
+        "gr": [
+          "region_ok"
+        ],
+        "fr": [
+          "region_ok"
+        ],
+        "it": [
+          "region_ok"
+        ],
+        "es": [
+          "region_ok"
+        ],
+        "pt": [
+          "region_ok"
+        ],
+        "is": [
+          "region_ok"
+        ],
+        "jp": [
+          "region_ok"
+        ],
+        "th": [
+          "region_ok"
+        ],
+        "vn": [
+          "region_ok"
+        ],
+        "ma": [
+          "region_ok"
+        ],
+        "no": [
+          "region_ok"
+        ],
+        "id": [
+          "region_ok"
+        ],
+        "ch": [
+          "region_ok"
+        ],
+        "gr-thessaloniki": [
+          "region_ok"
+        ],
+        "gr-chania": [
+          "region_ok"
+        ],
+        "fr-lyon": [
+          "region_ok"
+        ],
+        "fr-nice": [
+          "region_ok"
+        ],
+        "it-florence": [
+          "region_ok"
+        ],
+        "it-naples": [
+          "region_ok"
+        ],
+        "es-madrid": [
+          "region_ok"
+        ],
+        "es-seville": [
+          "region_ok"
+        ],
+        "pt-porto": [
+          "region_ok"
+        ],
+        "is-akureyri": [
+          "region_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok"
+        ],
+        "jp-osaka": [
+          "region_ok"
+        ],
+        "th-bangkok": [
+          "region_ok"
+        ],
+        "th-phuket": [
+          "region_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok"
+        ],
+        "vn-danang": [
+          "region_ok"
+        ],
+        "ma-fes": [
+          "region_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok"
+        ],
+        "no-oslo": [
+          "region_ok"
+        ],
+        "id-jakarta": [
+          "region_ok"
+        ],
+        "ch-zurich": [
+          "region_ok"
+        ],
+        "deu-berlin": [
+          "region_ok"
+        ],
+        "deu-munich": [
+          "region_ok"
+        ],
+        "gbr-london": [
+          "region_ok"
+        ],
+        "gbr-edinburgh": [
+          "region_ok"
+        ],
+        "aus-sydney": [
+          "region_ok"
+        ],
+        "aus-melbourne": [
+          "region_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok"
+        ]
+      },
+      "description": "Same trip, both North and South America allowed"
+    },
+    "impossible_budget": {
+      "profile": {
+        "profile_id": "impossible_budget",
+        "split": "scenario",
+        "budget": 300,
+        "days": 8,
+        "companions": "Solo",
+        "region": "Oceania",
+        "vibe": "culture",
+        "season": "Anytime",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hostel",
+        "hotel": "Budget",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [],
+        "travel_categories": [],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Anytime",
+      "eligible_count": 0,
+      "ranked": [],
+      "rejected": {
+        "gr": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "fr": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "it": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "es": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "pt": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "is": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "no": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "id": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "gr-thessaloniki": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "gr-chania": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "fr-lyon": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "fr-nice": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "it-florence": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "it-naples": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "es-madrid": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "es-seville": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "pt-porto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "is-akureyri": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma-fes": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "no-oslo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "ch-zurich": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "deu-berlin": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "deu-munich": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "gbr-london": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "gbr-edinburgh": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "aus-sydney": [
+          "budget_ok"
+        ],
+        "aus-melbourne": [
+          "budget_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "budget_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "budget_ok"
+        ]
+      },
+      "description": "No matches: Australia on EUR 300"
+    },
+    "impossible_duration": {
+      "profile": {
+        "profile_id": "impossible_duration",
+        "split": "scenario",
+        "budget": 6000,
+        "days": 1,
+        "companions": "Solo",
+        "region": "Oceania",
+        "vibe": "culture",
+        "season": "Anytime",
+        "start_date": "",
+        "end_date": "",
+        "accommodation": "Hotel",
+        "hotel": "Comfort",
+        "transport": "Flight",
+        "local_transport": "Public transit",
+        "activities": [],
+        "travel_categories": [],
+        "stamps": {},
+        "feedback": {},
+        "target_id": null
+      },
+      "effective_season": "Anytime",
+      "eligible_count": 0,
+      "ranked": [],
+      "rejected": {
+        "gr": [
+          "region_ok"
+        ],
+        "fr": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "it": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "es": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "pt": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "is": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "jp": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "th": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "vn": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ca": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "us": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ma": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "no": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "id": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ch": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "gr-thessaloniki": [
+          "region_ok"
+        ],
+        "gr-chania": [
+          "region_ok"
+        ],
+        "fr-lyon": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "fr-nice": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "it-florence": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "it-naples": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "es-madrid": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "es-seville": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "pt-porto": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "is-akureyri": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "jp-tokyo": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "jp-osaka": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "th-bangkok": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "th-phuket": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "vn-hochiminh": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "vn-danang": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ca-montreal": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ca-toronto": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "us-chicago": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "us-sanfrancisco": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ma-fes": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ma-essaouira": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "no-oslo": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "id-jakarta": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "ch-zurich": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "deu-berlin": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "deu-munich": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "gbr-london": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "gbr-edinburgh": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "aus-sydney": [
+          "duration_ok"
+        ],
+        "aus-melbourne": [
+          "duration_ok"
+        ],
+        "bra-rio": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "bra-saopaulo": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "zaf-capetown": [
+          "region_ok",
+          "duration_ok"
+        ],
+        "zaf-johannesburg": [
+          "region_ok",
+          "duration_ok"
+        ]
+      },
+      "description": "No matches: one-day trip to Australia"
+    }
+  },
+  "disclaimer": "Hand-written hypothetical profiles, mock destination costs. Suitability is not a calibrated booking probability."
+}

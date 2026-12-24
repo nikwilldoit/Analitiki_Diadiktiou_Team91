@@ -1,0 +1,206 @@
+﻿scenario,rank,id,city,country,region,cost,travel_cost,stay_cost,other_cost,vibe,activity_fit,season_fit,score
+student,1,gr-chania,Chania,Greece,Europe,383,95,70,218,relaxing,0.9,1.0,0.7900218367576599
+student,2,it-naples,Naples,Italy,Europe,392,120,64,208,food,0.7,1.0,0.7181793451309204
+student,3,gr,Athens,Greece,Europe,290,40,56,194,culture,0.6,1.0,0.7080991268157959
+student,4,gr-thessaloniki,Thessaloniki,Greece,Europe,284,40,54,190,food,0.6,1.0,0.6971576809883118
+student,5,pt,Lisbon,Portugal,Europe,461,190,64,207,food,0.7,1.0,0.6917003989219666
+student,6,pt-porto,Porto,Portugal,Europe,468,200,63,205,food,0.7,1.0,0.6865975856781006
+student,7,es,Barcelona,Spain,Europe,467,160,77,230,culture,0.6,1.0,0.6252763271331787
+student,8,es-seville,Seville,Spain,Europe,489,205,68,216,culture,0.6,1.0,0.5933091640472412
+student,9,it,Rome,Italy,Europe,419,115,76,228,food,0.5,1.0,0.5821199417114258
+student,10,it-florence,Florence,Italy,Europe,468,145,83,240,culture,0.5,1.0,0.5651406645774841
+student,11,es-madrid,Madrid,Spain,Europe,481,170,78,233,culture,0.5,1.0,0.5526406764984131
+student,12,deu-berlin,Berlin,Germany,Europe,461,150,78,233,culture,0.5,0.8,0.47913458943367004
+student_more_budget,1,gbr-edinburgh,Edinburgh,United Kingdom,Europe,624,245,103,276,adventure,0.8,0.8,0.9457536339759827
+student_more_budget,2,no,Bergen,Norway,Europe,718,260,132,326,adventure,1.0,0.6,0.9399538636207581
+student_more_budget,3,is-akureyri,Akureyri,Iceland,Europe,845,420,120,305,adventure,1.0,0.6,0.92791748046875
+student_more_budget,4,is,Reykjavík,Iceland,Europe,847,330,153,364,adventure,1.0,0.6,0.9226472973823547
+student_more_budget,5,gr-chania,Chania,Greece,Europe,383,95,70,218,relaxing,0.9,1.0,0.8201345801353455
+student_more_budget,6,it-naples,Naples,Italy,Europe,392,120,64,208,food,0.7,1.0,0.7695667147636414
+student_more_budget,7,pt,Lisbon,Portugal,Europe,461,190,64,207,food,0.7,1.0,0.7687033414840698
+student_more_budget,8,pt-porto,Porto,Portugal,Europe,468,200,63,205,food,0.7,1.0,0.7619432806968689
+student_more_budget,9,gr,Athens,Greece,Europe,290,40,56,194,culture,0.6,1.0,0.7432699203491211
+student_more_budget,10,gr-thessaloniki,Thessaloniki,Greece,Europe,284,40,54,190,food,0.6,1.0,0.7311391234397888
+student_more_budget,11,ch,Lucerne,Switzerland,Europe,702,185,153,364,relaxing,1.0,0.8,0.7295698523521423
+student_more_budget,12,fr-nice,Nice,France,Europe,553,185,99,269,relaxing,0.7,1.0,0.7276738882064819
+student_more_budget,13,deu-munich,Munich,Germany,Europe,528,160,99,269,culture,0.8,0.8,0.7238866090774536
+student_more_budget,14,es,Barcelona,Spain,Europe,467,160,77,230,culture,0.6,1.0,0.7174608111381531
+student_more_budget,15,es-seville,Seville,Spain,Europe,489,205,68,216,culture,0.6,1.0,0.6982529163360596
+student_more_budget,16,it-florence,Florence,Italy,Europe,468,145,83,240,culture,0.5,1.0,0.67987060546875
+student_more_budget,17,it,Rome,Italy,Europe,419,115,76,228,food,0.5,1.0,0.6785222291946411
+student_more_budget,18,es-madrid,Madrid,Spain,Europe,481,170,78,233,culture,0.5,1.0,0.6737147569656372
+student_more_budget,19,no-oslo,Oslo,Norway,Europe,710,240,136,334,culture,0.8,0.6,0.6492382884025574
+student_more_budget,20,ch-zurich,Zürich,Switzerland,Europe,718,180,161,377,culture,0.8,0.8,0.6487860679626465
+student_more_budget,21,fr-lyon,Lyon,France,Europe,507,180,84,243,food,0.6,0.8,0.6375545859336853
+student_more_budget,22,deu-berlin,Berlin,Germany,Europe,461,150,78,233,culture,0.5,0.8,0.6330540180206299
+student_more_budget,23,fr,Paris,France,Europe,524,150,101,273,culture,0.4,0.8,0.528258740901947
+student_more_budget,24,gbr-london,London,United Kingdom,Europe,691,210,140,341,culture,0.5,0.8,0.5243239998817444
+foodie,1,it,Rome,Italy,Europe,695,115,253,327,food,1.0,1.0,0.9784800410270691
+foodie,2,it-naples,Naples,Italy,Europe,631,120,215,296,food,0.9,0.8,0.9689468741416931
+foodie,3,pt,Lisbon,Portugal,Europe,695,190,212,293,food,0.9,0.8,0.96518474817276
+foodie,4,pt-porto,Porto,Portugal,Europe,700,200,209,291,food,0.9,0.8,0.9632899165153503
+foodie,5,gr-thessaloniki,Thessaloniki,Greece,Europe,485,40,179,266,food,0.9,0.8,0.9581966400146484
+foodie,6,fr-lyon,Lyon,France,Europe,811,180,281,350,food,0.9,0.8,0.9410648941993713
+foodie,7,it-florence,Florence,Italy,Europe,765,145,275,345,culture,1.0,1.0,0.8390423655509949
+foodie,8,es-seville,Seville,Spain,Europe,740,205,228,307,culture,0.9,1.0,0.8050956726074219
+foodie,9,gr,Athens,Greece,Europe,500,40,187,273,culture,1.0,0.8,0.7964264154434204
+foodie,10,es-madrid,Madrid,Spain,Europe,765,170,261,334,culture,1.0,1.0,0.7693203687667847
+foodie,11,es,Barcelona,Spain,Europe,745,160,256,329,culture,1.0,0.8,0.7516143321990967
+foodie,12,gr-chania,Chania,Greece,Europe,640,95,234,311,relaxing,0.9,0.8,0.7418837547302246
+foodie,13,deu-berlin,Berlin,Germany,Europe,745,150,261,334,culture,1.0,0.8,0.7360437512397766
+foodie,14,gbr-edinburgh,Edinburgh,United Kingdom,Europe,990,245,344,401,adventure,1.0,0.8,0.7352157831192017
+foodie,15,fr,Paris,France,Europe,885,150,338,397,culture,1.0,0.8,0.6934490203857422
+foodie,16,fr-nice,Nice,France,Europe,905,185,330,390,relaxing,0.9,0.8,0.6664305925369263
+foodie,17,deu-munich,Munich,Germany,Europe,880,160,330,390,culture,0.9,0.8,0.6505632996559143
+foodie_like_rome,1,it,Rome,Italy,Europe,695,115,253,327,food,1.0,1.0,0.984560489654541
+foodie_like_rome,2,it-naples,Naples,Italy,Europe,631,120,215,296,food,0.9,0.8,0.9689468741416931
+foodie_like_rome,3,pt,Lisbon,Portugal,Europe,695,190,212,293,food,0.9,0.8,0.96518474817276
+foodie_like_rome,4,pt-porto,Porto,Portugal,Europe,700,200,209,291,food,0.9,0.8,0.9632899165153503
+foodie_like_rome,5,gr-thessaloniki,Thessaloniki,Greece,Europe,485,40,179,266,food,0.9,0.8,0.9581966400146484
+foodie_like_rome,6,fr-lyon,Lyon,France,Europe,811,180,281,350,food,0.9,0.8,0.9410648941993713
+foodie_like_rome,7,it-florence,Florence,Italy,Europe,765,145,275,345,culture,1.0,1.0,0.8390423655509949
+foodie_like_rome,8,es-seville,Seville,Spain,Europe,740,205,228,307,culture,0.9,1.0,0.8050956726074219
+foodie_like_rome,9,gr,Athens,Greece,Europe,500,40,187,273,culture,1.0,0.8,0.7964264154434204
+foodie_like_rome,10,es-madrid,Madrid,Spain,Europe,765,170,261,334,culture,1.0,1.0,0.7693203687667847
+foodie_like_rome,11,es,Barcelona,Spain,Europe,745,160,256,329,culture,1.0,0.8,0.7516143321990967
+foodie_like_rome,12,gr-chania,Chania,Greece,Europe,640,95,234,311,relaxing,0.9,0.8,0.7418837547302246
+foodie_like_rome,13,deu-berlin,Berlin,Germany,Europe,745,150,261,334,culture,1.0,0.8,0.7360437512397766
+foodie_like_rome,14,gbr-edinburgh,Edinburgh,United Kingdom,Europe,990,245,344,401,adventure,1.0,0.8,0.7352157831192017
+foodie_like_rome,15,fr,Paris,France,Europe,885,150,338,397,culture,1.0,0.8,0.6934490203857422
+foodie_like_rome,16,fr-nice,Nice,France,Europe,905,185,330,390,relaxing,0.9,0.8,0.6664305925369263
+foodie_like_rome,17,deu-munich,Munich,Germany,Europe,880,160,330,390,culture,0.9,0.8,0.6505632996559143
+foodie_dislike_rome,1,it-naples,Naples,Italy,Europe,631,120,215,296,food,0.9,0.8,0.9689468741416931
+foodie_dislike_rome,2,pt,Lisbon,Portugal,Europe,695,190,212,293,food,0.9,0.8,0.96518474817276
+foodie_dislike_rome,3,pt-porto,Porto,Portugal,Europe,700,200,209,291,food,0.9,0.8,0.9632899165153503
+foodie_dislike_rome,4,gr-thessaloniki,Thessaloniki,Greece,Europe,485,40,179,266,food,0.9,0.8,0.9581966400146484
+foodie_dislike_rome,5,fr-lyon,Lyon,France,Europe,811,180,281,350,food,0.9,0.8,0.9410648941993713
+foodie_dislike_rome,6,it-florence,Florence,Italy,Europe,765,145,275,345,culture,1.0,1.0,0.8390423655509949
+foodie_dislike_rome,7,es-seville,Seville,Spain,Europe,740,205,228,307,culture,0.9,1.0,0.8050956726074219
+foodie_dislike_rome,8,gr,Athens,Greece,Europe,500,40,187,273,culture,1.0,0.8,0.7964264154434204
+foodie_dislike_rome,9,es-madrid,Madrid,Spain,Europe,765,170,261,334,culture,1.0,1.0,0.7693203687667847
+foodie_dislike_rome,10,es,Barcelona,Spain,Europe,745,160,256,329,culture,1.0,0.8,0.7516143321990967
+foodie_dislike_rome,11,gr-chania,Chania,Greece,Europe,640,95,234,311,relaxing,0.9,0.8,0.7418837547302246
+foodie_dislike_rome,12,deu-berlin,Berlin,Germany,Europe,745,150,261,334,culture,1.0,0.8,0.7360437512397766
+foodie_dislike_rome,13,gbr-edinburgh,Edinburgh,United Kingdom,Europe,990,245,344,401,adventure,1.0,0.8,0.7352157831192017
+foodie_dislike_rome,14,fr,Paris,France,Europe,885,150,338,397,culture,1.0,0.8,0.6934490203857422
+foodie_dislike_rome,15,fr-nice,Nice,France,Europe,905,185,330,390,relaxing,0.9,0.8,0.6664305925369263
+foodie_dislike_rome,16,deu-munich,Munich,Germany,Europe,880,160,330,390,culture,0.9,0.8,0.6505632996559143
+culture_switch,1,it-florence,Florence,Italy,Europe,705,145,275,285,culture,1.0,1.0,0.9806986451148987
+culture_switch,2,gr,Athens,Greece,Europe,440,40,187,213,culture,1.0,0.8,0.9709232449531555
+culture_switch,3,es-madrid,Madrid,Spain,Europe,705,170,261,274,culture,1.0,1.0,0.9696922898292542
+culture_switch,4,es,Barcelona,Spain,Europe,685,160,256,269,culture,1.0,0.8,0.966620922088623
+culture_switch,5,deu-berlin,Berlin,Germany,Europe,685,150,261,274,culture,1.0,0.8,0.9628970623016357
+culture_switch,6,es-seville,Seville,Spain,Europe,680,205,228,247,culture,0.8,1.0,0.9613915085792542
+culture_switch,7,fr,Paris,France,Europe,825,150,338,337,culture,1.0,0.8,0.9573597311973572
+culture_switch,8,deu-munich,Munich,Germany,Europe,820,160,330,330,culture,0.8,0.8,0.9155014753341675
+culture_switch,9,it,Rome,Italy,Europe,635,115,253,267,food,1.0,1.0,0.8968870639801025
+culture_switch,10,it-naples,Naples,Italy,Europe,571,120,215,236,food,0.8,0.8,0.8317070603370667
+culture_switch,11,pt,Lisbon,Portugal,Europe,635,190,212,233,food,0.8,0.8,0.7895818948745728
+culture_switch,12,pt-porto,Porto,Portugal,Europe,640,200,209,231,food,0.8,0.8,0.786500871181488
+culture_switch,13,gr-thessaloniki,Thessaloniki,Greece,Europe,425,40,179,206,food,0.8,0.8,0.7712810039520264
+culture_switch,14,gbr-edinburgh,Edinburgh,United Kingdom,Europe,930,245,344,341,adventure,1.0,0.8,0.753585934638977
+culture_switch,15,fr-lyon,Lyon,France,Europe,751,180,281,290,food,0.8,0.8,0.6948053240776062
+culture_switch,16,gr-chania,Chania,Greece,Europe,580,95,234,251,relaxing,0.8,0.8,0.6884404420852661
+culture_switch,17,fr-nice,Nice,France,Europe,845,185,330,330,relaxing,0.8,0.8,0.6071662902832031
+friends_summer,1,gr-chania,Chania,Greece,Europe,605,95,199,311,relaxing,0.9,1.0,0.9561268091201782
+friends_summer,2,fr-nice,Nice,France,Europe,856,185,281,390,relaxing,0.8,1.0,0.9101186990737915
+friends_summer,3,pt,Lisbon,Portugal,Europe,663,190,180,293,food,0.8,1.0,0.7807174921035767
+friends_summer,4,es,Barcelona,Spain,Europe,706,160,217,329,culture,1.0,1.0,0.7354618906974792
+friends_summer,5,pt-porto,Porto,Portugal,Europe,669,200,178,291,food,0.7,1.0,0.7300772070884705
+friends_summer,6,it-naples,Naples,Italy,Europe,598,120,182,296,food,0.8,1.0,0.7086644172668457
+friends_summer,7,gr-thessaloniki,Thessaloniki,Greece,Europe,458,40,152,266,food,0.7,1.0,0.6582081913948059
+friends_summer,8,gr,Athens,Greece,Europe,472,40,159,273,culture,0.6,1.0,0.6289848685264587
+friends_summer,9,gbr-edinburgh,Edinburgh,United Kingdom,Europe,938,245,292,401,adventure,0.4,1.0,0.6289312243461609
+friends_summer,10,deu-berlin,Berlin,Germany,Europe,706,150,222,334,culture,0.6,1.0,0.5993185043334961
+friends_summer,11,deu-munich,Munich,Germany,Europe,831,160,281,390,culture,0.5,1.0,0.5462329387664795
+friends_summer,12,fr,Paris,France,Europe,835,150,288,397,culture,0.6,1.0,0.5239492058753967
+friends_summer,13,it,Rome,Italy,Europe,657,115,215,327,food,0.5,0.8,0.5229518413543701
+friends_summer,14,fr-lyon,Lyon,France,Europe,768,180,238,350,food,0.5,1.0,0.5141569375991821
+friends_summer,15,es-madrid,Madrid,Spain,Europe,726,170,222,334,culture,0.6,0.6,0.5073725581169128
+friends_summer,16,es-seville,Seville,Spain,Europe,706,205,194,307,culture,0.5,0.4,0.4560062885284424
+friends_summer,17,it-florence,Florence,Italy,Europe,724,145,234,345,culture,0.4,0.8,0.44370707869529724
+family,1,gr,Athens,Greece,Europe,645,40,223,382,culture,0.8,0.7,0.9432136416435242
+family,2,es,Barcelona,Spain,Europe,925,160,304,461,culture,0.8,0.7,0.9405242204666138
+family,3,no-oslo,Oslo,Norway,Europe,1468,240,540,688,culture,0.9,0.7,0.9386817216873169
+family,4,deu-berlin,Berlin,Germany,Europe,928,150,311,467,culture,0.8,0.7,0.9343729615211487
+family,5,es-madrid,Madrid,Spain,Europe,948,170,311,467,culture,0.8,0.7,0.9334985017776489
+family,6,it-florence,Florence,Italy,Europe,955,145,327,483,culture,0.8,0.7,0.9293617606163025
+family,7,es-seville,Seville,Spain,Europe,906,205,272,429,culture,0.7,0.7,0.920172393321991
+family,8,fr,Paris,France,Europe,1108,150,403,555,culture,0.7,0.7,0.9132327437400818
+family,9,gbr-london,London,United Kingdom,Europe,1470,210,556,704,culture,0.8,0.7,0.9011712074279785
+family,10,deu-munich,Munich,Germany,Europe,1099,160,393,546,culture,0.8,0.7,0.9005593657493591
+family,11,gbr-edinburgh,Edinburgh,United Kingdom,Europe,1216,245,409,562,adventure,0.9,0.7,0.7239110469818115
+family,12,pt,Lisbon,Portugal,Europe,853,190,252,411,food,0.8,0.7,0.6888426542282104
+family,13,gr-chania,Chania,Greece,Europe,809,95,278,436,relaxing,0.9,0.7,0.6878877282142639
+family,14,pt-porto,Porto,Portugal,Europe,856,200,249,407,food,0.8,0.7,0.6753199696540833
+family,15,it,Rome,Italy,Europe,874,115,301,458,food,0.8,0.7,0.6627154350280762
+family,16,it-naples,Naples,Italy,Europe,789,120,255,414,food,0.8,0.7,0.64518803358078
+family,17,gr-thessaloniki,Thessaloniki,Greece,Europe,626,40,213,373,food,0.7,0.7,0.61940598487854
+family,18,fr-nice,Nice,France,Europe,1124,185,393,546,relaxing,0.8,0.7,0.6004507541656494
+family,19,fr-lyon,Lyon,France,Europe,1003,180,334,489,food,0.7,0.7,0.5421783924102783
+family,20,no,Bergen,Norway,Europe,1456,260,524,672,adventure,0.8,0.7,0.4945133626461029
+northern_adventure,1,is-akureyri,Akureyri,Iceland,Europe,1611,420,479,712,adventure,1.0,0.6,0.9608541131019592
+northern_adventure,2,is,Reykjavík,Iceland,Europe,1816,330,614,872,adventure,1.0,0.6,0.9582414031028748
+northern_adventure,3,no,Bergen,Norway,Europe,1558,260,528,770,adventure,1.0,0.4,0.9526719450950623
+northern_adventure,4,gbr-edinburgh,Edinburgh,United Kingdom,Europe,1291,245,413,633,adventure,0.8,0.6,0.9438576102256775
+northern_adventure,5,ch,Lucerne,Switzerland,Europe,1671,185,614,872,relaxing,1.0,1.0,0.7894715666770935
+northern_adventure,6,pt,Lisbon,Portugal,Europe,889,190,254,445,food,0.7,0.8,0.7334802150726318
+northern_adventure,7,gr-chania,Chania,Greece,Europe,853,95,281,477,relaxing,0.9,0.4,0.6901206970214844
+northern_adventure,8,deu-munich,Munich,Germany,Europe,1170,160,396,614,culture,0.8,0.8,0.6881264448165894
+northern_adventure,9,pt-porto,Porto,Portugal,Europe,893,200,251,442,food,0.7,0.6,0.6807473301887512
+northern_adventure,10,ch-zurich,Zürich,Switzerland,Europe,1731,180,644,907,culture,0.8,1.0,0.6798005104064941
+northern_adventure,11,it-naples,Naples,Italy,Europe,826,120,257,449,food,0.7,0.8,0.6768375635147095
+northern_adventure,12,es-seville,Seville,Spain,Europe,948,205,274,469,culture,0.6,0.8,0.6459594964981079
+northern_adventure,13,es,Barcelona,Spain,Europe,975,160,307,508,culture,0.6,0.8,0.6107124090194702
+northern_adventure,14,no-oslo,Oslo,Norway,Europe,1575,240,545,790,culture,0.8,0.4,0.6058669090270996
+northern_adventure,15,fr-nice,Nice,France,Europe,1195,185,396,614,relaxing,0.7,0.6,0.5889868140220642
+northern_adventure,16,gr-thessaloniki,Thessaloniki,Greece,Europe,653,40,215,398,food,0.6,0.6,0.5800949335098267
+northern_adventure,17,gr,Athens,Greece,Europe,674,40,224,410,culture,0.6,0.6,0.5711463093757629
+northern_adventure,18,es-madrid,Madrid,Spain,Europe,1000,170,314,516,culture,0.5,0.8,0.5456567406654358
+northern_adventure,19,it,Rome,Italy,Europe,923,115,304,504,food,0.5,0.8,0.5325936079025269
+northern_adventure,20,fr-lyon,Lyon,France,Europe,1060,180,337,543,food,0.6,0.6,0.5238775610923767
+northern_adventure,21,it-florence,Florence,Italy,Europe,1011,145,330,536,culture,0.5,0.8,0.5011467933654785
+northern_adventure,22,deu-berlin,Berlin,Germany,Europe,980,150,314,516,culture,0.5,0.6,0.49871063232421875
+northern_adventure,23,gbr-london,London,United Kingdom,Europe,1581,210,561,810,culture,0.5,0.6,0.4360145628452301
+northern_adventure,24,fr,Paris,France,Europe,1182,150,406,626,culture,0.4,0.6,0.42183634638786316
+japan,1,jp,Kyoto,Japan,Asia,1901,740,520,641,culture,1.0,1.0,0.9851230978965759
+japan,2,jp-tokyo,Tokyo,Japan,Asia,2051,800,569,682,culture,1.0,1.0,0.9848237037658691
+japan,3,jp-osaka,Osaka,Japan,Asia,1851,780,470,601,food,0.9,1.0,0.8480722308158875
+japan,4,vn-danang,Da Nang,Vietnam,Asia,1404,720,257,427,relaxing,0.9,1.0,0.8316076993942261
+japan,5,vn,Hanoi,Vietnam,Asia,1283,680,213,390,food,0.9,1.0,0.8258039355278015
+japan,6,th-bangkok,Bangkok,Thailand,Asia,1360,640,277,443,food,1.0,0.6,0.8140793442726135
+japan,7,vn-hochiminh,Ho Chi Minh City,Vietnam,Asia,1320,690,228,402,food,0.9,0.8,0.7932450771331787
+japan,8,id-jakarta,Jakarta,Indonesia,Asia,1392,690,267,435,food,0.9,0.6,0.7627213597297668
+japan,9,th,Chiang Mai,Thailand,Asia,1318,670,238,410,adventure,0.8,0.6,0.6919893622398376
+japan,10,id,Denpasar,Indonesia,Asia,1581,690,371,520,relaxing,0.8,0.6,0.6861018538475037
+japan,11,th-phuket,Phuket,Thailand,Asia,1654,700,406,548,relaxing,0.8,0.6,0.6698689460754395
+kyoto_only,1,jp,Kyoto,Japan,Asia,1901,740,520,641,culture,1.0,1.0,0.9851230978965759
+asia_relax,1,th-phuket,Phuket,Thailand,Asia,2253,700,1005,548,relaxing,1.0,1.0,0.9795205593109131
+asia_relax,2,id,Denpasar,Indonesia,Asia,2129,690,919,520,relaxing,1.0,0.6,0.9685167074203491
+asia_relax,3,vn-danang,Da Nang,Vietnam,Asia,1784,720,637,427,relaxing,0.9,0.6,0.964260458946228
+asia_relax,4,th,Chiang Mai,Thailand,Asia,1668,670,588,410,adventure,0.6,1.0,0.7255406379699707
+asia_relax,5,th-bangkok,Bangkok,Thailand,Asia,1769,640,686,443,food,0.5,1.0,0.6604090929031372
+asia_relax,6,vn,Hanoi,Vietnam,Asia,1597,680,527,390,food,0.4,1.0,0.5936132073402405
+asia_relax,7,vn-hochiminh,Ho Chi Minh City,Vietnam,Asia,1656,690,564,402,food,0.3,1.0,0.5285382866859436
+asia_relax,8,jp,Kyoto,Japan,Asia,2667,740,1286,641,culture,0.5,0.6,0.4702613651752472
+asia_relax,9,id-jakarta,Jakarta,Indonesia,Asia,1787,690,662,435,food,0.3,0.6,0.43440869450569153
+asia_relax,10,jp-tokyo,Tokyo,Japan,Asia,2891,800,1409,682,culture,0.4,0.6,0.41492941975593567
+asia_relax,11,jp-osaka,Osaka,Japan,Asia,2545,780,1164,601,food,0.3,0.6,0.3756699562072754
+roadtrip,1,gr,Athens,Greece,Europe,664,30,224,410,culture,1.0,0.7,0.8760262131690979
+roadtrip,2,gr-thessaloniki,Thessaloniki,Greece,Europe,643,30,215,398,food,0.9,0.7,0.6105461120605469
+roadtrip,3,it-naples,Naples,Italy,Europe,796,90,257,449,food,0.9,0.7,0.5876618027687073
+roadtrip,4,it,Rome,Italy,Europe,894,86,304,504,food,1.0,0.7,0.5750570297241211
+north_america,1,us-chicago,Chicago,USA,Americas,2156,700,695,761,culture,1.0,0.7,0.9457584619522095
+north_america,2,us,New York,USA,Americas,2472,640,902,930,culture,1.0,0.7,0.9413350820541382
+north_america,3,ca-montreal,Montréal,Canada,Americas,1850,650,554,646,culture,0.9,0.7,0.9346796870231628
+north_america,4,ca-toronto,Toronto,Canada,Americas,2032,680,638,714,culture,0.9,0.7,0.9332109689712524
+north_america,5,ca,Vancouver,Canada,Americas,2252,820,682,750,adventure,0.9,0.7,0.7320456504821777
+north_america,6,us-sanfrancisco,San Francisco,USA,Americas,2592,880,836,876,adventure,0.9,0.7,0.6987773180007935
+americas,1,us-chicago,Chicago,USA,Americas,2156,700,695,761,culture,1.0,0.7,0.9457584619522095
+americas,2,us,New York,USA,Americas,2472,640,902,930,culture,1.0,0.7,0.9413350820541382
+americas,3,ca-montreal,Montréal,Canada,Americas,1850,650,554,646,culture,0.9,0.7,0.9346796870231628
+americas,4,ca-toronto,Toronto,Canada,Americas,2032,680,638,714,culture,0.9,0.7,0.9332109689712524
+americas,5,bra-saopaulo,São Paulo,Brazil,South America,1692,820,374,498,food,1.0,0.7,0.7884324789047241
+americas,6,ca,Vancouver,Canada,Americas,2252,820,682,750,adventure,0.9,0.7,0.7320456504821777
+americas,7,bra-rio,Rio de Janeiro,Brazil,South America,1778,850,405,523,adventure,0.8,0.7,0.7026353478431702
+americas,8,us-sanfrancisco,San Francisco,USA,Americas,2592,880,836,876,adventure,0.9,0.7,0.6987773180007935
